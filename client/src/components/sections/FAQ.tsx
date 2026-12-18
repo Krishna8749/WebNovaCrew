@@ -78,8 +78,8 @@ export const homeFAQs: FAQItem[] = [
     answer: "Three reasons: Results, Speed, and Transparency. Unlike agencies that just build websites, we build revenue machines. Our clients see an average 300% increase in conversions. We deliver 40% faster than industry average (3-4 months vs 6+ months). And we're 100% transparent—no hidden costs, weekly updates, and you own everything we build. Plus, we're rated 4.9/5 on Clutch with 97% client retention. We don't just promise; we prove it."
   },
   {
-    question: "How much does a website cost? I've seen quotes from ₹10,000 to ₹10 lakhs.",
-    answer: "Here's the truth: cheap websites cost you more in the long run. A ₹10,000 website won't rank on Google, won't convert visitors, and will need rebuilding in 6 months. Our websites start at ₹50,000 for basic sites and ₹1.5-5 lakhs for custom solutions—but they generate 10-50x ROI. One client invested ₹3 lakhs and generated ₹2 crore in the first year. We offer free consultations to give you an exact quote based on your goals."
+    question: "How much does a website cost?",
+    answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
   },
   {
     question: "How long will my website take? I need it fast.",
@@ -95,7 +95,7 @@ export const homeFAQs: FAQItem[] = [
   },
   {
     question: "Do you provide support after the website is live?",
-    answer: "Yes—and this is where most agencies fail. We offer 24/7 emergency support (30-minute response for critical issues), monthly maintenance packages starting at ₹10,000, and a dedicated account manager for ongoing needs. 97% of our clients stay with us for ongoing support because we treat your website like it's our own. Your success is our success."
+    answer: "Yes—and this is where most agencies fail. 97% of our clients stay with us for ongoing support because we treat your website like it's our own. Your success is our success."
   }
 ];
 
@@ -145,6 +145,6 @@ export const aboutFAQs: FAQItem[] = [
   },
   {
     question: "What sets your team apart from other agencies?",
-    answer: "Our team combines technical excellence with business acumen. Every developer is trained in SEO best practices, ensuring your website ranks well from day one. We maintain a 100% client satisfaction rate, offer transparent pricing with no hidden costs, and provide dedicated project managers for seamless communication."
+    answer: "Our team combines technical excellence with business acumen. Every developer is trained in SEO best practices, ensuring your website ranks well from day one."
   }
 ];

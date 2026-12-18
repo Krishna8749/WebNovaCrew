@@ -1,16 +1,64 @@
 import type { Request, Response } from "express";
 import { z } from "zod";
 import { storage } from "./storage.js";
+import { LIMITS, checkName, checkEmail, checkPhone, isSafeLink } from "../shared/contact-validation.js";
 
-const contactSchema = z.object({
-  name: z.string().trim().min(1).max(200),
-  email: z.string().trim().email().max(320),
-  phone: z.string().trim().max(50).optional().nullable(),
-  service: z.string().trim().min(1).max(100),
-  budget: z.string().trim().max(100).optional().nullable(),
-  message: z.string().trim().min(1).max(10000),
-  subject: z.string().trim().max(300).optional().nullable(),
-});
+const URL_IN_TEXT = /\b(?:https?:\/\/|www\.)[^\s<>"]+/gi;
+
+const contactSchema = z
+  .object({
+    name: z.string().trim().min(1).max(200),
+    email: z.string().trim().email().max(320),
+    phone: z.string().trim().max(50).optional().nullable(),
+    service: z.string().trim().min(1).max(100),
+    budget: z.string().trim().max(100).optional().nullable(),
+    message: z.string().trim().min(1).max(10000),
+    subject: z.string().trim().max(300).optional().nullable(),
+    website: z.string().optional(), // honeypot
+  })
+  .superRefine((d, ctx) => {
+    const fail = (path: string, msg: string | null) => msg && ctx.addIssue({ code: z.ZodIssueCode.custom, path: [path], message: msg });
+    fail("name", checkName(d.name));
+    fail("email", checkEmail(d.email));
+    fail("phone", checkPhone(d.phone ?? ""));
+    for (const key of ["service", "budget", "subject"] as const) {
+      const v = d[key] ?? "";
+      if (/<[^>]*>/.test(v) || /\b(?:javascript|data|vbscript|file):/i.test(v)) fail(key, "Invalid characters.");
+    }
+    // Message: no HTML or script links, a few links at most, and only normal http(s) sites.
+    if (/<\s*\/?\s*[a-z!][^>]*>/i.test(d.message)) fail("message", "HTML is not allowed.");
+    if (/\b(?:javascript|data|vbscript|file):/i.test(d.message)) fail("message", "Link type not allowed.");
+    const urls = d.message.match(URL_IN_TEXT) ?? [];
+    if (urls.length > LIMITS.maxUrlsInDetails + LIMITS.maxLinks) fail("message", "Too many links.");
+    if (urls.some((u) => !isSafeLink(u.replace(/[).,;:!?]+$/, "")))) fail("message", "Unsafe link.");
+  });
+
+/* Simple per-IP limit: 5 enquiries per 10 minutes. In memory, so it resets on restart
+   and is per instance on serverless, but it stops a single source from flooding the inbox. */
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const RATE_MAX = 5;
+const hits = new Map<string, number[]>();
+
+function clientIp(req: Request): string {
+  const fwd = req.headers["x-forwarded-for"];
+  const first = (Array.isArray(fwd) ? fwd[0] : fwd)?.split(",")[0]?.trim();
+  return first || req.ip || req.socket.remoteAddress || "unknown";
+}
+
+function rateLimited(ip: string): boolean {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < RATE_WINDOW_MS);
+  if (recent.length >= RATE_MAX) {
+    hits.set(ip, recent);
+    return true;
+  }
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) {
+    hits.forEach((v, k) => { if (v.every((t) => now - t >= RATE_WINDOW_MS)) hits.delete(k); });
+  }
+  return false;
+}
 
 const CONTACT_TO = [
   "info@webnovacrew.com",
@@ -256,12 +304,22 @@ async function sendViaResend(data: z.infer<typeof contactSchema>): Promise<void>
 }
 
 export async function handleContactPost(req: Request, res: Response): Promise<void> {
+  if (rateLimited(clientIp(req))) {
+    res.status(429).json({ message: "Too many enquiries. Please try again in a few minutes." });
+    return;
+  }
   const parsed = contactSchema.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ message: "Please check your form fields." });
     return;
   }
   const data = parsed.data;
+
+  // Honeypot filled in: a bot. Answer as if it worked, store and send nothing.
+  if (data.website && data.website.trim()) {
+    res.json({ ok: true });
+    return;
+  }
 
   // 1. Save lead to storage (database/file fallback) first
   try {

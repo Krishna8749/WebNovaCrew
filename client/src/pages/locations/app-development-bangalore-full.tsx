@@ -52,7 +52,7 @@ export default function AppDevelopmentBangaloreFull() {
 
   const whyChooseUs = [
     { title: "Bangalore Tech Expertise", desc: "Deep understanding of Bangalore's startup ecosystem and tech culture", icon: <Award className="w-5 h-5" /> },
-    { title: "Startup-Friendly Pricing", desc: "Competitive rates perfect for bootstrapped startups", icon: <Star className="w-5 h-5" /> },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" /> },
     { title: "Agile Development", desc: "Sprint-based delivery matching Bangalore's fast pace", icon: <Rocket className="w-5 h-5" /> },
     { title: "Modern Tech Stack", desc: "Flutter, React Native, Node.js, AWS - what Bangalore uses", icon: <Code2 className="w-5 h-5" /> },
     { title: "Investor-Ready Apps", desc: "Apps designed to impress VCs and angel investors", icon: <TrendingUp className="w-5 h-5" /> },
@@ -68,20 +68,15 @@ export default function AppDevelopmentBangaloreFull() {
     { step: "6", title: "Launch & Scale", desc: "Deploy to stores and prepare for growth" },
   ];
 
-  const pricing = [
-    { tier: "Startup MVP", price: "₹50,000 - ₹1,50,000", features: ["Core features only", "Single platform", "Basic UI", "3-4 weeks delivery"] },
-    { tier: "Growth App", price: "₹1,50,000 - ₹3,50,000", features: ["Full features", "Android + iOS", "Premium UI/UX", "6-8 weeks delivery"] },
-    { tier: "Enterprise App", price: "₹3,50,000 - ₹8,00,000", features: ["Complex features", "AI integration", "Custom backend", "10-14 weeks delivery"] },
-  ];
 
   const faqs = [
     {
       question: "Why should Bangalore startups choose Web Nova Crew?",
-      answer: "We understand Bangalore's startup culture - fast iterations, lean budgets, and investor expectations. We've worked with 50+ Bangalore startups, helping them build MVPs that secured funding. Our pricing is 30-40% lower than typical Bangalore agencies while maintaining Silicon Valley quality standards."
+      answer: "We understand Bangalore's startup culture - fast iterations, lean budgets, and investor expectations. We've worked with 50+ Bangalore startups, helping them build MVPs that secured funding."
     },
     {
       question: "How much does app development cost in Bangalore?",
-      answer: "App development in Bangalore typically costs ₹50,000 to ₹8,00,000. Startup MVPs start at ₹50,000-₹1,50,000, growth-stage apps cost ₹1,50,000-₹3,50,000, and enterprise apps with AI features cost ₹3,50,000-₹8,00,000. We offer competitive pricing compared to Koramangala and Whitefield agencies."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you work with Bangalore VCs and accelerators?",
@@ -89,7 +84,7 @@ export default function AppDevelopmentBangaloreFull() {
     },
     {
       question: "Can you meet in person in Bangalore?",
-      answer: "Absolutely! While our development center is in Lucknow (which helps us offer competitive pricing), we regularly visit Bangalore for client meetings. We can meet at Koramangala, Indiranagar, Whitefield, or your office location."
+      answer: "Absolutely! We can meet at Koramangala, Indiranagar, Whitefield, or your office location."
     },
     {
       question: "How fast can you build an MVP for my Bangalore startup?",
@@ -112,7 +107,7 @@ export default function AppDevelopmentBangaloreFull() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Bangalore | Startup App Developers | Web Nova Crew"
-        description="Top app development company in Bangalore for startups & enterprises. We build Android, iOS, Flutter apps in Koramangala, Whitefield, Electronic City. 50+ startups served. ₹50,000 onwards. Investor-ready MVPs."
+        description="Top app development company in Bangalore for startups & enterprises. We build Android, iOS, Flutter apps in Koramangala, Whitefield, Electronic City. 50+ startups served. Investor-ready MVPs."
         keywords="app development company Bangalore, mobile app developers Bangalore, startup app development Bangalore, Koramangala app developers, Whitefield app development, Flutter developers Bangalore, React Native Bangalore, MVP development Bangalore"
       />
       <LocalBusinessSchema />
@@ -180,8 +175,8 @@ export default function AppDevelopmentBangaloreFull() {
                 <div className="text-sm text-slate-400">Bangalore Startups</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-purple-500/20">
-                <div className="text-3xl font-bold text-pink-400 mb-1">₹50K</div>
-                <div className="text-sm text-slate-400">MVP Starting</div>
+                <div className="text-3xl font-bold text-pink-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-purple-500/20">
                 <div className="text-3xl font-bold text-purple-400 mb-1">3-6</div>
@@ -336,43 +331,6 @@ export default function AppDevelopmentBangaloreFull() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3>
                 <p className="text-slate-400">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-              Bangalore App Development Pricing
-            </h2>
-            <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-              Startup-friendly pricing, enterprise-grade quality
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1 }}
-                className="bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-purple-500/50 transition-all"
-              >
-                <h3 className="text-xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-2xl font-bold text-purple-400 mb-4">{plan.price}</div>
-                <ul className="space-y-2">
-                  {plan.features.map((feature, i) => (
-                    <li key={i} className="flex items-center gap-2 text-slate-300 text-sm">
-                      <CheckCircle2 className="w-4 h-4 text-purple-400" />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
               </motion.div>
             ))}
           </div>

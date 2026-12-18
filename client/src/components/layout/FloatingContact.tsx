@@ -37,7 +37,7 @@ export function FloatingContact() {
           transition={{ delay: 1.2 }}
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="bg-blue-600 hover:bg-blue-500 text-white h-14 rounded-full flex items-center justify-center shadow-lg shadow-blue-500/20 cursor-pointer pr-4 pl-3.5 relative overflow-hidden transition-colors"
+          className="bg-brand hover:bg-brand-deep text-white h-14 rounded-full flex items-center justify-center shadow-lg shadow-brand/30 cursor-pointer pr-4 pl-3.5 relative overflow-hidden transition-colors"
         >
           <motion.div
             layout
@@ -72,7 +72,7 @@ export function FloatingContact() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsOpen(false)}
-              className="absolute inset-0 bg-slate-950/60 backdrop-blur-sm"
+              className="absolute inset-0 bg-[#161a2b]/25 backdrop-blur-sm"
             />
 
             {/* Modal Dialog Content */}
@@ -81,12 +81,12 @@ export function FloatingContact() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 20 }}
               transition={{ type: "spring", duration: 0.5 }}
-              className="relative w-full max-w-xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl z-10 overflow-hidden"
+              className="relative w-full max-w-xl bg-white border border-line rounded-2xl shadow-2xl z-10 overflow-hidden"
             >
               {/* Close Button */}
               <button
                 onClick={() => setIsOpen(false)}
-                className="absolute top-4 right-4 text-slate-400 hover:text-white p-1.5 rounded-full hover:bg-slate-800 transition-colors z-20 cursor-pointer"
+                className="absolute top-4 right-4 text-ink/40 hover:text-ink p-1.5 rounded-full hover:bg-surface transition-colors z-20 cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>

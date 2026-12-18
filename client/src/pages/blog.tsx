@@ -1,379 +1,189 @@
 import { useState } from "react";
 import { Link } from "wouter";
+import { motion } from "framer-motion";
+import { ArrowUpRight, Clock } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SEO } from "@/components/seo/Head";
 import { LocalBusinessSchema, BreadcrumbSchema } from "@/components/seo/SchemaMarkup";
-import { CTASection } from "@/components/sections/CTASection";
-import { motion } from "framer-motion";
-import { Calendar, Clock, ArrowRight, Search, Tag, BookOpen, TrendingUp, Award, ExternalLink } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { blogPosts, blogCategories, getFeaturedPosts } from "@/data/blogPosts";
+import { blogPosts, blogCategories, type BlogPost } from "@/data/blogPosts";
+import { BLOG_AUTHORS, AUTHOR_PHOTOS, authorColor, authorInitials } from "@/data/blogAuthors";
 
-const RECOGNITION_PLATFORMS = [
-  { name: "Clutch", emoji: "🏆", color: "#E63946", href: "https://clutch.co" },
-  { name: "GoodFirms", emoji: "⭐", color: "#F28C38", href: "https://www.goodfirms.co" },
-  { name: "DesignRush", emoji: "🏅", color: "#7B2FBE", href: "https://www.designrush.com" },
-  { name: "TechBehemoths", emoji: "✅", color: "#2983DB", href: "https://techbehemoths.com" },
-  { name: "The Manifest", emoji: "📋", color: "#1B4F72", href: "https://themanifest.com" },
-  { name: "Techreviewer", emoji: "🔍", color: "#219653", href: "https://techreviewer.co" },
-  { name: "TopDevelopers", emoji: "💎", color: "#C0392B", href: "https://www.topdevelopers.co" },
-  { name: "SuperbCompanies", emoji: "🌟", color: "#E67E22", href: "https://superbcompanies.com" },
-];
+const ease = [0.22, 1, 0.36, 1] as const;
+const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+const slugOf = (category: string) => category.toLowerCase().replace(/ & /g, "-").replace(/ /g, "-");
+const AUTHORS = BLOG_AUTHORS;
+
+function Avatar({ name, size = 32 }: { name: string; size?: number }) {
+  return (
+    <span
+      className="inline-flex shrink-0 items-center justify-center rounded-full font-display font-semibold text-white"
+      style={{ width: size, height: size, fontSize: size * 0.36, backgroundColor: authorColor(name) }}
+      aria-hidden="true"
+    >
+      {authorInitials(name)}
+    </span>
+  );
+}
+
+/* ---------- Hero ---------- */
+
+function Hero() {
+  return (
+    <section className="relative overflow-hidden border-b border-line bg-[linear-gradient(180deg,#f8faff_0%,#eef3fe_100%)] pt-[72px]">
+      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_55%_70%_at_20%_35%,rgba(255,255,255,0.95),transparent_70%)]" />
+        <div className="absolute right-[-8%] top-[8%] h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(47,91,234,0.12),transparent_65%)]" />
+      </div>
+      <div className="sect relative">
+        <div className="wrap grid gap-12 pb-16 pt-14 sm:pt-20 lg:grid-cols-12 lg:items-end lg:gap-0 lg:pb-20 lg:pt-24">
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease }} className="text-center lg:col-span-7 lg:pr-16 lg:text-left">
+            <p className="text-sm font-medium text-ink/50">Blog · {blogPosts.length} articles</p>
+            <h1 className="mt-4 font-display !text-[clamp(2.3rem,4.6vw,4.4rem)] !font-medium !leading-[1.05] tracking-[-0.04em] text-ink">
+              Insights on <span className="font-semibold text-brand">web development</span> &amp; technology
+            </h1>
+            <p className="t-lead mx-auto mt-6 max-w-[32rem] lg:mx-0">
+              Articles, tutorials and guides on web, mobile, SEO and AI, written by the people who build them.
+            </p>
+          </motion.div>
+
+          {/* Two authors: portraits in arches, the second set lower, with a "Written by" tag between */}
+          <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.15, ease }} className="lg:col-span-5">
+            <div className="relative mx-auto grid max-w-[440px] grid-cols-2 gap-4 lg:mr-0">
+              {AUTHORS.slice(0, 2).map((a, i) => (
+                <figure key={a.name} className={i === 1 ? "mt-12" : ""}>
+                  <div className="relative aspect-[3/4] overflow-hidden rounded-[50%_50%_22px_22px/37.5%_37.5%_22px_22px] bg-surface ring-1 ring-line">
+                    {AUTHOR_PHOTOS[a.name] ? (
+                      <img src={AUTHOR_PHOTOS[a.name]} alt={`${a.name}, ${a.role}`} className="h-full w-full object-cover" />
+                    ) : (
+                      <span className="flex h-full w-full items-center justify-center"><Avatar name={a.name} size={72} /></span>
+                    )}
+                    <span className="absolute bottom-3 left-3 rounded-full bg-white px-2.5 py-1 text-[12px] font-semibold text-brand">
+                      {a.count} {a.count === 1 ? "article" : "articles"}
+                    </span>
+                  </div>
+                  <figcaption className="mt-3 px-1">
+                    <span className="block font-display text-[17px] font-semibold text-ink">{a.name}</span>
+                    <span className="block text-[13px] text-ink/55">{a.role}</span>
+                  </figcaption>
+                </figure>
+              ))}
+              <span className="absolute left-1/2 top-[44%] -translate-x-1/2 -translate-y-1/2 -rotate-6 whitespace-nowrap rounded-full bg-brand px-3.5 py-1.5 text-[12px] font-semibold text-white ring-4 ring-[#f3f6fe]">
+                Written by
+              </span>
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Cards ---------- */
+
+function Meta({ post }: { post: BlogPost }) {
+  return (
+    <span className="flex items-center gap-3 text-[13px] text-ink/50">
+      <Avatar name={post.author.name} size={26} />
+      <span className="font-medium text-ink/75">{post.author.name}</span>
+      <span aria-hidden="true">·</span>
+      <span>{fmtDate(post.publishedAt)}</span>
+    </span>
+  );
+}
+
+/** Grid card: inset image with an index number, title, excerpt and byline. */
+function PostCard({ post, index }: { post: BlogPost; index: number }) {
+  return (
+    <motion.li
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-40px" }}
+      transition={{ duration: 0.5, delay: (index % 3) * 0.08, ease }}
+    >
+      <Link href={`/blog/${post.slug}`}>
+        <a className="group flex h-full flex-col rounded-[24px] bg-white p-2.5 ring-1 ring-line transition-[box-shadow] hover:ring-brand/30">
+          <span className="relative block aspect-[16/10] overflow-hidden rounded-[18px]">
+            <img src={post.image} alt={post.title} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]" loading="lazy" />
+            <span className="absolute left-3 top-3 rounded-full bg-white px-2.5 py-1 font-mono text-[11px] font-semibold text-ink">No. {String(index + 1).padStart(2, "0")}</span>
+            <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 px-2.5 py-1 text-[11.5px] font-semibold text-ink">
+              <Clock className="h-3 w-3" />{post.readTime}
+            </span>
+          </span>
+          <span className="flex flex-1 flex-col px-3 pb-3 pt-5">
+            <span className="text-[12.5px] font-semibold text-brand">{post.category}</span>
+            <span className="mt-2 line-clamp-2 font-display text-[19px] font-semibold leading-snug tracking-[-0.01em] text-ink">
+              <span className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1.5px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 group-hover:bg-[length:100%_1.5px]">{post.title}</span>
+            </span>
+            <span className="mt-2 line-clamp-2 text-[14.5px] leading-relaxed text-ink/55">{post.excerpt}</span>
+            <span className="flex-1" aria-hidden="true" />
+            <span className="mt-5 flex items-center justify-between gap-3 border-t border-line pt-4">
+              <Meta post={post} />
+              <ArrowUpRight className="h-4 w-4 shrink-0 text-ink/30 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
+            </span>
+          </span>
+        </a>
+      </Link>
+    </motion.li>
+  );
+}
+
+/* ---------- Page ---------- */
 
 export default function Blog() {
-  const [activeCategory, setActiveCategory] = useState("all");
-  const [searchQuery, setSearchQuery] = useState("");
-
-  const filteredPosts = blogPosts.filter(post => {
-    const matchesCategory = activeCategory === "all" ||
-      post.category.toLowerCase().replace(/ & /g, '-').replace(/ /g, '-') === activeCategory;
-    const matchesSearch = searchQuery === "" ||
-      post.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      post.excerpt.toLowerCase().includes(searchQuery.toLowerCase());
-    return matchesCategory && matchesSearch;
-  });
-
-  const featuredPosts = getFeaturedPosts();
+  const [category, setCategory] = useState("all");
+  const posts = blogPosts.filter((p) => category === "all" || slugOf(p.category) === category);
+  const usedCategories = blogCategories.filter((c) => c.slug === "all" || blogPosts.some((p) => slugOf(p.category) === c.slug));
 
   return (
-    <div className="min-h-screen bg-white font-sans pt-20">
+    <div className="min-h-screen bg-paper font-sans text-ink">
       <SEO
         title="Blog - Web Development, SEO & Tech Insights"
-        description="Read the latest articles on web development, mobile app development, SEO strategies, UI/UX design, and technology trends. Expert insights from Web Nova Crew."
+        description="Read the latest articles on web development, mobile app development, SEO strategies, UI/UX design, and technology trends from Web Nova Crew."
         keywords="web development blog, mobile app development articles, SEO tips, UI/UX design trends, tech blog india, programming tutorials, react tutorials, flutter guides"
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
         { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Blog", url: "https://webnovacrew.com/blog" }
+        { name: "Blog", url: "https://webnovacrew.com/blog" },
       ]} />
 
       <Navbar />
+      <Hero />
 
-      {/* Hero */}
-      <section className="py-16 overflow-hidden" style={{ background: "linear-gradient(160deg, #F0F7FF 0%, #ffffff 60%)" }}>
-        <div className="container mx-auto max-w-6xl px-4">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="text-center max-w-3xl mx-auto"
-          >
-            <motion.span
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.1 }}
-              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-5"
-              style={{ background: "#EEF4FB", color: "#2983DB", border: "1px solid #D0E6FA" }}
-            >
-              <BookOpen className="w-3.5 h-3.5" /> Knowledge Hub
-            </motion.span>
-            <h1 className="text-4xl md:text-5xl font-poppins font-bold mb-5" style={{ color: "#0D1B2E" }}>
-              Insights on <span style={{ color: "#2983DB" }}>Web Development</span> &amp; Technology
-            </h1>
-            <p className="text-lg mb-8" style={{ color: "#4A6080" }}>
-              Expert articles, tutorials, and guides from India's top development team. Stay ahead with insights on web, mobile, SEO &amp; AI.
-            </p>
-
-            {/* Search */}
-            <div className="relative max-w-md mx-auto">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5" style={{ color: "#8CA0B5" }} />
-              <Input
-                placeholder="Search articles..."
-                className="pl-12 py-6 rounded-full"
-                style={{ border: "1px solid #D0E6FA", background: "#fff" }}
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-              />
+      {/* ALL ARTICLES */}
+      <section className="sect panel-y">
+        <div className="wrap">
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <h2 className="t-h2">All articles</h2>
+            <div className="inline-flex max-w-full gap-1 self-start overflow-x-auto rounded-full bg-white p-1 ring-1 ring-line lg:self-auto" role="tablist" aria-label="Filter by category">
+              {usedCategories.map((c) => {
+                const on = category === c.slug;
+                return (
+                  <button
+                    key={c.slug}
+                    type="button"
+                    role="tab"
+                    aria-selected={on}
+                    onClick={() => setCategory(c.slug)}
+                    className={`relative shrink-0 rounded-full px-4 py-2 text-[14px] font-semibold transition-colors ${on ? "text-white" : "text-ink/60 hover:text-ink"}`}
+                  >
+                    {on && <motion.span layoutId="blog-cat" className="absolute inset-0 rounded-full bg-brand" transition={{ type: "spring", stiffness: 420, damping: 34 }} />}
+                    <span className="relative">{c.name}</span>
+                  </button>
+                );
+              })}
             </div>
+          </div>
 
-            {/* Stats */}
-            <div className="flex flex-wrap justify-center gap-6 mt-8">
-              {[
-                { icon: <BookOpen className="w-4 h-4" />, label: `${blogPosts.length}+ Articles` },
-                { icon: <TrendingUp className="w-4 h-4" />, label: "Weekly Updates" },
-                { icon: <Award className="w-4 h-4" />, label: "Expert Authors" },
-              ].map((s, i) => (
-                <span key={i} className="flex items-center gap-2 text-sm font-medium" style={{ color: "#4A6080" }}>
-                  <span style={{ color: "#2983DB" }}>{s.icon}</span>
-                  {s.label}
-                </span>
-              ))}
-            </div>
-          </motion.div>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {posts.map((p, i) => <PostCard key={p.id} post={p} index={i} />)}
+          </ul>
+          {posts.length === 0 && <p className="py-12 text-center text-ink/50">No articles in this category yet.</p>}
         </div>
       </section>
 
-      {/* Categories — sticky */}
-      <section className="py-4 sticky top-20 z-30 bg-white" style={{ borderBottom: "1px solid #EEF4FB", boxShadow: "0 2px 12px rgba(41,131,219,0.06)" }}>
-        <div className="container mx-auto max-w-6xl px-4">
-          <div className="flex flex-wrap justify-center gap-2">
-            {blogCategories.map((cat) => (
-              <button
-                key={cat.slug}
-                onClick={() => setActiveCategory(cat.slug)}
-                className="px-5 py-2 rounded-full font-semibold text-sm transition-all"
-                style={
-                  activeCategory === cat.slug
-                    ? { background: "#2983DB", color: "#ffffff", border: "1px solid #2983DB" }
-                    : { background: "#ffffff", color: "#4A6080", border: "1px solid #E0ECF8" }
-                }
-              >
-                {cat.name}
-              </button>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Featured Posts */}
-      {searchQuery === "" && activeCategory === "all" && (
-        <section className="py-14" style={{ background: "#F8FBFF" }}>
-          <div className="container mx-auto max-w-6xl px-4">
-            <div className="flex items-center gap-3 mb-8">
-              <span className="text-xl">🔥</span>
-              <h2 className="text-2xl font-bold" style={{ color: "#0D1B2E" }}>Featured Articles</h2>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {featuredPosts.slice(0, 3).map((post, index) => (
-                <motion.article
-                  key={post.id}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
-                  whileHover={{ y: -4 }}
-                  className="group rounded-2xl overflow-hidden bg-white transition-all"
-                  style={{ border: "1px solid #E0ECF8", boxShadow: "0 4px 20px rgba(41,131,219,0.07)" }}
-                >
-                  <Link href={`/blog/${post.slug}`}>
-                    <div className="relative h-48 overflow-hidden">
-                      <img
-                        src={post.image}
-                        alt={post.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      <div className="absolute top-3 left-3">
-                        <span className="text-xs font-bold px-3 py-1 rounded-full text-white" style={{ background: "#2983DB" }}>
-                          Featured
-                        </span>
-                      </div>
-                    </div>
-                    <div className="p-5">
-                      <div className="flex items-center gap-3 text-xs mb-3" style={{ color: "#8CA0B5" }}>
-                        <span className="flex items-center gap-1">
-                          <Calendar className="w-3.5 h-3.5" />
-                          {new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                        </span>
-                        <span className="flex items-center gap-1">
-                          <Clock className="w-3.5 h-3.5" />
-                          {post.readTime}
-                        </span>
-                      </div>
-                      <h3 className="text-lg font-bold mb-2 line-clamp-2 group-hover:transition-colors" style={{ color: "#0D1B2E" }}>
-                        {post.title}
-                      </h3>
-                      <p className="text-sm line-clamp-2 mb-4" style={{ color: "#4A6080" }}>{post.excerpt}</p>
-                      <div className="flex items-center gap-1 text-sm font-semibold" style={{ color: "#2983DB" }}>
-                        Read Article <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                      </div>
-                    </div>
-                  </Link>
-                </motion.article>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Main content + Sidebar */}
-      <section className="py-14 bg-white">
-        <div className="container mx-auto max-w-6xl px-4">
-          <div className="grid lg:grid-cols-3 gap-12">
-
-            {/* Posts Grid */}
-            <div className="lg:col-span-2">
-              <div className="flex items-center justify-between mb-8">
-                <h2 className="text-2xl font-bold" style={{ color: "#0D1B2E" }}>
-                  {activeCategory === "all" ? "All Articles" : blogCategories.find(c => c.slug === activeCategory)?.name}
-                </h2>
-                <span className="text-sm font-medium px-3 py-1 rounded-full" style={{ background: "#EEF4FB", color: "#2983DB" }}>
-                  {filteredPosts.length} articles
-                </span>
-              </div>
-
-              {filteredPosts.length > 0 ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  {filteredPosts.map((post, index) => (
-                    <motion.article
-                      key={post.id}
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: index * 0.05 }}
-                      whileHover={{ y: -3 }}
-                      className="group rounded-2xl overflow-hidden bg-white transition-all"
-                      style={{ border: "1px solid #E0ECF8", boxShadow: "0 2px 12px rgba(41,131,219,0.05)" }}
-                    >
-                      <Link href={`/blog/${post.slug}`}>
-                        <div className="relative h-44 overflow-hidden">
-                          <img
-                            src={post.image}
-                            alt={post.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                          />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
-                          <div className="absolute top-3 left-3">
-                            <span className="text-xs font-bold px-2.5 py-1 rounded-full" style={{ background: "rgba(255,255,255,0.92)", color: "#2983DB" }}>
-                              {post.category}
-                            </span>
-                          </div>
-                        </div>
-                        <div className="p-5">
-                          <div className="flex items-center gap-3 text-xs mb-3" style={{ color: "#8CA0B5" }}>
-                            <span className="flex items-center gap-1">
-                              <Calendar className="w-3.5 h-3.5" />
-                              {new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
-                            </span>
-                            <span className="flex items-center gap-1">
-                              <Clock className="w-3.5 h-3.5" />
-                              {post.readTime}
-                            </span>
-                          </div>
-                          <h3 className="text-base font-bold mb-2 line-clamp-2" style={{ color: "#0D1B2E" }}>
-                            {post.title}
-                          </h3>
-                          <p className="text-sm line-clamp-2 mb-4" style={{ color: "#4A6080" }}>{post.excerpt}</p>
-                          <div className="flex items-center gap-1 text-sm font-semibold" style={{ color: "#2983DB" }}>
-                            Read More <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                          </div>
-                        </div>
-                      </Link>
-                    </motion.article>
-                  ))}
-                </div>
-              ) : (
-                <div className="text-center py-16 rounded-2xl" style={{ background: "#F8FBFF", border: "1px solid #E0ECF8" }}>
-                  <Search className="w-12 h-12 mx-auto mb-3" style={{ color: "#B0C0D0" }} />
-                  <p className="font-semibold" style={{ color: "#4A6080" }}>No articles found</p>
-                  <p className="text-sm mt-1" style={{ color: "#8CA0B5" }}>Try a different keyword or category</p>
-                </div>
-              )}
-            </div>
-
-            {/* Sidebar */}
-            <div className="lg:col-span-1 space-y-8">
-
-              {/* Recognition Platforms */}
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                className="rounded-2xl p-6"
-                style={{ border: "1px solid #E0ECF8", background: "#FAFCFF" }}
-              >
-                <div className="flex items-center gap-2 mb-4">
-                  <Award className="w-5 h-5" style={{ color: "#2983DB" }} />
-                  <h3 className="font-bold text-sm" style={{ color: "#0D1B2E" }}>We're Listed On</h3>
-                </div>
-                <div className="grid grid-cols-2 gap-2">
-                  {RECOGNITION_PLATFORMS.map((p) => (
-                    <a
-                      key={p.name}
-                      href={p.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold transition-all hover:-translate-y-0.5 hover:shadow-sm"
-                      style={{ background: "#ffffff", border: "1px solid #E0ECF8", color: p.color }}
-                    >
-                      <span className="text-base">{p.emoji}</span>
-                      <span className="truncate">{p.name}</span>
-                      <ExternalLink className="w-3 h-3 ml-auto opacity-50 shrink-0" />
-                    </a>
-                  ))}
-                </div>
-                <p className="text-xs mt-3" style={{ color: "#B0C0D0" }}>
-                  Building our verified presence across all major platforms.
-                </p>
-              </motion.div>
-
-              {/* Newsletter */}
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.1 }}
-                className="rounded-2xl p-6 text-white"
-                style={{ background: "linear-gradient(135deg, #2983DB, #1A6BB5)" }}
-              >
-                <h3 className="font-bold text-lg mb-2">📧 Stay Updated</h3>
-                <p className="text-sm mb-4 opacity-85">Get weekly insights on web development &amp; tech delivered to your inbox.</p>
-                <div className="space-y-2">
-                  <Input
-                    placeholder="your@email.com"
-                    className="bg-white/15 border-white/20 text-white placeholder:text-white/60"
-                  />
-                  <Button className="w-full font-bold rounded-full" style={{ background: "#B1F51F", color: "#0D1B2E" }}>
-                    Subscribe Free
-                  </Button>
-                </div>
-              </motion.div>
-
-              {/* Popular Tags */}
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.2 }}
-                className="rounded-2xl p-6"
-                style={{ border: "1px solid #E0ECF8", background: "#ffffff" }}
-              >
-                <div className="flex items-center gap-2 mb-4">
-                  <Tag className="w-5 h-5" style={{ color: "#2983DB" }} />
-                  <h3 className="font-bold text-sm" style={{ color: "#0D1B2E" }}>Popular Topics</h3>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {["React", "Flutter", "SEO", "Node.js", "Laravel", "AI Apps", "UI/UX", "Mobile", "Web Development", "APIs"].map((tag) => (
-                    <button
-                      key={tag}
-                      onClick={() => setSearchQuery(tag)}
-                      className="text-xs px-3 py-1.5 rounded-full font-medium transition-all hover:-translate-y-0.5"
-                      style={{ background: "#EEF4FB", color: "#2983DB", border: "1px solid #D0E6FA" }}
-                    >
-                      {tag}
-                    </button>
-                  ))}
-                </div>
-              </motion.div>
-
-              {/* CTA Card */}
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.3 }}
-                className="rounded-2xl p-6 text-center"
-                style={{ background: "#0D1B2E" }}
-              >
-                <div className="text-3xl mb-3">🚀</div>
-                <h3 className="font-bold text-white text-lg mb-2">Start Your Project</h3>
-                <p className="text-sm mb-4" style={{ color: "#8CA0B5" }}>Ready to build something amazing? Get a free consultation today.</p>
-                <Link href="/contact">
-                  <Button className="w-full font-bold rounded-full" style={{ background: "#B1F51F", color: "#0D1B2E" }}>
-                    Get Free Quote
-                  </Button>
-                </Link>
-              </motion.div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <CTASection />
       <Footer />
     </div>
   );
 }
-

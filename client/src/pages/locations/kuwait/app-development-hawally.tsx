@@ -55,15 +55,10 @@ export default function AppDevelopmentHawally() {
     { title: "Retail App Specialists", desc: "E-commerce and retail apps for Hawally's famous shopping district.", icon: <ShoppingBag className="w-5 h-5" />, stats: "15+ Retail Apps" },
     { title: "Arabic-English Bilingual", desc: "Native bilingual apps for Hawally's diverse population.", icon: <Globe className="w-5 h-5" />, stats: "100% Bilingual" },
     { title: "KNET Integration", desc: "Seamless KNET payment integration for all business types.", icon: <CreditCard className="w-5 h-5" />, stats: "KNET Certified" },
-    { title: "Competitive Pricing", desc: "40-50% lower than local agencies with international quality.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
     { title: "Fast Delivery", desc: "Launch your app in 4-6 weeks with agile development.", icon: <Rocket className="w-5 h-5" />, stats: "4-6 Week MVP" },
   ];
 
-  const pricing = [
-    { tier: "Starter", price: "KWD 500 - 1,500", priceINR: "₹1,35,000 - ₹4,00,000", ideal: "Small businesses", features: ["Single platform", "Up to 10 screens", "Arabic + English", "KNET basic", "4-5 weeks", "30 days support"], popular: false },
-    { tier: "Business", price: "KWD 1,500 - 4,000", priceINR: "₹4,00,000 - ₹10,00,000", ideal: "Retail & restaurants", features: ["Android + iOS", "Up to 25 screens", "Premium UI/UX", "Full KNET", "Admin panel", "8-10 weeks", "90 days support"], popular: true },
-    { tier: "Enterprise", price: "KWD 4,000 - 10,000", priceINR: "₹10,00,000 - ₹25,00,000", ideal: "Large businesses", features: ["Android + iOS + Web", "Unlimited screens", "AI features", "Multi-location", "Dedicated team", "12-20 weeks", "1 year support"], popular: false },
-  ];
 
   // Extended FAQs (12 questions)
   const faqs = [
@@ -152,7 +147,7 @@ export default function AppDevelopmentHawally() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-blue-400">25+</div><div className="text-sm text-slate-400">Hawally Apps</div></div>
-              <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-indigo-400">KWD 500</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-indigo-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-blue-400">4-6</div><div className="text-sm text-slate-400">Week MVP</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-indigo-400">40%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -194,16 +189,6 @@ export default function AppDevelopmentHawally() {
           <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Why Hawally Businesses Choose Us</h2></div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {whyChooseUs.map((item, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className="bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-blue-500/50"><div className="flex items-center gap-4 mb-4"><div className="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-400">{item.icon}</div><div className="text-sm font-bold text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full">{item.stats}</div></div><h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3><p className="text-slate-400">{item.desc}</p></motion.div>))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Hawally App Development Pricing</h2></div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((p, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className={`bg-slate-800/50 border rounded-xl p-6 relative ${p.popular ? 'border-blue-500 ring-2 ring-blue-500/20' : 'border-slate-700'}`}>{p.popular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>)}<h3 className="text-xl font-semibold text-white mb-1">{p.tier}</h3><p className="text-sm text-slate-400 mb-2">{p.ideal}</p><div className="text-2xl font-bold text-blue-400">{p.price}</div><div className="text-sm text-slate-500 mb-4">{p.priceINR}</div><ul className="space-y-3 mb-6">{p.features.map((f, j) => (<li key={j} className="flex items-start gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-blue-400 mt-0.5" />{f}</li>))}</ul><Button className={`w-full ${p.popular ? 'bg-gradient-to-r from-blue-600 to-indigo-600' : 'bg-slate-700'}`}><Link href="/contact">Get Started</Link></Button></motion.div>))}
           </div>
         </div>
       </section>

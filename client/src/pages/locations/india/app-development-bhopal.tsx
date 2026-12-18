@@ -98,8 +98,8 @@ export default function AppDevelopmentBhopal() {
       stats: "15+ Govt Projects"
     },
     { 
-      title: "Affordable Central India Pricing", 
-      desc: "Bhopal offers excellent value compared to metros. Our competitive pricing allows MP businesses to get premium app development at rates 45-50% lower than Delhi or Mumbai without compromising on quality.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "45-50% Savings"
     },
@@ -129,30 +129,6 @@ export default function AppDevelopmentBhopal() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup App", 
-      price: "₹25,000 - ₹80,000", 
-      ideal: "Early-stage startups & MVPs",
-      features: ["Single platform (Android OR iOS)", "Up to 12 screens", "Basic UI/UX design", "User authentication", "Push notifications", "Basic analytics", "3-5 weeks delivery", "30 days support", "Source code ownership"],
-      popular: false
-    },
-    { 
-      tier: "Business App", 
-      price: "₹80,000 - ₹2,00,000", 
-      ideal: "Growing businesses & SMEs",
-      features: ["Android + iOS apps", "Up to 25 screens", "Premium UI/UX design", "Payment integration", "Admin dashboard", "API development", "Advanced analytics", "6-10 weeks delivery", "90 days support"],
-      popular: true
-    },
-    { 
-      tier: "Enterprise App", 
-      price: "₹2,00,000 - ₹5,00,000+", 
-      ideal: "Large corporations & government",
-      features: ["Android + iOS + Web", "Unlimited screens", "Custom UI/UX", "AI/ML integration", "Enterprise backend", "Third-party integrations", "Enterprise security", "10-16 weeks delivery", "1 year support"],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -183,7 +159,7 @@ export default function AppDevelopmentBhopal() {
   const faqs = [
     {
       question: "How much does app development cost in Bhopal?",
-      answer: "App development in Bhopal costs ₹25,000 to ₹5,00,000+ depending on complexity. Startup apps with basic features cost ₹25,000-₹80,000 and take 3-5 weeks. Business apps with full features for both platforms cost ₹80,000-₹2,00,000. Enterprise apps with AI, complex backends, and integrations cost ₹2,00,000-₹5,00,000+. Bhopal offers 45-50% savings compared to Delhi."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you work on government projects?",
@@ -239,7 +215,7 @@ export default function AppDevelopmentBhopal() {
     },
     {
       question: "What makes you different from other Bhopal app development companies?",
-      answer: "Three key differentiators: 1) Government Expertise: Extensive experience with MP government projects and compliance. 2) Central India Focus: Deep understanding of MP's business landscape and local needs. 3) Quality at Value: Metro-quality development at Bhopal pricing with local support."
+      answer: "Two key differentiators: 1) Government Expertise: Extensive experience with MP government projects and compliance. 2) Central India Focus: Deep understanding of MP's business landscape and local needs."
     },
   ];
 
@@ -264,7 +240,7 @@ export default function AppDevelopmentBhopal() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Bhopal | Mobile App Developers MP | Web Nova Crew" description="Top app development company in Bhopal. Android, iOS, Flutter apps for government, businesses in MP Nagar, Arera Colony. ₹25,000 onwards." keywords="app development Bhopal, mobile app developers Bhopal, MP app development, government app Bhopal" />
+      <SEO title="App Development Company in Bhopal | Mobile App Developers MP | Web Nova Crew" description="Top app development company in Bhopal. Android, iOS, Flutter apps for government, businesses in MP Nagar, Arera Colony." keywords="app development Bhopal, mobile app developers Bhopal, MP app development, government app Bhopal" />
       <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Bhopal", url: "https://webnovacrew.com/locations/app-development-bhopal" }]} />
       <ServiceSchema serviceName="App Development in Bhopal" serviceDescription="Professional mobile app development for Bhopal businesses." serviceUrl="https://webnovacrew.com/locations/app-development-bhopal" />
       <Navbar />
@@ -283,7 +259,7 @@ export default function AppDevelopmentBhopal() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-fuchsia-500/20"><div className="text-3xl font-bold text-fuchsia-400">20+</div><div className="text-sm text-slate-400">Bhopal Apps</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-fuchsia-500/20"><div className="text-3xl font-bold text-pink-400">₹25K</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-fuchsia-500/20"><div className="text-3xl font-bold text-pink-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-fuchsia-500/20"><div className="text-3xl font-bold text-fuchsia-400">3-10</div><div className="text-sm text-slate-400">Weeks</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-fuchsia-500/20"><div className="text-3xl font-bold text-pink-400">50%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -439,26 +415,6 @@ export default function AppDevelopmentBhopal() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Bhopal App Development Pricing</h2><p className="text-xl text-slate-400 max-w-3xl mx-auto">45-50% savings compared to Delhi with metro-quality development.</p></div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-fuchsia-500 ring-2 ring-fuchsia-500/20' : 'border-slate-700 hover:border-fuchsia-500/50'}`}>
-                {plan.popular && (<div className="text-center mb-4"><span className="bg-fuchsia-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span></div>)}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-fuchsia-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">{plan.features.map((feature, i) => (<li key={i} className="flex items-start gap-3 text-slate-300"><CheckCircle2 className="w-5 h-5 text-fuchsia-400 mt-0.5 flex-shrink-0" /><span>{feature}</span></li>))}</ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-fuchsia-600 to-pink-600' : 'bg-slate-700 hover:bg-slate-600'}`}><Link href="/contact">Get Started</Link></Button>
               </motion.div>
             ))}
           </div>

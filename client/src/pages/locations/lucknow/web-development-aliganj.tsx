@@ -11,12 +11,12 @@ import { FounderBio } from "@/components/sections/FounderBio";
 
 export default function WebDevelopmentAliganj() {
   const services = [
-    { title: "Affordable Business Websites", desc: "Budget-friendly yet professional websites for Aliganj's small business community. We understand that local shops, coaching centers, and service providers need affordable digital solutions. Our websites start at just ₹12,000 with free hosting for the first year, SEO optimization, and mobile responsiveness included.", icon: <Globe className="w-6 h-6" />, features: ["₹12K Starting", "Free Hosting 1yr", "SEO Optimized", "Mobile Responsive", "WhatsApp Integration", "Contact Forms"] },
+    { title: "Affordable Business Websites", desc: "Budget-friendly yet professional websites for Aliganj's small business community. We understand that local shops, coaching centers, and service providers need affordable digital solutions.", icon: <Globe className="w-6 h-6" />, features: ["Free Hosting 1yr", "SEO Optimized", "Mobile Responsive", "WhatsApp Integration", "Contact Forms"] },
     { title: "Education & Coaching Apps", desc: "Learning apps for Aliganj's coaching centers and educational institutions. Live class streaming, test series with analytics, student progress tracking, video course hosting, and online payment integration. Our education apps help Aliganj coaching centers reach students beyond their physical location.", icon: <BookOpen className="w-6 h-6" />, features: ["Live Classes", "Test Series", "Student Tracking", "Payment Integration", "Parent Dashboard", "Analytics"] },
     { title: "Government Service Portals", desc: "Digital platforms for Aliganj's government offices and public service institutions. We build citizen service portals with document management, RTI integration, complaint registration, and status tracking. Our government solutions are secure, accessible, and compliant with digital India standards.", icon: <Building2 className="w-6 h-6" />, features: ["Citizen Services", "Document Management", "RTI Integration", "Status Tracking", "Secure Portal", "Accessibility"] },
     { title: "Legal Services Websites", desc: "Professional websites for Aliganj's legal practitioners and law firms. Features include practice area showcases, appointment booking, case status portals for clients, document sharing, and lawyer profile pages. We create authoritative online presence that builds trust with potential clients.", icon: <Scale className="w-6 h-6" />, features: ["Practice Areas", "Appointment Booking", "Case Portal", "Document Sharing", "Lawyer Profiles", "Review System"] },
     { title: "Healthcare & Clinic Solutions", desc: "Patient management and appointment booking systems for Aliganj's clinics and healthcare providers. Online scheduling, telemedicine, digital health records, and pharmacy integration. We help Aliganj's doctors and clinics modernize their patient experience.", icon: <Heart className="w-6 h-6" />, features: ["Appointment Booking", "Telemedicine", "Health Records", "Pharmacy Orders", "Doctor Profiles", "Reminders"] },
-    { title: "Local SEO & Digital Marketing", desc: "Budget-friendly digital marketing packages for Aliganj businesses. We optimize Google Business Profiles for 'near me' searches, manage social media, and run affordable Google Ads campaigns. Our Aliganj clients see 2x more foot traffic within 60 days.", icon: <Target className="w-6 h-6" />, features: ["GMB Optimization", "Local SEO", "Social Media", "Google Ads", "WhatsApp Marketing", "₹5K/Month Start"] },
+    { title: "Local SEO & Digital Marketing", desc: "Budget-friendly digital marketing packages for Aliganj businesses. We optimize Google Business Profiles for 'near me' searches, manage social media, and run affordable Google Ads campaigns. Our Aliganj clients see 2x more foot traffic within 60 days.", icon: <Target className="w-6 h-6" />, features: ["GMB Optimization", "Local SEO", "Social Media", "Google Ads", "WhatsApp Marketing"] },
   ];
 
   const caseStudies = [
@@ -25,10 +25,10 @@ export default function WebDevelopmentAliganj() {
   ];
 
   const faqs = [
-    { question: "Which is the best web development company in Aliganj?", answer: "Web Nova Crew is the most trusted web development company in Aliganj, Lucknow. We offer affordable website solutions starting at ₹12,000 for small businesses and educational institutions. Our local expertise and budget-friendly pricing make us the top choice for Aliganj businesses." },
-    { question: "How much does a website cost in Aliganj?", answer: "Website development in Aliganj starts at ₹12,000 for basic business sites with free hosting for the first year. Professional websites with SEO cost ₹25,000-₹80,000, and e-commerce sites start at ₹50,000. We offer EMI options for businesses with budget constraints." },
-    { question: "Can you build an app for my Aliganj coaching center?", answer: "We build education apps for Aliganj coaching centers with live class streaming, test series, student management, and payment integration. Starting at ₹40,000 with 15-day delivery. Our coaching apps have enrolled 8,000+ students for Aliganj institutes." },
-    { question: "Do you offer affordable digital marketing in Aliganj?", answer: "We offer budget-friendly digital marketing packages for Aliganj businesses starting at ₹5,000/month including social media management, local SEO, Google Ads, and WhatsApp marketing. Our clients see 2x more enquiries within 60 days." },
+    { question: "Which is the best web development company in Aliganj?", answer: "Web Nova Crew is the most trusted web development company in Aliganj, Lucknow." },
+    { question: "How much does a website cost in Aliganj?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Can you build an app for my Aliganj coaching center?", answer: "We build education apps for Aliganj coaching centers with live class streaming, test series, student management, and payment integration. Our coaching apps have enrolled 8,000+ students for Aliganj institutes." },
+    { question: "Do you offer affordable digital marketing in Aliganj?", answer: "Our clients see 2x more enquiries within 60 days." },
     { question: "Can you create a government service portal in Aliganj?", answer: "We develop government service portals with citizen services, document management, RTI integration, and complaint tracking. Our solutions are secure, accessible, and compliant with Digital India standards. Contact us for custom quotes." },
     { question: "How quickly can you deliver a website in Aliganj?", answer: "Basic business websites take 5-7 days, professional websites take 2-3 weeks, and complex applications take 4-8 weeks. We also offer express delivery for urgent requirements." },
   ];
@@ -44,7 +44,7 @@ export default function WebDevelopmentAliganj() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="Best Web Development Company in Aliganj, Lucknow | Affordable | Web Nova Crew"
-        description="Affordable web development company in Aliganj, Lucknow. Websites from ₹12,000. Coaching apps, clinic websites, government portals. Free hosting 1st year. 50+ Aliganj clients."
+        description="Affordable web development company in Aliganj, Lucknow. Coaching apps, clinic websites, government portals. Free hosting 1st year. 50+ Aliganj clients."
         keywords="web development company in Aliganj, app developer in Aliganj Lucknow, digital marketing agency Aliganj, affordable website developer Aliganj, IT company Aliganj Lucknow, coaching app developer Aliganj"
       />
       <LocalBusinessSchema />
@@ -68,7 +68,7 @@ export default function WebDevelopmentAliganj() {
               Affordable Web Development in Aliganj
             </h1>
             <p className="text-xl md:text-2xl text-slate-300 mb-4 leading-relaxed">
-              Aliganj's <span className="text-violet-400 font-semibold">coaching centers, clinics & small businesses</span> deserve affordable digital solutions. Websites from <span className="text-purple-400 font-semibold">₹12,000 with free hosting</span>.
+              Aliganj's <span className="text-violet-400 font-semibold">coaching centers, clinics & small businesses</span> deserve affordable digital solutions.
             </p>
             <p className="text-lg text-slate-400 mb-8">Serving educational institutions, government offices & local businesses in Aliganj.</p>
             <div className="flex flex-wrap gap-4 justify-center mb-12">
@@ -77,7 +77,7 @@ export default function WebDevelopmentAliganj() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-violet-500/20"><div className="text-3xl font-bold text-violet-400 mb-1">50+</div><div className="text-sm text-slate-400">Aliganj Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-violet-500/20"><div className="text-3xl font-bold text-purple-400 mb-1">₹12K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-violet-500/20"><div className="text-3xl font-bold text-purple-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-violet-500/20"><div className="text-3xl font-bold text-violet-400 mb-1">5-7</div><div className="text-sm text-slate-400">Days Delivery</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-violet-500/20"><div className="text-3xl font-bold text-purple-400 mb-1">Free</div><div className="text-sm text-slate-400">Hosting 1st Year</div></div>
             </div>
@@ -147,7 +147,7 @@ export default function WebDevelopmentAliganj() {
       <section className="py-20 bg-gradient-to-br from-violet-950/50 to-purple-950/50 border-t border-slate-800">
         <div className="container mx-auto max-w-4xl px-4 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">Ready to Go Digital? Affordable Solutions for Aliganj</h2>
-          <p className="text-xl text-slate-300 mb-8">Websites from ₹12,000 • Free hosting • 5-7 day delivery</p>
+          <p className="text-xl text-slate-300 mb-8">Free hosting • 5-7 day delivery</p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Button size="lg" className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-700 hover:to-purple-700 text-white px-8"><Link href="/contact" className="flex items-center gap-2"><Phone className="w-5 h-5" />Get Free Quote</Link></Button>
             <a href="tel:+919872364476"><Button size="lg" variant="outline" className="border-slate-600 hover:bg-slate-800 text-white"><Phone className="w-5 h-5 mr-2" />+91 98723 64476</Button></a>

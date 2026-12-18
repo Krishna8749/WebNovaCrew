@@ -32,21 +32,38 @@
   --color-chart-3: hsl(var(--chart-3));
   --color-chart-4: hsl(var(--chart-4));
   --color-chart-5: hsl(var(--chart-5));
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --font-hand: 'Kalam', 'Segoe Print', cursive;
+
+  /* Home palette ("drafting sheets"): white panels on a fog canvas, ink for text
+     only (never a background), and one cobalt-blue accent used sparingly. */
+  --color-paper: #ffffff;
+  --color-surface: #f6f8fc;
+  --color-ink: #16181d;
+  --color-brand: #2f5bea;
+  --color-brand-deep: #2347c9;
+  --color-brand-soft: #e9eefc;
+  --color-signal: #ff6b4a;
+  --color-signal-soft: #fff1ec;
+  --color-line: #e5e9f1;
+  /* One soft blue for every tinted section; the sections differ in style, not colour. */
+  --color-tint: #f4f7fe;
 }
 
 /* LIGHT MODE */
 :root {
-  /* Blue Brand Color */
-  --primary: 221 83% 53%; /* Blue-600 */
+  /* Brand: cobalt primary */
+  --primary: 226 82% 55%; /* #2F5BEA cobalt */
   --primary-foreground: 0 0% 100%;
 
-  /* Lime Green Accent */
-  --secondary: 84 81% 65%; /* Lime-400 */
-  --secondary-foreground: 222 47% 11%;
+  /* Neutral secondary (yellow is never used as a background) */
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 4%;
 
   /* Clean Light Backgrounds */
-  --background: 210 40% 98%; /* Slate-50 */
-  --foreground: 222 47% 11%; /* Slate-900 */
+  --background: 0 0% 100%;
+  --foreground: 225 14% 10%; /* ink #16181D */
 
   --card: 0 0% 100%;
   --card-foreground: 222 47% 11%;
@@ -65,7 +82,7 @@
 
   --border: 214.3 31.8% 91.4%;
   --input: 214.3 31.8% 91.4%;
-  --ring: 221 83% 53%;
+  --ring: 226 82% 55%;
 
   --radius: 0.5rem;
   
@@ -75,7 +92,7 @@
   --chart-4: 43 74% 66%;
   --chart-5: 27 87% 67%;
 
-  --font-sans: 'Poppins', 'Inter', sans-serif;
+  --font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
 }
 
 .dark {
@@ -114,17 +131,19 @@
     box-sizing: border-box;
   }
   
+  /* overflow-x: clip, not hidden: "hidden" on both html and body turns body into its
+     own scroll box, which silently breaks every position: sticky on the site. */
   html {
     scroll-behavior: smooth;
     font-size: 16px;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
   
   body {
     @apply font-sans antialiased bg-background text-foreground;
     font-size: 16px;
     line-height: 1.7;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   /* Responsive typography with clamp */
@@ -180,8 +199,8 @@
 }
 
 @keyframes glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(163, 230, 53, 0.3); }
-  50% { box-shadow: 0 0 40px rgba(163, 230, 53, 0.6); }
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 214, 10, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(255, 214, 10, 0.6); }
 }
 
 @keyframes shimmer {
@@ -222,7 +241,53 @@
   }
 }
 
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* Light dotted grid used behind home page sections */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(22, 24, 29, 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Fine line grid for the home hero */
+.bg-line-grid {
+  background-image:
+    linear-gradient(rgba(11, 15, 25, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 15, 25, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Agent face blink (hero): eyes squash briefly every few seconds */
+@keyframes agent-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+.agent-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: agent-blink 4s ease-in-out infinite;
+}
+
+/* Outlined display text (section watermarks, big step numbers) */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px currentColor;
+}
+
+/* White dot grid for dark panels */
+.bg-dot-grid-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
 /* Utility Classes */
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
 .animate-float {
   animation: float 6s ease-in-out infinite;
 }
@@ -290,7 +355,7 @@
 
 /* Gradient Text */
 .gradient-text {
-  background: linear-gradient(135deg, #3b82f6, #06b6d4, #a3e635);
+  background: linear-gradient(135deg, #2f5bea, #6b8cff);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -334,14 +399,6 @@ img {
   transition: opacity 0.3s ease;
 }
 
-img[loading] {
-  opacity: 0;
-}
-
-img:not([loading]) {
-  opacity: 1;
-}
-
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -353,12 +410,12 @@ img:not([loading]) {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #3b82f6, #06b6d4);
+  background: #c8cfdc;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #2563eb, #0891b2);
+  background: #2f5bea;
 }
 
 /* Utility to prevent horizontal overflow */
@@ -369,7 +426,7 @@ img:not([loading]) {
 /* Mobile-specific improvements */
 @media (max-width: 768px) {
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
   }
   
   .container {
@@ -396,12 +453,134 @@ img:not([loading]) {
 
 /* Focus States */
 *:focus-visible {
-  outline: 2px solid #3b82f6;
+  outline: 2px solid #2f5bea;
   outline-offset: 2px;
 }
 
 /* Selection Color */
 ::selection {
-  background: rgba(163, 230, 53, 0.3);
-  color: #1e293b;
+  background: #2f5bea;
+  color: #ffffff;
+}
+
+/* ------------------------------------------------------------------
+   Home layout system. One set of measurements, so the header, hero and every
+   section share the same edges: side padding 20 / 40 / 64px (.sect),
+   content 1280px (.wrap), section rhythm 64 / 96px (.panel-y).
+   Sections are open and full width; .panel is only for real cards.
+   ------------------------------------------------------------------ */
+@layer components {
+  /* Section side padding: open full-width sections, same edges as the header. */
+  .sect { padding-inline: 1.25rem; }
+  .frame { padding-inline: 0.75rem; }
+  .panel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 28px;
+    border: 1px solid var(--color-line);
+    background: #ffffff;
+  }
+  .panel-x { padding-inline: 1.5rem; }
+  .panel-y { padding-block: 4rem; }
+  .wrap { margin-inline: auto; width: 100%; max-width: 1280px; }
+  .stack > * + * { margin-top: 0.75rem; }
+
+  .t-h2 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 3.4vw, 3.15rem);
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+  .t-lead { font-size: 1.0625rem; line-height: 1.65; color: rgb(22 24 29 / 0.64); }
+
+  @media (min-width: 640px) {
+    .frame { padding-inline: 1rem; }
+    .sect { padding-inline: 2.5rem; }
+    .panel-x { padding-inline: 2.5rem; }
+    .stack > * + * { margin-top: 1rem; }
+  }
+  @media (min-width: 768px) { .panel-y { padding-block: 6rem; } }
+  @media (min-width: 1024px) { .panel-x { padding-inline: 3.5rem; } .sect { padding-inline: 4rem; } }
+}
+
+/* Tinted section backgrounds: same soft blue, a different treatment per section. */
+@layer components {
+  .bg-tint-plain { background-color: var(--color-tint); }
+  /* The second colour, coral: a warm section tint, and the "pop" card (coloured outline with a
+     hard offset shadow that presses in on hover). Add .pop-coral for the coral version. */
+  .bg-tint-warm { background-color: #fff6f1; }
+  .bg-tint-violet { background-color: #fbfaff; }
+  .pop {
+    --pop: var(--color-brand);
+    border: 1.5px solid var(--pop);
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 5px 5px 0 0 var(--pop);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .pop-coral { --pop: var(--color-signal); }
+  .pop:hover { transform: translate(3px, 3px); box-shadow: 2px 2px 0 0 var(--pop); }
+  /* Blueprint grid that fades out towards the edges */
+  .bg-tint-grid {
+    background-color: var(--color-tint);
+    background-image:
+      radial-gradient(ellipse 70% 65% at 50% 40%, transparent 0%, var(--color-tint) 78%),
+      linear-gradient(rgba(47, 91, 234, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(47, 91, 234, 0.07) 1px, transparent 1px);
+    background-size: 100% 100%, 48px 48px, 48px 48px;
+  }
+  /* White light falling from the top centre */
+  .bg-tint-glow {
+    background: radial-gradient(ellipse 60% 70% at 50% 0%, #ffffff 0%, transparent 72%), var(--color-tint);
+  }
+  /* White at the top, blue at the bottom */
+  .bg-tint-fade { background: linear-gradient(180deg, #ffffff 0%, var(--color-tint) 100%); }
+  /* Soft white and deeper-blue washes in opposite corners */
+  .bg-tint-corner {
+    background:
+      radial-gradient(ellipse 55% 80% at 100% 100%, #e8eefd 0%, transparent 70%),
+      radial-gradient(ellipse 45% 70% at 0% 0%, #ffffff 0%, transparent 70%),
+      var(--color-tint);
+  }
+}
+
+/* Hero: engineering graph paper (24px grid, stronger line every 96px) with a soft
+   white clearing behind the copy so the text stays easy to read. */
+.hero-paper {
+  background-color: #fbfcfe;
+  background-image:
+    radial-gradient(ellipse 50% 75% at 20% 50%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0) 72%),
+    linear-gradient(rgba(47, 91, 234, 0.085) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 91, 234, 0.085) 1px, transparent 1px),
+    linear-gradient(rgba(47, 91, 234, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 91, 234, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+  background-position: 0 0, -1px -1px, -1px -1px, -1px -1px, -1px -1px;
+}
+
+/* Design-tool rulers for the hero canvas: a minor tick every 8px, a major one every 40px.
+   Both start 24px in, after the corner square. */
+.ruler-h {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(22, 24, 29, 0.28) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(90deg, rgba(22, 24, 29, 0.14) 0 1px, transparent 1px 8px);
+  background-size: 100% 9px, 100% 4px;
+  background-position: 24px 100%, 24px 100%;
+  background-repeat: repeat-x;
+}
+.ruler-v {
+  background-image:
+    repeating-linear-gradient(180deg, rgba(22, 24, 29, 0.28) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(180deg, rgba(22, 24, 29, 0.14) 0 1px, transparent 1px 8px);
+  background-size: 9px 100%, 4px 100%;
+  background-position: 100% 24px, 100% 24px;
+  background-repeat: repeat-y;
+}
+
+/* Ruler ticks: a small tick every 12px along a hairline (process timeline). */
+.ruler-ticks {
+  background-image: repeating-linear-gradient(90deg, rgba(22, 24, 29, 0.18) 0 1px, transparent 1px 12px);
 }

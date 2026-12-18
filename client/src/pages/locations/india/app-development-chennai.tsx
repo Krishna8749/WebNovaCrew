@@ -114,8 +114,8 @@ export default function AppDevelopmentChennai() {
       stats: "35+ Enterprise Clients"
     },
     { 
-      title: "30-40% Cost Advantage", 
-      desc: "While maintaining the quality expected by OMR companies, we offer significant cost savings compared to agencies based in Tidel Park or Guindy. Our efficient processes and experienced team mean you get premium quality at competitive prices with complete transparency.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "Average 35% Savings"
     },
@@ -133,30 +133,6 @@ export default function AppDevelopmentChennai() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup App", 
-      price: "₹40,000 - ₹1,25,000", 
-      ideal: "Early-stage startups & MVPs",
-      features: ["Single platform (Android OR iOS)", "Up to 12 screens", "Basic UI/UX design", "User authentication", "Push notifications", "Basic analytics", "3-5 weeks delivery", "30 days support", "Source code ownership"],
-      popular: false
-    },
-    { 
-      tier: "Business App", 
-      price: "₹1,25,000 - ₹3,00,000", 
-      ideal: "Growing businesses & funded startups",
-      features: ["Android + iOS apps", "Up to 25 screens", "Premium UI/UX design", "Payment integration", "Admin dashboard", "API development", "Advanced analytics", "6-10 weeks delivery", "90 days support"],
-      popular: true
-    },
-    { 
-      tier: "Enterprise App", 
-      price: "₹3,00,000 - ₹7,00,000+", 
-      ideal: "Large corporations & complex apps",
-      features: ["Android + iOS + Web", "Unlimited screens", "Custom UI/UX", "AI/ML integration", "Enterprise backend", "Third-party integrations", "Enterprise security", "10-16 weeks delivery", "1 year support"],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -187,7 +163,7 @@ export default function AppDevelopmentChennai() {
   const faqs = [
     {
       question: "How much does app development cost in Chennai?",
-      answer: "App development in Chennai costs ₹40,000 to ₹7,00,000+ depending on complexity. Startup apps with basic features cost ₹40,000-₹1,25,000 and take 3-5 weeks. Business apps with full features for both platforms cost ₹1,25,000-₹3,00,000. Enterprise apps with AI, IoT, and complex integrations cost ₹3,00,000-₹7,00,000+. We offer 30-40% lower pricing than typical OMR and Guindy agencies while delivering premium quality."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you build apps for the automobile industry in Chennai?",
@@ -270,7 +246,7 @@ export default function AppDevelopmentChennai() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Chennai | Mobile App Developers OMR | Web Nova Crew"
-        description="Top app development company in Chennai. Android, iOS, Flutter apps for IT companies, automobile, manufacturing in OMR, Guindy, Tidel Park. ₹40,000 onwards."
+        description="Top app development company in Chennai. Android, iOS, Flutter apps for IT companies, automobile, manufacturing in OMR, Guindy, Tidel Park."
         keywords="app development company Chennai, mobile app developers Chennai, OMR app development, Guindy app developers, Flutter developers Chennai, automobile app development Chennai"
       />
       <LocalBusinessSchema />
@@ -330,8 +306,8 @@ export default function AppDevelopmentChennai() {
                 <div className="text-sm text-slate-400">Chennai Apps</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-yellow-500/20">
-                <div className="text-3xl font-bold text-amber-400 mb-1">₹40K</div>
-                <div className="text-sm text-slate-400">Starting Price</div>
+                <div className="text-3xl font-bold text-amber-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-yellow-500/20">
                 <div className="text-3xl font-bold text-yellow-400 mb-1">3-10</div>
@@ -494,26 +470,6 @@ export default function AppDevelopmentChennai() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Chennai App Development Pricing</h2><p className="text-xl text-slate-400 max-w-3xl mx-auto">Transparent pricing. 30-40% lower than typical OMR agencies.</p></div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-yellow-500 ring-2 ring-yellow-500/20' : 'border-slate-700 hover:border-yellow-500/50'}`}>
-                {plan.popular && (<div className="text-center mb-4"><span className="bg-yellow-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span></div>)}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-yellow-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">{plan.features.map((feature, i) => (<li key={i} className="flex items-start gap-3 text-slate-300"><CheckCircle2 className="w-5 h-5 text-yellow-400 mt-0.5 flex-shrink-0" /><span>{feature}</span></li>))}</ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-yellow-600 to-amber-600' : 'bg-slate-700 hover:bg-slate-600'}`}><Link href="/contact">Get Started</Link></Button>
               </motion.div>
             ))}
           </div>

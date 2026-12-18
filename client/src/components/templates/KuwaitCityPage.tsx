@@ -42,7 +42,7 @@ export function KuwaitCityPage({ city }: KuwaitCityPageProps) {
     { title: `${city.name} Expertise`, desc: "Deep understanding of Kuwait market and culture", icon: <MapPin className="w-5 h-5" /> },
     { title: "Arabic + English Team", desc: "Bilingual development and support", icon: <Globe className="w-5 h-5" /> },
     { title: "Fast Delivery", desc: "Launch in 15-60 days", icon: <Rocket className="w-5 h-5" /> },
-    { title: "Kuwait Pricing", desc: "200-4,500 KWD transparent pricing", icon: <Star className="w-5 h-5" /> },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" /> },
     { title: "Local Support", desc: "Kuwait business hours support", icon: <Users className="w-5 h-5" /> },
     { title: "Secure & Compliant", desc: "Enterprise-grade security", icon: <Shield className="w-5 h-5" /> },
   ];
@@ -50,7 +50,7 @@ export function KuwaitCityPage({ city }: KuwaitCityPageProps) {
   const faqs = [
     {
       question: `How much does app development cost in ${city.name}, Kuwait?`,
-      answer: `App development costs in ${city.name} range from 200 KWD to 4,500 KWD depending on features and complexity. Simple apps start at 200-600 KWD, business apps cost 650-1,400 KWD, and premium AI apps cost 1,500-4,500 KWD.`
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: `Do you provide Arabic language support for ${city.name} apps?`,
@@ -74,7 +74,7 @@ export function KuwaitCityPage({ city }: KuwaitCityPageProps) {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title={`App Development Company in ${city.name}, Kuwait | Mobile App Developers`}
-        description={`Leading app development company in ${city.name}, Kuwait. We build Arabic + English apps with KNET integration for ${city.governorate}. ${city.industries.slice(0, 3).join(', ')}. 200 KWD onwards.`}
+        description={`Leading app development company in ${city.name}, Kuwait. We build Arabic + English apps with KNET integration for ${city.governorate}. ${city.industries.slice(0, 3).join(', ')}.`}
         keywords={city.keywords.join(', ')}
       />
       <LocalBusinessSchema />
@@ -141,8 +141,8 @@ export function KuwaitCityPage({ city }: KuwaitCityPageProps) {
                 <div className="text-sm text-slate-400">Kuwait Apps</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">200</div>
-                <div className="text-sm text-slate-400">KWD Starting</div>
+                <div className="text-3xl font-bold text-teal-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-emerald-400 mb-1">15-60</div>
@@ -362,8 +362,8 @@ export function KuwaitCityPage({ city }: KuwaitCityPageProps) {
               </Link>
             </Button>
             <Button size="lg" variant="outline" className="border-slate-600 hover:bg-slate-800 text-white">
-              <Link href="/pricing">
-                View Kuwait Pricing
+              <Link href="/contact">
+                Get a Quote
               </Link>
             </Button>
           </div>

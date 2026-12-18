@@ -111,13 +111,13 @@ export default function AppDevelopmentBangalore() {
     },
     { 
       title: "Investor-Ready Apps", 
-      desc: "We've helped startups raise over ₹100Cr collectively with apps we've built. We understand what makes an app investor-ready: clean codebase, scalable architecture, impressive UI/UX, and solid metrics infrastructure. We can also support you during technical due diligence, explaining architecture decisions and demonstrating code quality to potential investors.",
+      desc: "We understand what makes an app investor-ready: clean codebase, scalable architecture, impressive UI/UX, and solid metrics infrastructure. We can also support you during technical due diligence, explaining architecture decisions and demonstrating code quality to potential investors.",
       icon: <TrendingUp className="w-5 h-5" />,
       stats: "₹100Cr+ Raised by Clients"
     },
     { 
-      title: "Competitive Pricing", 
-      desc: "Bangalore agencies in Koramangala and Indiranagar charge premium rates. We offer the same quality at 30-40% lower costs through efficient processes and an experienced team. For bootstrapped startups, this means more runway. For funded startups, this means better unit economics. We're transparent about pricing with no hidden costs or scope creep surprises.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "30-40% Cost Savings"
     },
@@ -135,62 +135,6 @@ export default function AppDevelopmentBangalore() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup MVP", 
-      price: "₹50,000 - ₹1,50,000", 
-      ideal: "Pre-seed & seed stage startups",
-      features: [
-        "Single platform (Android OR iOS)",
-        "Up to 12 screens",
-        "Core features only",
-        "Basic UI/UX design",
-        "User authentication",
-        "Analytics integration",
-        "3-4 weeks delivery",
-        "30 days support",
-        "Source code ownership"
-      ],
-      popular: false
-    },
-    { 
-      tier: "Growth App", 
-      price: "₹1,50,000 - ₹3,50,000", 
-      ideal: "Funded startups & growing companies",
-      features: [
-        "Android + iOS apps",
-        "Up to 25 screens",
-        "Full feature set",
-        "Premium UI/UX design",
-        "Payment integration",
-        "Admin dashboard",
-        "Push notifications",
-        "6-8 weeks delivery",
-        "90 days support",
-        "Documentation included"
-      ],
-      popular: true
-    },
-    { 
-      tier: "Enterprise App", 
-      price: "₹3,50,000 - ₹8,00,000+", 
-      ideal: "Series A+ startups & enterprises",
-      features: [
-        "Android + iOS + Web",
-        "Unlimited screens",
-        "Complex features",
-        "AI/ML integration",
-        "Custom backend",
-        "Third-party integrations",
-        "Enterprise security",
-        "10-14 weeks delivery",
-        "1 year support",
-        "Dedicated team"
-      ],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -221,11 +165,11 @@ export default function AppDevelopmentBangalore() {
   const faqs = [
     {
       question: "Why should Bangalore startups choose Web Nova Crew for app development?",
-      answer: "We understand Bangalore's startup culture deeply - the pressure of runway, the importance of quick iterations, and what VCs look for in technical due diligence. We've worked with 50+ startups from pre-seed to Series C, helping them build MVPs that secured funding from top VCs like Sequoia, Accel, and Matrix. Our pricing is 30-40% lower than typical Koramangala and Indiranagar agencies while maintaining Silicon Valley quality. We speak startup language and can support you through fundraising, pivots, and scale-up phases."
+      answer: "We understand Bangalore's startup culture deeply - the pressure of runway, the importance of quick iterations, and what VCs look for in technical due diligence. We've worked with 50+ startups from pre-seed to Series C, helping them build MVPs that secured funding from top VCs like Sequoia, Accel, and Matrix. We speak startup language and can support you through fundraising, pivots, and scale-up phases."
     },
     {
       question: "How much does app development cost in Bangalore?",
-      answer: "App development in Bangalore costs ₹50,000 to ₹8,00,000+ depending on complexity. Startup MVPs with core features cost ₹50,000-₹1,50,000 and take 3-4 weeks. Growth apps with full features for both platforms cost ₹1,50,000-₹3,50,000. Enterprise apps with AI, complex backends, and integrations cost ₹3,50,000-₹8,00,000+. We offer competitive pricing compared to agencies in Whitefield, Electronic City, and Koramangala while delivering premium quality."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you work with Bangalore VCs and accelerators?",
@@ -304,7 +248,7 @@ export default function AppDevelopmentBangalore() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Bangalore | Startup App Developers | Web Nova Crew"
-        description="Top app development company in Bangalore for startups & enterprises. Android, iOS, Flutter apps in Koramangala, Whitefield, Electronic City. 50+ startups served. ₹50,000 onwards. Investor-ready MVPs."
+        description="Top app development company in Bangalore for startups & enterprises. Android, iOS, Flutter apps in Koramangala, Whitefield, Electronic City. 50+ startups served. Investor-ready MVPs."
         keywords="app development company Bangalore, mobile app developers Bangalore, startup app development Bangalore, Koramangala app developers, Whitefield app development, Flutter developers Bangalore, MVP development Bangalore"
       />
       <LocalBusinessSchema />
@@ -372,8 +316,8 @@ export default function AppDevelopmentBangalore() {
                 <div className="text-sm text-slate-400">Bangalore Startups</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-purple-500/20">
-                <div className="text-3xl font-bold text-pink-400 mb-1">₹50K</div>
-                <div className="text-sm text-slate-400">MVP Starting</div>
+                <div className="text-3xl font-bold text-pink-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-purple-500/20">
                 <div className="text-3xl font-bold text-purple-400 mb-1">3-6</div>
@@ -672,61 +616,6 @@ export default function AppDevelopmentBangalore() {
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-              Bangalore App Development Pricing
-            </h2>
-            <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-              Transparent pricing designed for startups. 30-40% lower than typical Koramangala agencies.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-purple-500 ring-2 ring-purple-500/20' : 'border-slate-700 hover:border-purple-500/50'}`}
-              >
-                {plan.popular && (
-                  <div className="text-center mb-4">
-                    <span className="bg-purple-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span>
-                  </div>
-                )}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-purple-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">
-                  {plan.features.map((feature, i) => (
-                    <li key={i} className="flex items-start gap-3 text-slate-300">
-                      <CheckCircle2 className="w-5 h-5 text-purple-400 mt-0.5 flex-shrink-0" />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700' : 'bg-slate-700 hover:bg-slate-600'}`}>
-                  <Link href="/contact">Get Started</Link>
-                </Button>
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="mt-12 text-center">
-            <p className="text-slate-400 mb-4">Need a custom quote for your Bangalore startup?</p>
-            <Button variant="outline" className="border-purple-500/50 text-purple-400 hover:bg-purple-500/10">
-              <Link href="/contact" className="flex items-center gap-2">
-                <Phone className="w-4 h-4" /> Request Custom Quote
-              </Link>
-            </Button>
           </div>
         </div>
       </section>

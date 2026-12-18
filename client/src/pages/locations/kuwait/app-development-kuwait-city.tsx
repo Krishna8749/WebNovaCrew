@@ -54,20 +54,15 @@ export default function AppDevelopmentKuwaitCity() {
     { title: "Kuwait Market Experts", desc: "Deep understanding of Kuwait's business culture, regulations, and consumer behavior. We've built 50+ apps for Kuwait businesses.", icon: <Award className="w-5 h-5" />, stats: "50+ Kuwait Apps" },
     { title: "Arabic-First Development", desc: "Native Arabic UI/UX with proper RTL support. Bilingual apps that feel natural to Kuwaiti users.", icon: <Languages className="w-5 h-5" />, stats: "100% Arabic RTL" },
     { title: "KNET Integration Experts", desc: "Seamless KNET payment gateway integration. We're experienced with all Kuwait payment methods.", icon: <CreditCard className="w-5 h-5" />, stats: "KNET Certified" },
-    { title: "Competitive Pricing", desc: "40-50% lower than local Kuwait agencies while maintaining international quality standards.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
     { title: "Fast Delivery", desc: "Agile development with 2-week sprints. Launch your MVP in 4-6 weeks.", icon: <Rocket className="w-5 h-5" />, stats: "4-6 Week MVP" },
     { title: "24/7 Kuwait Support", desc: "Support team available in Kuwait timezone. Arabic and English communication.", icon: <Clock className="w-5 h-5" />, stats: "Kuwait Timezone" },
   ];
 
-  const pricing = [
-    { tier: "Starter", price: "KWD 500 - 1,500", priceINR: "₹1,35,000 - ₹4,00,000", ideal: "Small businesses", features: ["Single platform", "Up to 10 screens", "Arabic + English", "KNET basic", "4-5 weeks", "30 days support"], popular: false },
-    { tier: "Business", price: "KWD 1,500 - 4,000", priceINR: "₹4,00,000 - ₹10,00,000", ideal: "Growing businesses", features: ["Android + iOS", "Up to 25 screens", "Premium UI/UX", "Full KNET integration", "Admin panel", "8-10 weeks", "90 days support"], popular: true },
-    { tier: "Enterprise", price: "KWD 4,000 - 10,000", priceINR: "₹10,00,000 - ₹25,00,000", ideal: "Large enterprises", features: ["Android + iOS + Web", "Unlimited screens", "AI/ML features", "ERP integration", "Dedicated team", "12-20 weeks", "1 year support"], popular: false },
-  ];
 
   // Extended FAQs (15 questions)
   const faqs = [
-    { question: "How much does app development cost in Kuwait City?", answer: "App development in Kuwait City costs KWD 500 to KWD 10,000+ (₹1,35,000 to ₹25,00,000+). Simple apps start at KWD 500-1,500 and take 4-5 weeks. Business apps cost KWD 1,500-4,000 with full features. Enterprise apps with AI and ERP integration cost KWD 4,000-10,000+. We're 40-50% cheaper than local Kuwait agencies." },
+    { question: "How much does app development cost in Kuwait City?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
     { question: "Do you provide Arabic RTL support?", answer: "Yes! All our Kuwait apps include native Arabic RTL (Right-to-Left) support. We design Arabic-first interfaces that feel natural to Kuwaiti users, with proper font rendering, date formats, Islamic calendar support, and cultural considerations." },
     { question: "Can you integrate KNET payment gateway?", answer: "Absolutely! We're certified KNET integration experts. We handle the complete integration including sandbox testing, certification, and go-live support. We also integrate Tap, MyFatoorah, and Apple Pay Kuwait." },
     { question: "Do you build apps compliant with Kuwait regulations?", answer: "Yes! We understand Kuwait's regulatory requirements including CBK (Central Bank of Kuwait) guidelines for fintech, CITRA requirements, PACI integration, and data protection laws. All our apps are built to be compliant." },
@@ -161,7 +156,7 @@ export default function AppDevelopmentKuwaitCity() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400">50+</div><div className="text-sm text-slate-400">Kuwait Apps</div></div>
-              <div className="text-center bg-white/5 rounded-2xl p-6 border border-emerald-500/20"><div className="text-3xl font-bold text-teal-400">KWD 500</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-2xl p-6 border border-emerald-500/20"><div className="text-3xl font-bold text-teal-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400">KNET</div><div className="text-sm text-slate-400">Integrated</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-emerald-500/20"><div className="text-3xl font-bold text-teal-400">عربي</div><div className="text-sm text-slate-400">Arabic RTL</div></div>
             </div>
@@ -203,16 +198,6 @@ export default function AppDevelopmentKuwaitCity() {
           <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Why Kuwait Businesses Choose Us</h2></div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {whyChooseUs.map((item, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className="bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-emerald-500/50"><div className="flex items-center gap-4 mb-4"><div className="w-14 h-14 bg-emerald-500/10 rounded-xl flex items-center justify-center text-emerald-400">{item.icon}</div><div className="text-sm font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full">{item.stats}</div></div><h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3><p className="text-slate-400">{item.desc}</p></motion.div>))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Kuwait City App Development Pricing</h2><p className="text-xl text-slate-400">Transparent pricing in KWD and INR</p></div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((p, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className={`bg-slate-800/50 border rounded-xl p-6 relative ${p.popular ? 'border-emerald-500 ring-2 ring-emerald-500/20' : 'border-slate-700'}`}>{p.popular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>)}<h3 className="text-xl font-semibold text-white mb-1">{p.tier}</h3><p className="text-sm text-slate-400 mb-2">{p.ideal}</p><div className="text-2xl font-bold text-emerald-400">{p.price}</div><div className="text-sm text-slate-500 mb-4">{p.priceINR}</div><ul className="space-y-3 mb-6">{p.features.map((f, j) => (<li key={j} className="flex items-start gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-emerald-400 mt-0.5" />{f}</li>))}</ul><Button className={`w-full ${p.popular ? 'bg-gradient-to-r from-emerald-600 to-teal-600' : 'bg-slate-700'}`}><Link href="/contact">Get Started</Link></Button></motion.div>))}
           </div>
         </div>
       </section>

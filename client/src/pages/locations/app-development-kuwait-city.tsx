@@ -19,7 +19,7 @@ export default function AppDevelopmentKuwaitCity() {
   ];
 
   const faqs = [
-    { question: "What is the cost of app development in Kuwait?", answer: "App development in Kuwait starts from 200 KWD for basic apps to 5,000 KWD+ for enterprise solutions. We offer competitive pricing with premium quality and local market expertise." },
+    { question: "What is the cost of app development in Kuwait?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
     { question: "Do you support Arabic language in apps?", answer: "Yes! All our Kuwait apps support Arabic with proper RTL (Right-to-Left) layout, Arabic fonts, and bilingual (Arabic + English) interfaces. We understand the local market requirements." },
     { question: "Can you integrate KNET payment gateway?", answer: "Absolutely! We have extensive experience integrating KNET, Tap Payments, and other Kuwait payment gateways. We ensure secure, compliant payment processing." },
     { question: "Do you provide support in Kuwait timezone?", answer: "Yes! We provide dedicated support during Kuwait business hours (8 AM - 6 PM AST). Our team is available via WhatsApp, phone, and email for quick responses." },

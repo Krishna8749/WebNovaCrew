@@ -1,209 +1,402 @@
+import { useEffect, useMemo, useState } from "react";
 import { useParams, Link } from "wouter";
+import { motion, useScroll, useSpring } from "framer-motion";
+import Markdown, { type Components } from "react-markdown";
+import remarkGfm from "remark-gfm";
+import { ArrowLeft, ArrowUpRight, Clock, Link2, Check, Linkedin, MessageCircle } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { SEO } from "@/components/seo/Head";
 import { BreadcrumbSchema } from "@/components/seo/SchemaMarkup";
-import { CTASection } from "@/components/sections/CTASection";
-import { motion } from "framer-motion";
-import { Calendar, Clock, ArrowLeft, ArrowRight, Share2, Linkedin, Twitter, Facebook, Tag } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { getPostBySlug, blogPosts } from "@/data/blogPosts";
+import { getPostBySlug, blogPosts, type BlogPost as Post } from "@/data/blogPosts";
+import { AUTHOR_PHOTOS, authorColor, authorInitials, getAuthor } from "@/data/blogAuthors";
+
+const ease = [0.22, 1, 0.36, 1] as const;
+const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+
+/** Same slug rule for the table of contents and the heading ids. */
+const toId = (text: string) =>
+  text.toLowerCase().replace(/[^a-z0-9\s-]/g, "").trim().replace(/\s+/g, "-").slice(0, 80);
+
+/** Plain text of a React children tree (for heading ids). */
+function textOf(node: React.ReactNode): string {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(textOf).join("");
+  if (node && typeof node === "object" && "props" in node) return textOf((node as { props: { children?: React.ReactNode } }).props.children);
+  return "";
+}
+
+/** H2 headings from the markdown, for the table of contents. */
+function getToc(md: string) {
+  return md
+    .split("\n")
+    .filter((l) => /^##\s+/.test(l))
+    .map((l) => l.replace(/^##\s+/, "").replace(/\*\*/g, "").trim())
+    .map((text) => ({ text, id: toId(text) }));
+}
+
+/* ---------- Article typography ---------- */
+
+const mdComponents: Components = {
+  h2: ({ children }) => (
+    <h2 id={toId(textOf(children))} className="mt-14 scroll-mt-28 font-display text-[clamp(1.5rem,2.4vw,1.95rem)] font-semibold leading-[1.2] tracking-[-0.02em] text-ink first:mt-0">
+      {children}
+    </h2>
+  ),
+  h3: ({ children }) => <h3 className="mt-9 font-display text-[1.3rem] font-semibold leading-snug tracking-[-0.01em] text-ink">{children}</h3>,
+  h4: ({ children }) => <h4 className="mt-7 font-display text-[1.1rem] font-semibold text-ink">{children}</h4>,
+  p: ({ children }) => <p className="mt-5 text-[17.5px] leading-[1.8] text-ink/75">{children}</p>,
+  strong: ({ children }) => <strong className="font-semibold text-ink">{children}</strong>,
+  a: ({ href, children }) => {
+    const external = href?.startsWith("http");
+    return (
+      <a
+        href={href}
+        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        className="font-medium text-brand underline decoration-brand/30 decoration-2 underline-offset-4 transition-colors hover:decoration-brand"
+      >
+        {children}
+      </a>
+    );
+  },
+  ul: ({ children }) => (
+    <ul className="mt-5 space-y-2.5 [&>li]:relative [&>li]:pl-6 [&>li]:text-[17px] [&>li]:leading-[1.75] [&>li]:text-ink/75 [&>li]:before:absolute [&>li]:before:left-0 [&>li]:before:top-[0.72em] [&>li]:before:h-1.5 [&>li]:before:w-1.5 [&>li]:before:rounded-full [&>li]:before:bg-brand [&>li]:before:content-['']">
+      {children}
+    </ul>
+  ),
+  ol: ({ children }) => (
+    <ol className="mt-5 list-decimal space-y-2.5 pl-6 marker:font-semibold marker:text-brand [&>li]:pl-1.5 [&>li]:text-[17px] [&>li]:leading-[1.75] [&>li]:text-ink/75">{children}</ol>
+  ),
+  blockquote: ({ children }) => (
+    <blockquote className="mt-8 rounded-r-[16px] border-l-[3px] border-brand bg-brand-soft/60 px-6 py-4 [&>p]:mt-0 [&>p]:text-ink/80">{children}</blockquote>
+  ),
+  table: ({ children }) => (
+    <div className="mt-8 overflow-x-auto rounded-[16px] ring-1 ring-line">
+      <table className="w-full min-w-[520px] border-collapse text-left text-[15px]">{children}</table>
+    </div>
+  ),
+  thead: ({ children }) => <thead className="bg-surface">{children}</thead>,
+  th: ({ children }) => <th className="border-b border-line px-4 py-3 font-semibold text-ink">{children}</th>,
+  td: ({ children }) => <td className="border-b border-line px-4 py-3 align-top text-ink/75 [tr:last-child_&]:border-0">{children}</td>,
+  hr: () => <hr className="my-12 border-line" />,
+  code: ({ children }) => <code className="rounded-[6px] bg-surface px-1.5 py-0.5 font-mono text-[0.9em] text-ink ring-1 ring-line">{children}</code>,
+  pre: ({ children }) => <pre className="mt-6 overflow-x-auto rounded-[16px] bg-[#f6f8fc] p-5 text-[14px] ring-1 ring-line [&_code]:bg-transparent [&_code]:p-0 [&_code]:ring-0">{children}</pre>,
+  img: ({ src, alt }) => <img src={src} alt={alt ?? ""} className="mt-8 w-full rounded-[18px]" loading="lazy" />,
+};
+
+/* ---------- Pieces ---------- */
+
+function AuthorImage({ name, size }: { name: string; size: number }) {
+  const photo = AUTHOR_PHOTOS[name];
+  return photo ? (
+    <img src={photo} alt="" className="shrink-0 rounded-full object-cover" style={{ width: size, height: size }} />
+  ) : (
+    <span className="inline-flex shrink-0 items-center justify-center rounded-full font-display font-semibold text-white" style={{ width: size, height: size, fontSize: size * 0.36, backgroundColor: authorColor(name) }} aria-hidden="true">
+      {authorInitials(name)}
+    </span>
+  );
+}
+
+/** Contents list that highlights the section currently in view. */
+function Toc({ items }: { items: { text: string; id: string }[] }) {
+  const [active, setActive] = useState(items[0]?.id);
+  useEffect(() => {
+    const els = items.map((i) => document.getElementById(i.id)).filter(Boolean) as HTMLElement[];
+    if (!els.length) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) setActive(visible[0].target.id);
+      },
+      { rootMargin: "-20% 0px -70% 0px" },
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, [items]);
+
+  if (!items.length) return null;
+  return (
+    <nav aria-label="On this page">
+      <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-ink/45">On this page</p>
+      <ol className="mt-4 border-l border-line">
+        {items.map((i) => (
+          <li key={i.id}>
+            <a
+              href={`#${i.id}`}
+              title={i.text}
+              onClick={(e) => {
+                const el = document.getElementById(i.id);
+                if (!el) return;
+                e.preventDefault();
+                const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                el.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+                history.replaceState(null, "", `#${i.id}`);
+                setActive(i.id);
+              }}
+              className={`-ml-px block truncate border-l-2 py-[5px] pl-4 text-[13.5px] leading-snug transition-colors ${active === i.id ? "border-brand font-semibold text-ink" : "border-transparent text-ink/55 hover:text-ink"}`}
+            >
+              {i.text}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
+function Share({ post }: { post: Post }) {
+  const [copied, setCopied] = useState(false);
+  const url = `https://webnovacrew.com/blog/${post.slug}`;
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      /* clipboard blocked: nothing to do */
+    }
+  };
+  const btn = "inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-ink/70 ring-1 ring-line transition-colors hover:text-brand hover:ring-brand/40";
+  return (
+    <div className="flex items-center gap-3">
+      <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-ink/45">Share</p>
+      <div className="flex gap-2">
+        <button type="button" onClick={copy} className={btn} aria-label="Copy link">{copied ? <Check className="h-4 w-4 text-[#1A9A5B]" /> : <Link2 className="h-4 w-4" />}</button>
+        <a className={btn} aria-label="Share on LinkedIn" target="_blank" rel="noopener noreferrer" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`}><Linkedin className="h-4 w-4" /></a>
+        <a className={btn} aria-label="Share on WhatsApp" target="_blank" rel="noopener noreferrer" href={`https://wa.me/?text=${encodeURIComponent(`${post.title} ${url}`)}`}><MessageCircle className="h-4 w-4" /></a>
+      </div>
+    </div>
+  );
+}
+
+function AuthorBio({ post }: { post: Post }) {
+  const a = getAuthor(post.author.name);
+  const more = blogPosts.filter((p) => p.author.name === post.author.name && p.id !== post.id).slice(0, 2);
+  return (
+    <section aria-label="About the author" className="mt-16 rounded-[28px] bg-surface p-6 ring-1 ring-line sm:p-8">
+      <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+        <AuthorImage name={post.author.name} size={88} />
+        <div className="min-w-0 flex-1">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-ink/45">Written by</p>
+          <p className="mt-1 font-display text-[22px] font-semibold tracking-[-0.01em] text-ink">{post.author.name}</p>
+          <p className="text-[14.5px] font-medium text-brand">{post.author.role} at Web Nova Crew</p>
+          <p className="mt-3 text-[15.5px] leading-relaxed text-ink/65">
+            {post.author.name} works as {/^[aeiou]/i.test(post.author.role) ? "an" : "a"} {post.author.role.toLowerCase()} at Web Nova Crew in Lucknow and writes about {(a?.categories ?? [post.category]).join(", ").toLowerCase()} on this blog.
+          </p>
+          {more.length > 0 && (
+            <div className="mt-5 border-t border-line pt-4">
+              <p className="text-[13px] font-semibold text-ink/50">More from {post.author.name.split(" ")[0]}</p>
+              <ul className="mt-2 space-y-1.5">
+                {more.map((m) => (
+                  <li key={m.id}>
+                    <Link href={`/blog/${m.slug}`}>
+                      <a className="group inline-flex items-start gap-2 text-[15px] font-semibold text-ink transition-colors hover:text-brand">
+                        <ArrowUpRight className="mt-1 h-3.5 w-3.5 shrink-0 text-ink/30 group-hover:text-brand" />
+                        {m.title}
+                      </a>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** One closing call to action: a reply card addressed to the studio, with the article attached. */
+function ReplyCTA({ post }: { post: Post }) {
+  return (
+    <section className="sect pb-20 md:pb-28">
+      <div className="wrap">
+        <div className="relative isolate overflow-hidden rounded-[32px] bg-brand px-6 py-12 text-white sm:px-12 sm:py-16">
+          {/* Arches, echoing the studio's Lucknow motif */}
+          <svg className="absolute -right-10 bottom-0 -z-10 h-full w-[60%] max-w-[620px]" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" fill="none" aria-hidden="true">
+            {[140, 200, 260, 320].map((r, i) => (
+              <path key={r} d={`M${300 - r} 400 V${400 - r * 0.9} A${r} ${r} 0 0 1 ${300 + r} ${400 - r * 0.9} V400`} stroke="white" strokeOpacity={0.18 - i * 0.03} strokeDasharray={i % 2 ? "4 6" : undefined} />
+            ))}
+          </svg>
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-7">
+              <p className="text-[13px] font-semibold uppercase tracking-[0.1em] text-white/60">Got something like this to build?</p>
+              <h2 className="mt-3 font-display text-[clamp(1.9rem,3.6vw,3rem)] font-semibold leading-[1.05] tracking-[-0.03em]">
+                Let's turn the reading into a plan.
+              </h2>
+              <p className="mt-4 max-w-lg text-[16.5px] leading-relaxed text-white/80">
+                Tell us about your project. We reply within 24 hours with next steps and a realistic view of what it takes.
+              </p>
+            </div>
+            {/* Reply card */}
+            <div className="lg:col-span-5">
+              <div className="rounded-[22px] bg-white p-5 text-ink">
+                <p className="flex items-center justify-between text-[12px] text-ink/45">
+                  <span>To: <span className="font-semibold text-ink">Web Nova Crew</span></span>
+                  <span>Re: {post.category}</span>
+                </p>
+                <p className="mt-3 line-clamp-2 rounded-[12px] bg-surface px-3.5 py-2.5 text-[13.5px] text-ink/65 ring-1 ring-line">
+                  “{post.title}”
+                </p>
+                <div className="mt-4 grid gap-2 sm:grid-cols-2">
+                  <Link href="/contact">
+                    <a className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-brand px-5 text-[14.5px] font-semibold text-white transition-colors hover:bg-brand-deep">
+                      Start a project <ArrowUpRight className="h-4 w-4" />
+                    </a>
+                  </Link>
+                  <a href="https://wa.me/919872364476" target="_blank" rel="noopener noreferrer" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-white px-5 text-[14.5px] font-semibold text-ink ring-1 ring-line transition-colors hover:ring-brand/40">
+                    <MessageCircle className="h-4 w-4 text-[#1A9A5B]" /> WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Page ---------- */
 
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
   const post = getPostBySlug(slug || "");
+  const { scrollYProgress } = useScroll();
+  const progress = useSpring(scrollYProgress, { stiffness: 200, damping: 30, mass: 0.3 });
+  const toc = useMemo(() => (post ? getToc(post.content) : []), [post]);
 
   if (!post) {
     return (
-      <div className="min-h-screen bg-white font-sans pt-20">
+      <div className="min-h-screen bg-paper font-sans text-ink">
         <Navbar />
-        <div className="container mx-auto max-w-4xl px-4 py-20 text-center">
-          <h1 className="text-4xl font-bold text-slate-900 mb-4">Article Not Found</h1>
-          <p className="text-slate-600 mb-8">The article you're looking for doesn't exist.</p>
-          <Link href="/blog">
-            <Button>Back to Blog</Button>
-          </Link>
+        <div className="sect pb-24 pt-40 text-center">
+          <h1 className="t-h2">Article not found</h1>
+          <p className="t-lead mt-4">The article you're looking for doesn't exist.</p>
+          <Link href="/blog"><a className="mt-8 inline-flex h-12 items-center rounded-full bg-brand px-6 font-semibold text-white">Back to the blog</a></Link>
         </div>
         <Footer />
       </div>
     );
   }
 
-  // Get related posts
-  const relatedPosts = blogPosts
-    .filter(p => p.id !== post.id && p.category === post.category)
-    .slice(0, 3);
+  const sameCategory = blogPosts.filter((p) => p.id !== post.id && p.category === post.category);
+  const related = [...sameCategory, ...blogPosts.filter((p) => p.id !== post.id && p.category !== post.category)].slice(0, 3);
 
   return (
-    <div className="min-h-screen bg-white font-sans pt-20">
-      <SEO 
-        title={post.title}
-        description={post.excerpt}
-        keywords={post.tags.join(", ")}
-      />
+    <div className="min-h-screen bg-paper font-sans text-ink">
+      <SEO title={post.title} description={post.excerpt} keywords={post.tags.join(", ")} />
       <BreadcrumbSchema items={[
         { name: "Home", url: "https://webnovacrew.com" },
         { name: "Blog", url: "https://webnovacrew.com/blog" },
-        { name: post.title, url: `https://webnovacrew.com/blog/${post.slug}` }
+        { name: post.title, url: `https://webnovacrew.com/blog/${post.slug}` },
       ]} />
-      
+
+      {/* Reading progress */}
+      <motion.div className="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-brand" style={{ scaleX: progress }} aria-hidden="true" />
+
       <Navbar />
-      
-      {/* Hero */}
-      <section className="py-12 bg-gradient-to-b from-blue-50 to-white">
-        <div className="container mx-auto max-w-4xl px-4">
-          <Link href="/blog">
-            <Button variant="ghost" className="mb-6 text-slate-600 hover:text-blue-600">
-              <ArrowLeft className="w-4 h-4 mr-2" /> Back to Blog
-            </Button>
-          </Link>
-          
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-          >
-            <span className="inline-block bg-blue-100 text-blue-700 text-sm font-bold px-4 py-1 rounded-full mb-4">
-              {post.category}
-            </span>
-            <h1 className="text-3xl md:text-5xl font-poppins font-bold text-slate-900 mb-6 leading-tight">
-              {post.title}
-            </h1>
-            
-            <div className="flex flex-wrap items-center gap-6 text-slate-600 mb-8">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold">
-                  {post.author.name.charAt(0)}
-                </div>
+
+      {/* HERO */}
+      <header className="relative overflow-hidden border-b border-line bg-[linear-gradient(180deg,#f8faff_0%,#eef3fe_100%)] pt-[72px]">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_70%_at_30%_30%,rgba(255,255,255,0.95),transparent_70%)]" aria-hidden="true" />
+        <div className="sect relative">
+          <div className="wrap pb-14 pt-10 text-center sm:pt-14">
+            <Link href="/blog">
+              <a className="group inline-flex items-center gap-2 text-[14px] font-semibold text-ink/60 transition-colors hover:text-brand">
+                <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" /> All articles
+              </a>
+            </Link>
+            <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease }} className="mx-auto mt-8 max-w-[56rem]">
+              <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[14px] text-ink/55">
+                <span className="rounded-full bg-white px-3 py-1 font-semibold text-brand ring-1 ring-line">{post.category}</span>
+                <span className="inline-flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" />{post.readTime}</span>
+              </p>
+              <h1 className="mt-5 font-display !text-[clamp(2rem,4.4vw,3.8rem)] !font-semibold !leading-[1.06] tracking-[-0.035em] text-ink">{post.title}</h1>
+              <p className="mx-auto mt-5 max-w-[46rem] text-[18px] leading-relaxed text-ink/60">{post.excerpt}</p>
+              <div className="mt-8 flex items-center justify-center gap-3.5 text-left">
+                <AuthorImage name={post.author.name} size={48} />
                 <div>
-                  <div className="font-semibold text-slate-900">{post.author.name}</div>
-                  <div className="text-sm">{post.author.role}</div>
+                  <p className="font-semibold text-ink">{post.author.name}</p>
+                  <p className="text-[14px] text-ink/50">{post.author.role} · {fmtDate(post.publishedAt)}</p>
                 </div>
               </div>
-              <span className="flex items-center gap-1">
-                <Calendar className="w-4 h-4" />
-                {new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
-              </span>
-              <span className="flex items-center gap-1">
-                <Clock className="w-4 h-4" />
-                {post.readTime}
-              </span>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Featured Image */}
-      <section className="pb-12">
-        <div className="container mx-auto max-w-4xl px-4">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.98 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.2 }}
-          >
-            <img 
-              src={post.image} 
-              alt={post.title}
-              className="w-full h-64 md:h-96 object-cover rounded-2xl shadow-lg"
-            />
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Content */}
-      <section className="pb-16">
-        <div className="container mx-auto max-w-4xl px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-12">
-            {/* Main Content */}
-            <article className="lg:col-span-3 prose prose-lg prose-slate max-w-none">
-              <div 
-                className="[&>h2]:text-2xl [&>h2]:font-bold [&>h2]:text-slate-900 [&>h2]:mt-8 [&>h2]:mb-4
-                           [&>h3]:text-xl [&>h3]:font-bold [&>h3]:text-slate-800 [&>h3]:mt-6 [&>h3]:mb-3
-                           [&>p]:text-slate-600 [&>p]:leading-relaxed [&>p]:mb-4
-                           [&>ul]:list-disc [&>ul]:pl-6 [&>ul]:mb-4 [&>ul>li]:text-slate-600 [&>ul>li]:mb-2
-                           [&>ol]:list-decimal [&>ol]:pl-6 [&>ol]:mb-4 [&>ol>li]:text-slate-600 [&>ol>li]:mb-2
-                           [&>blockquote]:border-l-4 [&>blockquote]:border-blue-500 [&>blockquote]:pl-4 [&>blockquote]:italic [&>blockquote]:text-slate-600
-                           [&>pre]:bg-slate-900 [&>pre]:text-slate-100 [&>pre]:p-4 [&>pre]:rounded-lg [&>pre]:overflow-x-auto
-                           [&>code]:bg-slate-100 [&>code]:px-1 [&>code]:rounded"
-                dangerouslySetInnerHTML={{ __html: post.content.replace(/\n/g, '<br/>').replace(/## /g, '<h2>').replace(/### /g, '<h3>').replace(/<br\/><h/g, '</p><h').replace(/<br\/><br\/>/g, '</p><p>') }}
-              />
-            </article>
-
-            {/* Sidebar */}
-            <aside className="lg:col-span-1">
-              {/* Share */}
-              <div className="bg-slate-50 rounded-xl p-6 mb-6 sticky top-28">
-                <h3 className="font-bold text-slate-900 mb-4 flex items-center gap-2">
-                  <Share2 className="w-4 h-4" /> Share Article
-                </h3>
-                <div className="flex gap-3">
-                  <a href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(`https://webnovacrew.com/blog/${post.slug}`)}`} target="_blank" className="w-10 h-10 rounded-full bg-[#1DA1F2] text-white flex items-center justify-center hover:opacity-80 transition-opacity">
-                    <Twitter className="w-5 h-5" />
-                  </a>
-                  <a href={`https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(`https://webnovacrew.com/blog/${post.slug}`)}&title=${encodeURIComponent(post.title)}`} target="_blank" className="w-10 h-10 rounded-full bg-[#0077B5] text-white flex items-center justify-center hover:opacity-80 transition-opacity">
-                    <Linkedin className="w-5 h-5" />
-                  </a>
-                  <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`https://webnovacrew.com/blog/${post.slug}`)}`} target="_blank" className="w-10 h-10 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:opacity-80 transition-opacity">
-                    <Facebook className="w-5 h-5" />
-                  </a>
-                </div>
-              </div>
-
-              {/* Tags */}
-              <div className="bg-slate-50 rounded-xl p-6">
-                <h3 className="font-bold text-slate-900 mb-4 flex items-center gap-2">
-                  <Tag className="w-4 h-4" /> Tags
-                </h3>
-                <div className="flex flex-wrap gap-2">
-                  {post.tags.map(tag => (
-                    <span key={tag} className="bg-white text-slate-600 text-sm px-3 py-1 rounded-full border border-slate-200">
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </aside>
+              <div className="mt-7 flex justify-center"><Share post={post} /></div>
+            </motion.div>
           </div>
         </div>
-      </section>
+      </header>
 
-      {/* Related Posts */}
-      {relatedPosts.length > 0 && (
-        <section className="py-16 bg-slate-50">
-          <div className="container mx-auto max-w-6xl px-4">
-            <h2 className="text-2xl font-bold text-slate-900 mb-8">Related Articles</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {relatedPosts.map((relatedPost) => (
-                <Link key={relatedPost.id} href={`/blog/${relatedPost.slug}`}>
-                  <article className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
-                    <div className="h-40 overflow-hidden">
-                      <img 
-                        src={relatedPost.image} 
-                        alt={relatedPost.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                    </div>
-                    <div className="p-5">
-                      <h3 className="font-bold text-slate-900 group-hover:text-blue-600 transition-colors line-clamp-2">
-                        {relatedPost.title}
-                      </h3>
-                      <p className="text-slate-500 text-sm mt-2">{relatedPost.readTime}</p>
-                    </div>
-                  </article>
-                </Link>
+      {/* COVER */}
+      <div className="sect -mt-px bg-[linear-gradient(180deg,#eef3fe_0%,#eef3fe_50%,#ffffff_50%)]">
+        <div className="wrap pt-0">
+          <motion.img
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.1, ease }}
+            src={post.image}
+            alt={post.title}
+            className="aspect-[21/9] w-full rounded-[28px] object-cover ring-1 ring-line"
+          />
+        </div>
+      </div>
+
+      {/* BODY */}
+      <div className="sect pb-16 pt-14 md:pt-20">
+        <div className="wrap grid gap-12 lg:grid-cols-12 lg:gap-0">
+          {/* Sidebar: contents only. Sticky when the list fits on screen, so it never gets cut off. */}
+          <aside className="hidden lg:col-span-3 lg:block lg:pr-10">
+            <div className="lg:top-28 lg:[@media(min-height:700px)]:sticky">
+              <Toc items={toc} />
+            </div>
+          </aside>
+
+          {/* Article */}
+          <article className="min-w-0 lg:col-span-8 lg:col-start-4 xl:col-span-7 xl:col-start-4">
+            <Markdown remarkPlugins={[remarkGfm]} components={mdComponents}>
+              {post.content.trim()}
+            </Markdown>
+            <div className="mt-14 flex flex-wrap items-center gap-2 border-t border-line pt-6">
+              <span className="mr-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-ink/45">Topics</span>
+              {post.tags.map((t) => (
+                <span key={t} className="rounded-full bg-surface px-2.5 py-1 text-[12.5px] font-medium text-ink/70 ring-1 ring-line">{t}</span>
               ))}
             </div>
+            <AuthorBio post={post} />
+          </article>
+        </div>
+      </div>
+
+      {/* RELATED */}
+      {related.length > 0 && (
+        <section className="sect panel-y border-t border-line bg-tint-plain">
+          <div className="wrap">
+            <h2 className="t-h2">Keep reading</h2>
+            <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {related.map((r) => (
+                <li key={r.id}>
+                  <Link href={`/blog/${r.slug}`}>
+                    <a className="group flex h-full flex-col rounded-[24px] bg-white p-2.5 ring-1 ring-line transition-[box-shadow] hover:ring-brand/30">
+                      <span className="relative block aspect-[16/10] overflow-hidden rounded-[18px]">
+                        <img src={r.image} alt={r.title} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]" loading="lazy" />
+                      </span>
+                      <span className="flex flex-1 flex-col px-3 pb-3 pt-5">
+                        <span className="text-[12.5px] font-semibold text-brand">{r.category}</span>
+                        <span className="mt-2 line-clamp-2 font-display text-[18px] font-semibold leading-snug text-ink transition-colors group-hover:text-brand">{r.title}</span>
+                        <span className="flex-1" aria-hidden="true" />
+                        <span className="mt-4 text-[13px] text-ink/45">{r.readTime}</span>
+                      </span>
+                    </a>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}
 
-      {/* CTA */}
-      <CTASection 
-        title="Need Help With Your Project?"
-        subtitle="Our team of experts is ready to help you build something amazing."
-        primaryButtonText="Get Free Consultation"
-        primaryButtonLink="/contact"
-      />
-
+      <div className="pt-16 md:pt-20" />
+      <ReplyCTA post={post} />
       <Footer />
     </div>
   );

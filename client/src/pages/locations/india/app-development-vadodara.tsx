@@ -98,8 +98,8 @@ export default function AppDevelopmentVadodara() {
       stats: "20+ Industrial Apps"
     },
     { 
-      title: "Competitive Gujarat Pricing", 
-      desc: "We offer competitive rates for Gujarat businesses. Our pricing is 40-45% lower than Mumbai agencies while maintaining the same quality standards. Perfect for Vadodara startups and SMEs.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "45% Savings"
     },
@@ -129,30 +129,6 @@ export default function AppDevelopmentVadodara() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup App", 
-      price: "₹30,000 - ₹90,000", 
-      ideal: "Early-stage startups & MVPs",
-      features: ["Single platform (Android OR iOS)", "Up to 12 screens", "Basic UI/UX design", "User authentication", "Push notifications", "Basic analytics", "3-5 weeks delivery", "30 days support", "Source code ownership"],
-      popular: false
-    },
-    { 
-      tier: "Business App", 
-      price: "₹90,000 - ₹2,25,000", 
-      ideal: "Growing businesses & SMEs",
-      features: ["Android + iOS apps", "Up to 25 screens", "Premium UI/UX design", "Payment integration", "Admin dashboard", "API development", "Advanced analytics", "6-10 weeks delivery", "90 days support"],
-      popular: true
-    },
-    { 
-      tier: "Enterprise App", 
-      price: "₹2,25,000 - ₹5,50,000+", 
-      ideal: "Large enterprises & manufacturers",
-      features: ["Android + iOS + Web", "Unlimited screens", "Custom UI/UX", "AI/ML integration", "Enterprise backend", "Third-party integrations", "Enterprise security", "10-16 weeks delivery", "1 year support"],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -183,7 +159,7 @@ export default function AppDevelopmentVadodara() {
   const faqs = [
     {
       question: "How much does app development cost in Vadodara?",
-      answer: "App development in Vadodara costs ₹30,000 to ₹5,50,000+ depending on complexity. Startup apps with basic features cost ₹30,000-₹90,000 and take 3-5 weeks. Business apps with full features for both platforms cost ₹90,000-₹2,25,000. Enterprise apps with AI, complex backends, and integrations cost ₹2,25,000-₹5,50,000+. We're 45% cheaper than Mumbai agencies."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you build manufacturing and Industry 4.0 apps?",
@@ -239,7 +215,7 @@ export default function AppDevelopmentVadodara() {
     },
     {
       question: "What makes you different from other Vadodara app development companies?",
-      answer: "Three key differentiators: 1) Industrial Expertise: Specialized experience in manufacturing and Industry 4.0 apps for Gujarat. 2) Gujarati Support: Full Gujarati language support for local apps. 3) Value Pricing: 45% lower than Mumbai agencies with same quality."
+      answer: "Two key differentiators: 1) Industrial Expertise: Specialized experience in manufacturing and Industry 4.0 apps for Gujarat. 2) Gujarati Support: Full Gujarati language support for local apps."
     },
   ];
 
@@ -264,7 +240,7 @@ export default function AppDevelopmentVadodara() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Vadodara | Mobile App Developers Baroda | Web Nova Crew" description="Top app development company in Vadodara. Android, iOS, Flutter apps for manufacturing, businesses in Alkapuri, Fatehgunj. ₹30,000 onwards." keywords="app development Vadodara, mobile app developers Baroda, Gujarat app development, manufacturing app Vadodara" />
+      <SEO title="App Development Company in Vadodara | Mobile App Developers Baroda | Web Nova Crew" description="Top app development company in Vadodara. Android, iOS, Flutter apps for manufacturing, businesses in Alkapuri, Fatehgunj." keywords="app development Vadodara, mobile app developers Baroda, Gujarat app development, manufacturing app Vadodara" />
       <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Vadodara", url: "https://webnovacrew.com/locations/app-development-vadodara" }]} />
       <ServiceSchema serviceName="App Development in Vadodara" serviceDescription="Professional mobile app development for Vadodara businesses." serviceUrl="https://webnovacrew.com/locations/app-development-vadodara" />
       <Navbar />
@@ -283,7 +259,7 @@ export default function AppDevelopmentVadodara() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-red-500/20"><div className="text-3xl font-bold text-red-400">20+</div><div className="text-sm text-slate-400">Vadodara Apps</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-red-500/20"><div className="text-3xl font-bold text-orange-400">₹30K</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-red-500/20"><div className="text-3xl font-bold text-orange-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-red-500/20"><div className="text-3xl font-bold text-red-400">3-10</div><div className="text-sm text-slate-400">Weeks</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-red-500/20"><div className="text-3xl font-bold text-orange-400">45%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -439,26 +415,6 @@ export default function AppDevelopmentVadodara() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Vadodara App Development Pricing</h2><p className="text-xl text-slate-400 max-w-3xl mx-auto">45% savings compared to Mumbai agencies with same quality.</p></div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-red-500 ring-2 ring-red-500/20' : 'border-slate-700 hover:border-red-500/50'}`}>
-                {plan.popular && (<div className="text-center mb-4"><span className="bg-red-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span></div>)}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-red-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">{plan.features.map((feature, i) => (<li key={i} className="flex items-start gap-3 text-slate-300"><CheckCircle2 className="w-5 h-5 text-red-400 mt-0.5 flex-shrink-0" /><span>{feature}</span></li>))}</ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-red-600 to-orange-600' : 'bg-slate-700 hover:bg-slate-600'}`}><Link href="/contact">Get Started</Link></Button>
               </motion.div>
             ))}
           </div>

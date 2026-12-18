@@ -1,7 +1,4 @@
-import { Switch, Route } from "wouter";
-import { CookieConsent } from "@/components/ads/CookieConsent";
-import { AdSenseKeywordContext } from "@/components/ads/AdSenseKeywordContext";
-import { AdSenseRouteGuard } from "@/components/ads/AdSenseRouteGuard";
+import { Switch, Route, Redirect } from "wouter";
 import { lazy, Suspense } from "react";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
@@ -11,10 +8,10 @@ import { WhatsAppFloat } from "@/components/widgets/WhatsAppFloat";
 
 // Loading component
 const PageLoader = () => (
-  <div className="min-h-screen flex items-center justify-center bg-slate-950">
+  <div className="min-h-screen flex items-center justify-center bg-paper">
     <div className="text-center">
       <div className="w-16 h-16 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-      <p className="text-white text-lg">Loading...</p>
+      <p className="text-ink/60 text-lg">Loading...</p>
     </div>
   </div>
 );
@@ -30,14 +27,11 @@ import NotFound from "@/pages/not-found";
 const Portfolio = lazy(() => import("@/pages/portfolio"));
 const Blog = lazy(() => import("@/pages/blog"));
 const BlogPost = lazy(() => import("@/pages/blog-post"));
-const CaseStudy = lazy(() => import("@/pages/case-study"));
-const Team = lazy(() => import("@/pages/team"));
+const PortfolioApp = lazy(() => import("@/pages/portfolio-app"));
 const Careers = lazy(() => import("@/pages/careers"));
 const JobDetail = lazy(() => import("@/pages/job-detail"));
-const Pricing = lazy(() => import("@/pages/pricing"));
 const PrivacyPolicy = lazy(() => import("@/pages/privacy-policy"));
 const TermsOfService = lazy(() => import("@/pages/terms-of-service"));
-const Founder = lazy(() => import("@/pages/founder"));
 
 // Lazy load Service Pages
 const AppDevelopmentIndia = lazy(() => import("@/pages/services/app-development-india"));
@@ -49,6 +43,9 @@ const WebAppDevelopment = lazy(() => import("@/pages/services/web-app-developmen
 const AIAppDevelopment = lazy(() => import("@/pages/services/ai-app-development"));
 const RealEstateAppDevelopment = lazy(() => import("@/pages/services/real-estate-app-development"));
 const EcommerceAppDevelopment = lazy(() => import("@/pages/services/ecommerce-app-development"));
+const SeoDigitalMarketing = lazy(() => import("@/pages/services/seo-digital-marketing"));
+const UiUxDesign = lazy(() => import("@/pages/services/ui-ux-design"));
+const BackendApiDevelopment = lazy(() => import("@/pages/services/backend-api-development"));
 const OnDemandAppDevelopment = lazy(() => import("@/pages/services/on-demand-app-development"));
 const FlutterAppDevelopment = lazy(() => import("@/pages/services/flutter-app-development"));
 const ReactNativeDevelopment = lazy(() => import("@/pages/services/react-native-development"));
@@ -143,17 +140,19 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/services" component={Services} />
       <Route path="/portfolio" component={Portfolio} />
+      <Route path="/portfolio/:slug" component={PortfolioApp} />
       <Route path="/contact" component={Contact} />
       <Route path="/blog" component={Blog} />
       <Route path="/blog/:slug" component={BlogPost} />
-      <Route path="/case-study/:slug" component={CaseStudy} />
-      <Route path="/team" component={Team} />
+      {/* Old case study URLs: those pages were removed, send visitors to the portfolio */}
+      <Route path="/case-study/:slug"><Redirect to="/portfolio" replace /></Route>
+      <Route path="/team"><Redirect to="/about" replace /></Route>
       <Route path="/careers" component={Careers} />
       <Route path="/careers/:slug" component={JobDetail} />
-      <Route path="/pricing" component={Pricing} />
+      <Route path="/pricing"><Redirect to="/contact" replace /></Route>
       <Route path="/privacy-policy" component={PrivacyPolicy} />
       <Route path="/terms-of-service" component={TermsOfService} />
-      <Route path="/founder" component={Founder} />
+      <Route path="/founder"><Redirect to="/about" replace /></Route>
 
       {/* Service Pages - SEO Optimized */}
       <Route path="/services/mobile-app-development" component={MobileAppDevelopment} />
@@ -165,6 +164,9 @@ function Router() {
       <Route path="/services/ai-app-development" component={AIAppDevelopment} />
       <Route path="/services/real-estate-app-development" component={RealEstateAppDevelopment} />
       <Route path="/services/ecommerce-app-development" component={EcommerceAppDevelopment} />
+      <Route path="/services/seo-digital-marketing" component={SeoDigitalMarketing} />
+      <Route path="/services/ui-ux-design" component={UiUxDesign} />
+      <Route path="/services/backend-api-development" component={BackendApiDevelopment} />
       <Route path="/services/on-demand-app-development" component={OnDemandAppDevelopment} />
       <Route path="/services/flutter-app-development" component={FlutterAppDevelopment} />
       <Route path="/services/react-native-development" component={ReactNativeDevelopment} />
@@ -260,10 +262,7 @@ function Router() {
 function AppShell() {
   return (
     <>
-      <AdSenseRouteGuard />
-      <AdSenseKeywordContext />
       <Router />
-      <CookieConsent />
       <WhatsAppFloat />
     </>
   );

@@ -53,21 +53,16 @@ export default function AppDevelopmentRaipur() {
   const whyChooseUs = [
     { title: "Chhattisgarh Expertise", desc: "Deep understanding of Raipur's steel, mining, and government sectors. We've built apps for major CG businesses.", icon: <Pickaxe className="w-5 h-5" />, stats: "20+ CG Apps" },
     { title: "Steel & Mining Apps", desc: "Industry 4.0 apps for steel plants and mining operations with IoT and safety tracking.", icon: <Factory className="w-5 h-5" />, stats: "10+ Industrial Apps" },
-    { title: "Most Affordable in CG", desc: "Best rates in Chhattisgarh. Save 40-50% compared to Delhi/Mumbai agencies.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
     { title: "Government App Experience", desc: "Experience with e-governance apps for Chhattisgarh government departments.", icon: <Building2 className="w-5 h-5" />, stats: "Govt Certified" },
     { title: "Fast Delivery", desc: "Agile development with 2-week sprints. Launch your MVP in 3-4 weeks.", icon: <Rocket className="w-5 h-5" />, stats: "3-4 Week MVP" },
     { title: "Hindi Support", desc: "Full Hindi language support in apps. Local project managers who understand CG business.", icon: <MessageSquare className="w-5 h-5" />, stats: "100% Hindi" },
   ];
 
-  const pricing = [
-    { tier: "Starter", price: "₹20,000 - ₹70,000", ideal: "Small businesses", features: ["Single platform", "Up to 10 screens", "Basic UI/UX", "Hindi + English", "3-4 weeks", "30 days support"], popular: false },
-    { tier: "Business", price: "₹70,000 - ₹1,75,000", ideal: "Growing businesses", features: ["Android + iOS", "Up to 25 screens", "Premium UI/UX", "Payment gateway", "Admin panel", "6-8 weeks", "90 days support"], popular: true },
-    { tier: "Enterprise", price: "₹1,75,000 - ₹4,50,000", ideal: "Large enterprises", features: ["Android + iOS + Web", "Unlimited screens", "IoT/ERP integration", "AI features", "Dedicated team", "10-16 weeks", "1 year support"], popular: false },
-  ];
 
   // Extended FAQs (15 questions)
   const faqs = [
-    { question: "How much does app development cost in Raipur?", answer: "App development in Raipur costs ₹20,000 to ₹4,50,000+ depending on complexity. Simple apps start at ₹20,000-₹70,000 and take 3-4 weeks. Business apps cost ₹70,000-₹1,75,000 with full features. Enterprise apps with IoT, ERP integration cost ₹1,75,000-₹4,50,000+. We offer the most affordable rates in Chhattisgarh - 40-50% cheaper than Delhi/Mumbai." },
+    { question: "How much does app development cost in Raipur?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
     { question: "Do you build apps for steel and mining industry?", answer: "Yes! Chhattisgarh is India's steel hub with major plants like Bhilai Steel Plant. We build Industry 4.0 apps with IoT integration, safety tracking, inventory management, production monitoring, quality control, and ERP systems for steel plants and mining operations." },
     { question: "Can you build government apps?", answer: "Yes! We have experience building e-governance apps for government departments. We understand compliance requirements, security standards, and can work within government procurement processes. Our apps include Hindi language support and accessibility features." },
     { question: "How long does app development take in Raipur?", answer: "Timeline depends on complexity. Simple apps take 3-4 weeks, business apps require 6-8 weeks, and enterprise apps take 10-16 weeks. We use agile methodology with 2-week sprints and regular demos." },
@@ -81,7 +76,7 @@ export default function AppDevelopmentRaipur() {
     { question: "Can you build apps for power plants?", answer: "Yes! Chhattisgarh has major power plants. We build apps for power generation monitoring, maintenance scheduling, safety compliance, and operational dashboards with real-time data visualization." },
     { question: "Do you sign NDAs for Raipur projects?", answer: "Absolutely. We sign comprehensive NDAs before any project discussion. All our team members are bound by confidentiality agreements. We use secure development practices including private repositories." },
     { question: "Can you build apps for agriculture and rice mills?", answer: "Yes! Chhattisgarh is a major rice producer. We build apps for rice mills, agricultural businesses, farm management, crop monitoring, and supply chain solutions with inventory and logistics features." },
-    { question: "What makes you different from other Raipur app development companies?", answer: "Three key differentiators: 1) Industrial Expertise: Specialized in steel, mining, and power sector apps for Chhattisgarh. 2) Government Experience: e-Governance apps with compliance. 3) Value Pricing: 40-50% lower than metro cities with same quality." },
+    { question: "What makes you different from other Raipur app development companies?", answer: "Two key differentiators: 1) Industrial Expertise: Specialized in steel, mining, and power sector apps for Chhattisgarh. 2) Government Experience: e-Governance apps with compliance." },
   ];
 
   // Case Studies
@@ -130,7 +125,7 @@ export default function AppDevelopmentRaipur() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Raipur | Mobile App Developers Chhattisgarh | ₹20,000 Onwards | Web Nova Crew" description="Top app development company in Raipur. Steel, mining, government apps for Shankar Nagar, Pandri, Naya Raipur. Most affordable in CG. Call +91 98723 64476." keywords="app development Raipur, mobile app developers Raipur, Chhattisgarh app development, steel app Raipur, mining app Raipur, government app Raipur" />
+      <SEO title="App Development Company in Raipur | Mobile App Developers Chhattisgarh | Web Nova Crew" description="Top app development company in Raipur. Steel, mining, government apps for Shankar Nagar, Pandri, Naya Raipur. Most affordable in CG. Call +91 98723 64476." keywords="app development Raipur, mobile app developers Raipur, Chhattisgarh app development, steel app Raipur, mining app Raipur, government app Raipur" />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Raipur", url: "https://webnovacrew.com/locations/app-development-raipur" }]} />
       <ServiceSchema serviceName="App Development in Raipur" serviceDescription="Professional mobile app development in Raipur, Chhattisgarh. Steel, mining, government apps with IoT integration." serviceUrl="https://webnovacrew.com/locations/app-development-raipur" />
@@ -157,7 +152,7 @@ export default function AppDevelopmentRaipur() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-slate-500/20"><div className="text-3xl font-bold text-slate-400">20+</div><div className="text-sm text-slate-400">CG Apps</div></div>
-              <div className="text-center bg-white/5 rounded-2xl p-6 border border-slate-500/20"><div className="text-3xl font-bold text-zinc-400">₹20K</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-2xl p-6 border border-slate-500/20"><div className="text-3xl font-bold text-zinc-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-slate-500/20"><div className="text-3xl font-bold text-slate-400">3-4</div><div className="text-sm text-slate-400">Week MVP</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-slate-500/20"><div className="text-3xl font-bold text-zinc-400">50%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -254,16 +249,6 @@ export default function AppDevelopmentRaipur() {
                 <div className="flex flex-wrap gap-2">{stack.technologies.map((tech, i) => (<span key={i} className="text-sm bg-slate-700 text-slate-300 px-3 py-1 rounded-full">{tech}</span>))}</div>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Raipur App Development Pricing</h2><p className="text-xl text-slate-400">40-50% savings compared to Delhi/Mumbai agencies with same quality.</p></div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((p, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className={`bg-slate-800/50 border rounded-xl p-6 relative ${p.popular ? 'border-slate-500 ring-2 ring-slate-500/20' : 'border-slate-700'}`}>{p.popular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-slate-600 to-zinc-600 text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>)}<h3 className="text-xl font-semibold text-white mb-1">{p.tier}</h3><p className="text-sm text-slate-400 mb-4">{p.ideal}</p><div className="text-3xl font-bold text-slate-400 mb-6">{p.price}</div><ul className="space-y-3 mb-6">{p.features.map((f, j) => (<li key={j} className="flex items-start gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-slate-400 mt-0.5" />{f}</li>))}</ul><Button className={`w-full ${p.popular ? 'bg-gradient-to-r from-slate-600 to-zinc-600' : 'bg-slate-700'}`}><Link href="/contact">Get Started</Link></Button></motion.div>))}
           </div>
         </div>
       </section>

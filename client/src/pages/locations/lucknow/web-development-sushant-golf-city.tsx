@@ -15,8 +15,8 @@ export default function WebDevelopmentSushantGolfCity() {
     { title: "Luxury Real Estate Websites", desc: "Premium property platforms for Sushant Golf City's upscale developments. Virtual golf course tours, luxury villa showcases, and high-end booking systems. We help developers sell premium properties in this exclusive community.", icon: <Home className="w-6 h-6" />, features: ["Golf Course Tours", "Villa Showcases", "Luxury Booking", "Lead CRM", "Mobile Responsive", "Premium SEO"] },
     { title: "Society Management Apps", desc: "Digital platforms for Sushant Golf City's residential societies and golf villas. Maintenance payments, facility booking, community forums, and security management. We help premium communities go digital.", icon: <Building2 className="w-6 h-6" />, features: ["Payment Collection", "Facility Booking", "Community Forum", "Security Mgmt", "Visitor Tracking", "Resident App"] },
     { title: "Automotive & Golf Cart Solutions", desc: "Fleet management and booking apps for Sushant Golf City's golf carts, club vehicles, and transport services. Vehicle tracking, maintenance scheduling, and rental management. We help manage premium transportation services.", icon: <Car className="w-6 h-6" />, features: ["Fleet Tracking", "Maintenance Mgmt", "Rental Booking", "Payment Integration", "Mobile App", "Analytics Dashboard"] },
-    { title: "Premium Local Business Websites", desc: "High-end websites for Sushant Golf City's shops, restaurants, and service providers. Premium design, WhatsApp integration, and local SEO. Starting at ₹25,000 for this exclusive community.", icon: <Globe className="w-6 h-6" />, features: ["₹25K Starting", "Premium Design", "WhatsApp Integration", "Golf View Maps", "Mobile Responsive", "Local SEO"] },
-    { title: "Exclusive Community SEO", desc: "Specialized SEO targeting Sushant Golf City's affluent residents and visitors. We optimize for luxury services, premium retail, and exclusive experiences. Starting at ₹12,000/month for premium positioning.", icon: <Target className="w-6 h-6" />, features: ["Luxury SEO", "Affluent Targeting", "Google Maps #1", "GMB Optimization", "Premium Content", "₹12K/Month Start"] },
+    { title: "Premium Local Business Websites", desc: "High-end websites for Sushant Golf City's shops, restaurants, and service providers. Premium design, WhatsApp integration, and local SEO.", icon: <Globe className="w-6 h-6" />, features: ["Premium Design", "WhatsApp Integration", "Golf View Maps", "Mobile Responsive", "Local SEO"] },
+    { title: "Exclusive Community SEO", desc: "Specialized SEO targeting Sushant Golf City's affluent residents and visitors. We optimize for luxury services, premium retail, and exclusive experiences.", icon: <Target className="w-6 h-6" />, features: ["Luxury SEO", "Affluent Targeting", "Google Maps #1", "GMB Optimization", "Premium Content"] },
   ];
 
   const caseStudies = [
@@ -25,11 +25,11 @@ export default function WebDevelopmentSushantGolfCity() {
   ];
 
   const faqs = [
-    { question: "Which is the best web development company in Sushant Golf City?", answer: "Web Nova Crew is the premium web development company for Sushant Golf City, Lucknow. We specialize in golf club platforms, luxury real estate websites, and society management apps. Starting at ₹25,000 with premium quality." },
-    { question: "Can you build a golf club management system for Sushant Golf City?", answer: "We build golf club platforms with membership management, tee time booking, and event management. Starting at ₹1,00,000. Our systems serve 1,500+ members with 90% digital adoption." },
-    { question: "How much does a luxury real estate website cost in Sushant Golf City?", answer: "Luxury real estate websites for Sushant Golf City start at ₹60,000 with virtual tours. Premium platforms with golf course views cost ₹1,50,000-₹3,00,000. We help generate 200+ high-net-worth leads." },
-    { question: "Do you offer society management apps for Sushant Golf City?", answer: "We provide society management apps with maintenance collection, facility booking, and security management. Starting at ₹70,000 for Sushant Golf City residential communities." },
-    { question: "Can you create a website for my Sushant Golf City business?", answer: "We create premium websites for Sushant Golf City businesses starting at ₹25,000. Includes luxury design, WhatsApp integration, and local SEO targeting affluent customers." },
+    { question: "Which is the best web development company in Sushant Golf City?", answer: "Web Nova Crew is the premium web development company for Sushant Golf City, Lucknow. We specialize in golf club platforms, luxury real estate websites, and society management apps." },
+    { question: "Can you build a golf club management system for Sushant Golf City?", answer: "We build golf club platforms with membership management, tee time booking, and event management. Our systems serve 1,500+ members with 90% digital adoption." },
+    { question: "How much does a luxury real estate website cost in Sushant Golf City?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Do you offer society management apps for Sushant Golf City?", answer: "We provide society management apps with maintenance collection, facility booking, and security management." },
+    { question: "Can you create a website for my Sushant Golf City business?", answer: "Includes luxury design, WhatsApp integration, and local SEO targeting affluent customers." },
     { question: "How quickly can you deliver a Sushant Golf City project?", answer: "Premium websites in 2-3 weeks, golf club systems in 6-8 weeks, real estate platforms in 4-6 weeks. We prioritize quality for this exclusive community." },
   ];
 
@@ -42,7 +42,7 @@ export default function WebDevelopmentSushantGolfCity() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="Premium Web Development in Sushant Golf City, Lucknow | Web Nova Crew" description="Premium web development company in Sushant Golf City, Lucknow. Golf club platforms, luxury real estate, society management apps. ₹25,000 onwards. Exclusive community specialist." keywords="web development company Sushant Golf City, app developer Sushant Golf City Lucknow, digital marketing agency Sushant Golf City, golf club website Sushant Golf City, luxury real estate developer Sushant Golf City" />
+      <SEO title="Premium Web Development in Sushant Golf City, Lucknow | Web Nova Crew" description="Premium web development company in Sushant Golf City, Lucknow. Golf club platforms, luxury real estate, society management apps. Exclusive community specialist." keywords="web development company Sushant Golf City, app developer Sushant Golf City Lucknow, digital marketing agency Sushant Golf City, golf club website Sushant Golf City, luxury real estate developer Sushant Golf City" />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Sushant Golf City", url: "https://webnovacrew.com/locations/web-development-sushant-golf-city" }]} />
       <ServiceSchema serviceName="Web Development in Sushant Golf City" serviceDescription="Premium web and app development services in Sushant Golf City, Lucknow. Golf club management systems, luxury real estate platforms, society management apps, and exclusive community solutions." serviceUrl="https://webnovacrew.com/locations/web-development-sushant-golf-city" />
@@ -69,7 +69,7 @@ export default function WebDevelopmentSushantGolfCity() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400 mb-1">25+</div><div className="text-sm text-slate-400">Golf City Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-green-400 mb-1">₹25K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-green-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400 mb-1">2-3</div><div className="text-sm text-slate-400">Weeks Website</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-green-400 mb-1">200+</div><div className="text-sm text-slate-400">HNW Leads</div></div>
             </div>

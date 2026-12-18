@@ -13,9 +13,9 @@ export default function WebDevelopmentSultanpurRoad() {
   const services = [
     { title: "Real Estate Development Websites", desc: "Property platforms for Sultanpur Road's emerging real estate projects. Virtual tours, floor plans, booking systems, and lead management for developers. We help capture buyers looking for properties along this developing corridor.", icon: <Home className="w-6 h-6" />, features: ["Virtual Tours", "Floor Plans", "Booking System", "Lead CRM", "Mobile Responsive", "SEO Optimized"] },
     { title: "Industrial & Warehouse Solutions", desc: "Digital platforms for Sultanpur Road's industrial area, warehouses, and logistics businesses. Inventory systems, fleet management, and B2B portals. We help industrial operations along this corridor go digital.", icon: <Factory className="w-6 h-6" />, features: ["B2B Portals", "Inventory Systems", "Fleet Management", "Logistics Tracking", "Mobile Apps", "Analytics Dashboard"] },
-    { title: "New Business Websites", desc: "Modern websites for startups and new businesses setting up on Sultanpur Road. Fast delivery, affordable pricing, and scalable designs. Starting at just ₹15,000 with free hosting first year.", icon: <Trend className="w-6 h-6" />, features: ["₹15K Starting", "Fast Delivery", "Scalable Design", "Mobile Responsive", "SEO Ready", "Analytics Setup"] },
+    { title: "New Business Websites", desc: "Modern websites for startups and new businesses setting up on Sultanpur Road.", icon: <Trend className="w-6 h-6" />, features: ["Fast Delivery", "Scalable Design", "Mobile Responsive", "SEO Ready", "Analytics Setup"] },
     { title: "Transport & Logistics Apps", desc: "Fleet management and logistics apps for Sultanpur Road's transport businesses. Route optimization, vehicle tracking, driver management, and delivery tracking. Perfect for the logistics corridor.", icon: <ShoppingCart className="w-6 h-6" />, features: ["Route Optimization", "Vehicle Tracking", "Driver Management", "Delivery Tracking", "Payment Integration", "Real-time Updates"] },
-    { title: "Corridor-Specific SEO", desc: "SEO targeting Sultanpur Road's growing market. We optimize for 'Sultanpur Road Lucknow', 'warehouses on Sultanpur Road', and corridor-specific searches. Starting at ₹8,000/month.", icon: <Target className="w-6 h-6" />, features: ["Corridor SEO", "Google Maps #1", "GMB Optimization", "Local Targeting", "Content Marketing", "₹8K/Month Start"] },
+    { title: "Corridor-Specific SEO", desc: "SEO targeting Sultanpur Road's growing market. We optimize for 'Sultanpur Road Lucknow', 'warehouses on Sultanpur Road', and corridor-specific searches.", icon: <Target className="w-6 h-6" />, features: ["Corridor SEO", "Google Maps #1", "GMB Optimization", "Local Targeting", "Content Marketing"] },
     { title: "Education & Training Platforms", desc: "Learning management systems for Sultanpur Road's educational institutions and training centers. Online classes, student tracking, and fee management for the growing student population.", icon: <GraduationCap className="w-6 h-6" />, features: ["Online Classes", "Student Portal", "Fee Collection", "Progress Tracking", "Mobile App", "Payment Integration"] },
   ];
 
@@ -25,11 +25,11 @@ export default function WebDevelopmentSultanpurRoad() {
   ];
 
   const faqs = [
-    { question: "Which is the best web development company on Sultanpur Road?", answer: "Web Nova Crew is the leading web development company for Sultanpur Road, Lucknow. We specialize in industrial solutions, real estate platforms, and logistics apps. Starting at ₹15,000 with 1-2 week delivery." },
-    { question: "Can you build a warehouse management system for my Sultanpur Road facility?", answer: "We build warehouse management systems with inventory tracking, order management, and logistics integration. Starting at ₹80,000. Our systems increase efficiency by 200%." },
-    { question: "How much does a real estate website cost on Sultanpur Road?", answer: "Real estate websites for Sultanpur Road developments start at ₹50,000 with virtual tours and booking systems. Premium platforms cost ₹1,00,000-₹2,50,000." },
-    { question: "Do you offer SEO for Sultanpur Road businesses?", answer: "We provide specialized SEO for Sultanpur Road targeting industrial and logistics searches. Packages start at ₹8,000/month." },
-    { question: "Can you create a logistics app for my Sultanpur Road transport business?", answer: "We create logistics apps with route optimization, tracking, and fleet management. Starting at ₹1,00,000 with 6-8 week delivery." },
+    { question: "Which is the best web development company on Sultanpur Road?", answer: "Web Nova Crew is the leading web development company for Sultanpur Road, Lucknow. We specialize in industrial solutions, real estate platforms, and logistics apps." },
+    { question: "Can you build a warehouse management system for my Sultanpur Road facility?", answer: "We build warehouse management systems with inventory tracking, order management, and logistics integration. Our systems increase efficiency by 200%." },
+    { question: "How much does a real estate website cost on Sultanpur Road?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Do you offer SEO for Sultanpur Road businesses?", answer: "We provide specialized SEO for Sultanpur Road targeting industrial and logistics searches." },
+    { question: "Can you create a logistics app for my Sultanpur Road transport business?", answer: "We create logistics apps with route optimization, tracking, and fleet management." },
     { question: "How quickly can you deliver a Sultanpur Road project?", answer: "Business websites in 1-2 weeks, warehouse systems in 4-6 weeks, real estate sites in 3-4 weeks. Express delivery available." },
   ];
 
@@ -42,7 +42,7 @@ export default function WebDevelopmentSultanpurRoad() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="Web Development Company on Sultanpur Road, Lucknow | Web Nova Crew" description="Top web development company on Sultanpur Road, Lucknow. Warehouse systems, real estate websites, logistics apps. ₹15,000 onwards. Industrial corridor specialist." keywords="web development company Sultanpur Road, app developer Sultanpur Road Lucknow, digital marketing agency Sultanpur Road, warehouse system developer Sultanpur Road, logistics app Sultanpur Road" />
+      <SEO title="Web Development Company on Sultanpur Road, Lucknow | Web Nova Crew" description="Top web development company on Sultanpur Road, Lucknow. Warehouse systems, real estate websites, logistics apps. Industrial corridor specialist." keywords="web development company Sultanpur Road, app developer Sultanpur Road Lucknow, digital marketing agency Sultanpur Road, warehouse system developer Sultanpur Road, logistics app Sultanpur Road" />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Sultanpur Road", url: "https://webnovacrew.com/locations/web-development-sultanpur-road" }]} />
       <ServiceSchema serviceName="Web Development on Sultanpur Road" serviceDescription="Professional web and app development services on Sultanpur Road, Lucknow. Warehouse management systems, real estate platforms, logistics apps, and industrial solutions." serviceUrl="https://webnovacrew.com/locations/web-development-sultanpur-road" />
@@ -69,7 +69,7 @@ export default function WebDevelopmentSultanpurRoad() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20"><div className="text-3xl font-bold text-orange-400 mb-1">25+</div><div className="text-sm text-slate-400">Road Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20"><div className="text-3xl font-bold text-amber-400 mb-1">₹15K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20"><div className="text-3xl font-bold text-amber-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20"><div className="text-3xl font-bold text-orange-400 mb-1">1-2</div><div className="text-sm text-slate-400">Weeks Website</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20"><div className="text-3xl font-bold text-amber-400 mb-1">200%</div><div className="text-sm text-slate-400">Efficiency Gain</div></div>
             </div>

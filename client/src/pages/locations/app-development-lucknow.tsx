@@ -29,7 +29,7 @@ export default function AppDevelopmentLucknow() {
   const faqs = [
     {
       question: "What is the cost of app development in Lucknow?",
-      answer: "App development in Lucknow starts from ₹25,000 for basic apps to ₹5,00,000+ for enterprise solutions. We offer competitive pricing compared to Delhi/Mumbai agencies while delivering the same quality."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you have an office in Lucknow?",
@@ -41,7 +41,7 @@ export default function AppDevelopmentLucknow() {
     },
     {
       question: "Do you provide app maintenance in Lucknow?",
-      answer: "Yes, we provide comprehensive app maintenance including bug fixes, updates, feature additions, and 24/7 support. Maintenance packages start from ₹10,000/month."
+      answer: "Yes, we provide comprehensive app maintenance including bug fixes, updates, feature additions, and 24/7 support."
     },
   ];
 
@@ -49,7 +49,7 @@ export default function AppDevelopmentLucknow() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Lucknow | Mobile App Developers | Web Nova Crew" 
-        description="Best app development company in Lucknow. We build Android, iOS, Flutter apps for businesses in Lucknow, UP. Local office, competitive pricing. 50+ apps delivered. Call +91 98723 64476."
+        description="Best app development company in Lucknow. We build Android, iOS, Flutter apps for businesses in Lucknow, UP. 50+ apps delivered. Call +91 98723 64476."
         keywords="app development Lucknow, mobile app developer Lucknow, Android app Lucknow, iOS app Lucknow, Flutter developer Lucknow, app development company Lucknow, software company Lucknow"
       />
       <LocalBusinessSchema />
@@ -84,7 +84,7 @@ export default function AppDevelopmentLucknow() {
             
             <p className="text-xl text-blue-200/80 mb-8 leading-relaxed">
               Lucknow's trusted <strong className="text-white">mobile app development company</strong>. We build 
-              <strong className="text-orange-400"> Android, iOS, Flutter apps</strong> for businesses across UP. Local office, competitive pricing, 50+ apps delivered.
+              <strong className="text-orange-400"> Android, iOS, Flutter apps</strong> for businesses across UP. Local office, 50+ apps delivered.
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 mb-12">
@@ -104,7 +104,7 @@ export default function AppDevelopmentLucknow() {
               {[
                 { value: "50+", label: "Apps in Lucknow" },
                 { value: "7+", label: "Years Experience" },
-                { value: "₹25K", label: "Starting Price" },
+                { value: "24h", label: "Reply Time" },
                 { value: "4.9★", label: "Client Rating" },
               ].map((stat, i) => (
                 <motion.div key={i} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 + i * 0.1 }}

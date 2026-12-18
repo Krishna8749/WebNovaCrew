@@ -142,7 +142,7 @@ export default function LocationsIndex() {
             <Flag className="w-10 h-10 text-orange-500" />
             <div>
               <h2 className="text-4xl font-bold text-white">India</h2>
-              <p className="text-slate-400">28 Cities • ₹25,000 - ₹5,00,000</p>
+              <p className="text-slate-400">28 Cities</p>
             </div>
           </div>
 
@@ -234,7 +234,7 @@ export default function LocationsIndex() {
             <Flag className="w-10 h-10 text-emerald-500" />
             <div>
               <h2 className="text-4xl font-bold text-white">Kuwait 🇰🇼</h2>
-              <p className="text-slate-400">14 Cities • 200 - 4,500 KWD • Arabic + English</p>
+              <p className="text-slate-400">14 Cities • Arabic + English</p>
             </div>
           </div>
 

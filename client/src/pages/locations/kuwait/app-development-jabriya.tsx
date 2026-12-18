@@ -26,14 +26,9 @@ export default function AppDevelopmentJabriya() {
     { title: "Education App Experts", desc: "LMS, school, and university apps.", icon: <GraduationCap className="w-5 h-5" />, stats: "15+ EdTech Apps" },
     { title: "Healthcare Apps", desc: "Clinic and hospital solutions.", icon: <Building2 className="w-5 h-5" />, stats: "10+ Health Apps" },
     { title: "KNET Integration", desc: "Seamless payments.", icon: <CreditCard className="w-5 h-5" />, stats: "KNET Certified" },
-    { title: "Competitive Pricing", desc: "40-50% savings.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
     { title: "Fast Delivery", desc: "4-6 weeks.", icon: <Rocket className="w-5 h-5" />, stats: "4-6 Week MVP" },
     { title: "Bilingual", desc: "Arabic-English.", icon: <Globe className="w-5 h-5" />, stats: "100% Bilingual" },
-  ];
-  const pricing = [
-    { tier: "Starter", price: "KWD 500 - 1,500", priceINR: "₹1,35,000 - ₹4,00,000", ideal: "Small businesses", features: ["Single platform", "10 screens", "Bilingual", "KNET", "4-5 weeks"], popular: false },
-    { tier: "Business", price: "KWD 1,500 - 4,000", priceINR: "₹4,00,000 - ₹10,00,000", ideal: "Schools & clinics", features: ["Android + iOS", "25 screens", "Premium UI", "Full KNET", "8-10 weeks"], popular: true },
-    { tier: "Enterprise", price: "KWD 4,000 - 10,000", priceINR: "₹10,00,000 - ₹25,00,000", ideal: "Universities & hospitals", features: ["All platforms", "Unlimited", "AI features", "12-20 weeks"], popular: false },
   ];
   // Extended FAQs
   const faqs = [
@@ -92,7 +87,7 @@ export default function AppDevelopmentJabriya() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-blue-400">15+</div><div className="text-sm text-slate-400">EdTech Apps</div></div>
-              <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-indigo-400">KWD 500</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-indigo-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-blue-400">4-6</div><div className="text-sm text-slate-400">Week MVP</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-blue-500/20"><div className="text-3xl font-bold text-indigo-400">40%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -107,9 +102,6 @@ export default function AppDevelopmentJabriya() {
       <section className="py-20 bg-slate-900/50"><div className="container mx-auto max-w-7xl px-4"><div className="text-center mb-16"><h2 className="text-3xl font-bold text-white">Areas</h2></div><div className="flex flex-wrap gap-4 justify-center">{areas.map((a, i) => (<div key={i} className="px-5 py-3 bg-slate-800/50 border border-slate-700 rounded-full text-slate-300 flex items-center gap-2"><MapPin className="w-4 h-4 text-blue-400" />{a.name}</div>))}</div></div></section>
 
       <section className="py-20"><div className="container mx-auto max-w-7xl px-4"><div className="text-center mb-16"><h2 className="text-3xl font-bold text-white">Why Choose Us</h2></div><div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">{whyChooseUs.map((item, i) => (<div key={i} className="bg-slate-800/50 border border-slate-700 rounded-xl p-6"><div className="flex items-center gap-4 mb-4"><div className="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-400">{item.icon}</div><div className="text-sm font-bold text-blue-400 bg-blue-500/10 px-3 py-1 rounded-full">{item.stats}</div></div><h3 className="text-xl font-semibold text-white mb-2">{item.title}</h3><p className="text-slate-400">{item.desc}</p></div>))}</div></div></section>
-
-      {/* Pricing */}
-      <section className="py-20 bg-slate-900/50"><div className="container mx-auto max-w-7xl px-4"><div className="text-center mb-16"><h2 className="text-3xl font-bold text-white">Jabriya App Development Pricing</h2></div><div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">{pricing.map((p, i) => (<div key={i} className={`bg-slate-800/50 border rounded-xl p-6 ${p.popular ? 'border-blue-500 ring-2 ring-blue-500/20' : 'border-slate-700'}`}><h3 className="text-xl font-semibold text-white mb-1">{p.tier}</h3><div className="text-2xl font-bold text-blue-400">{p.price}</div><div className="text-sm text-slate-500 mb-4">{p.priceINR}</div><ul className="space-y-2 mb-6">{p.features.map((f, j) => (<li key={j} className="flex items-center gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-blue-400" />{f}</li>))}</ul><Button className={`w-full ${p.popular ? 'bg-gradient-to-r from-blue-600 to-indigo-600' : 'bg-slate-700'}`}><Link href="/contact">Get Started</Link></Button></div>))}</div></div></section>
 
       {/* Case Studies */}
       <section className="py-20"><div className="container mx-auto max-w-7xl px-4"><div className="text-center mb-16"><h2 className="text-3xl font-bold text-white">Jabriya Success Stories</h2></div><div className="grid md:grid-cols-3 gap-8">{caseStudies.map((study, index) => (<motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }} className="bg-gradient-to-br from-slate-800/50 to-slate-900/50 border border-slate-700 rounded-xl p-8 hover:border-blue-500/50 transition-all"><div className="text-blue-400 text-sm font-medium mb-2">{study.client}</div><h3 className="text-xl font-bold text-white mb-4">{study.title}</h3><p className="text-slate-400 mb-6 leading-relaxed">{study.description}</p><div className="grid grid-cols-2 gap-3 mb-6">{study.results.map((result, i) => (<div key={i} className="bg-blue-500/10 rounded-lg px-3 py-2 text-center"><span className="text-blue-300 text-sm font-medium">{result}</span></div>))}</div><div className="flex flex-wrap gap-2">{study.tech.map((tech, i) => (<span key={i} className="text-xs bg-slate-700 text-slate-300 px-2 py-1 rounded">{tech}</span>))}</div></motion.div>))}</div></div></section>

@@ -104,8 +104,8 @@ export default function AppDevelopmentGurgaon() {
       stats: "25+ Fintech Apps"
     },
     { 
-      title: "Competitive Pricing", 
-      desc: "We offer 30-40% lower rates than Cyber City agencies while maintaining the same quality standards. Based in Lucknow with NCR presence, we provide metro-quality development at competitive pricing.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "35% Savings"
     },
@@ -129,30 +129,6 @@ export default function AppDevelopmentGurgaon() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup App", 
-      price: "₹50,000 - ₹1,50,000", 
-      ideal: "Early-stage startups & MVPs",
-      features: ["Single platform (Android OR iOS)", "Up to 12 screens", "Basic UI/UX design", "User authentication", "Push notifications", "Basic analytics", "3-5 weeks delivery", "30 days support", "Source code ownership"],
-      popular: false
-    },
-    { 
-      tier: "Business App", 
-      price: "₹1,50,000 - ₹4,00,000", 
-      ideal: "Growing businesses & SMEs",
-      features: ["Android + iOS apps", "Up to 25 screens", "Premium UI/UX design", "Payment integration", "Admin dashboard", "API development", "Advanced analytics", "6-10 weeks delivery", "90 days support"],
-      popular: true
-    },
-    { 
-      tier: "Enterprise App", 
-      price: "₹4,00,000 - ₹10,00,000+", 
-      ideal: "Large corporations & MNCs",
-      features: ["Android + iOS + Web", "Unlimited screens", "Custom UI/UX", "AI/ML integration", "Enterprise backend", "SAP/Salesforce integration", "Enterprise security", "10-16 weeks delivery", "1 year support"],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -183,7 +159,7 @@ export default function AppDevelopmentGurgaon() {
   const faqs = [
     {
       question: "How much does app development cost in Gurgaon?",
-      answer: "App development in Gurgaon costs ₹50,000 to ₹10,00,000+ depending on complexity. Startup apps with basic features cost ₹50,000-₹1,50,000 and take 3-5 weeks. Business apps with full features for both platforms cost ₹1,50,000-₹4,00,000. Enterprise apps with AI, complex backends, and integrations cost ₹4,00,000-₹10,00,000+. We're 35% cheaper than Cyber City agencies."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you work with Gurgaon MNCs?",
@@ -239,7 +215,7 @@ export default function AppDevelopmentGurgaon() {
     },
     {
       question: "What makes you different from other Gurgaon app development companies?",
-      answer: "Three key differentiators: 1) Corporate Expertise: Deep experience with Fortune 500 companies and MNCs. 2) Fintech Focus: Specialized experience in RBI-compliant fintech apps. 3) Value Pricing: 35% lower than Cyber City agencies with same quality and NCR presence."
+      answer: "Two key differentiators: 1) Corporate Expertise: Deep experience with Fortune 500 companies and MNCs. 2) Fintech Focus: Specialized experience in RBI-compliant fintech apps."
     },
   ];
 
@@ -264,7 +240,7 @@ export default function AppDevelopmentGurgaon() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Gurgaon | Mobile App Developers Gurugram | Web Nova Crew" description="Top app development company in Gurgaon. Android, iOS, Flutter apps for MNCs, fintech in Cyber City, Golf Course Road. ₹50,000 onwards." keywords="app development Gurgaon, mobile app developers Gurugram, Cyber City app development, fintech app Gurgaon" />
+      <SEO title="App Development Company in Gurgaon | Mobile App Developers Gurugram | Web Nova Crew" description="Top app development company in Gurgaon. Android, iOS, Flutter apps for MNCs, fintech in Cyber City, Golf Course Road." keywords="app development Gurgaon, mobile app developers Gurugram, Cyber City app development, fintech app Gurgaon" />
       <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Gurgaon", url: "https://webnovacrew.com/locations/app-development-gurgaon" }]} />
       <ServiceSchema serviceName="App Development in Gurgaon" serviceDescription="Professional mobile app development for Gurgaon businesses and MNCs." serviceUrl="https://webnovacrew.com/locations/app-development-gurgaon" />
       <Navbar />
@@ -283,7 +259,7 @@ export default function AppDevelopmentGurgaon() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-sky-500/20"><div className="text-3xl font-bold text-sky-400">80+</div><div className="text-sm text-slate-400">Gurgaon Apps</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-sky-500/20"><div className="text-3xl font-bold text-blue-400">₹50K</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-sky-500/20"><div className="text-3xl font-bold text-blue-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-sky-500/20"><div className="text-3xl font-bold text-sky-400">3-10</div><div className="text-sm text-slate-400">Weeks</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-sky-500/20"><div className="text-3xl font-bold text-blue-400">35%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -439,26 +415,6 @@ export default function AppDevelopmentGurgaon() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Gurgaon App Development Pricing</h2><p className="text-xl text-slate-400 max-w-3xl mx-auto">35% savings compared to Cyber City agencies with same quality.</p></div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-sky-500 ring-2 ring-sky-500/20' : 'border-slate-700 hover:border-sky-500/50'}`}>
-                {plan.popular && (<div className="text-center mb-4"><span className="bg-sky-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span></div>)}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-sky-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">{plan.features.map((feature, i) => (<li key={i} className="flex items-start gap-3 text-slate-300"><CheckCircle2 className="w-5 h-5 text-sky-400 mt-0.5 flex-shrink-0" /><span>{feature}</span></li>))}</ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-sky-600 to-blue-600' : 'bg-slate-700 hover:bg-slate-600'}`}><Link href="/contact">Get Started</Link></Button>
               </motion.div>
             ))}
           </div>

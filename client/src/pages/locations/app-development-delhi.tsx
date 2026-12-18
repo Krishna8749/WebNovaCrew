@@ -24,7 +24,7 @@ export default function AppDevelopmentDelhi() {
   const faqs = [
     {
       question: "What is the cost of app development in Delhi NCR?",
-      answer: "App development in Delhi NCR starts from ₹25,000 for basic apps to ₹5,00,000+ for enterprise solutions. We offer 20-30% lower pricing than typical Delhi agencies while maintaining premium quality."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you work with Delhi startups?",
@@ -40,7 +40,7 @@ export default function AppDevelopmentDelhi() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Delhi NCR | Mobile App Developers | Web Nova Crew" 
-        description="Top app development company in Delhi NCR. We build Android, iOS, Flutter apps for startups & enterprises in Delhi, Gurgaon, Noida. Competitive pricing. 100+ apps delivered. Call +91 98723 64476."
+        description="Top app development company in Delhi NCR. We build Android, iOS, Flutter apps for startups & enterprises in Delhi, Gurgaon, Noida. 100+ apps delivered. Call +91 98723 64476."
         keywords="app development Delhi, mobile app developer Delhi NCR, Android app Delhi, iOS app Gurgaon, Flutter developer Noida, app development company Delhi, startup app development Delhi"
       />
       <LocalBusinessSchema />

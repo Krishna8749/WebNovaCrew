@@ -28,7 +28,7 @@ export function SEO({
   robots,
   stripImages = false,
 }: SEOProps) {
-  const siteTitle = brandless ? title : `${title} | Web Nova Crew - India's No.1 Web & App Development Agency`;
+  const siteTitle = brandless ? title : `${title} | Web Nova Crew`;
   const currentUrl = canonicalUrl || (typeof window !== "undefined" ? window.location.href : "");
 
   useEffect(() => {

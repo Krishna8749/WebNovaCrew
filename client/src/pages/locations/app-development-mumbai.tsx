@@ -12,7 +12,7 @@ export default function AppDevelopmentMumbai() {
   const areas = ["Andheri", "Bandra", "Lower Parel", "BKC", "Powai", "Navi Mumbai", "Thane", "Worli"];
 
   const faqs = [
-    { question: "What is the cost of app development in Mumbai?", answer: "App development in Mumbai starts from ₹25,000 for basic apps to ₹5,00,000+ for enterprise solutions. We offer 25-35% lower pricing than typical Mumbai agencies while maintaining premium quality." },
+    { question: "What is the cost of app development in Mumbai?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
     { question: "Do you work with Mumbai's fintech companies?", answer: "Yes! We have extensive experience building fintech apps including payment apps, trading platforms, and banking solutions. We understand RBI compliance and security requirements." },
     { question: "Can you meet in person in Mumbai?", answer: "Yes! We regularly visit Mumbai for client meetings. We can arrange meetings in BKC, Lower Parel, Andheri, or any convenient location." },
   ];
@@ -21,7 +21,7 @@ export default function AppDevelopmentMumbai() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Mumbai | Mobile App Developers | Web Nova Crew" 
-        description="Top app development company in Mumbai. We build Android, iOS, Flutter, fintech apps for businesses in Mumbai, Navi Mumbai, Thane. Competitive pricing. 80+ apps delivered."
+        description="Top app development company in Mumbai. We build Android, iOS, Flutter, fintech apps for businesses in Mumbai, Navi Mumbai, Thane. 80+ apps delivered."
         keywords="app development Mumbai, mobile app developer Mumbai, Android app Mumbai, iOS app Mumbai, fintech app development Mumbai, Flutter developer Mumbai, app development company Mumbai"
       />
       <LocalBusinessSchema />

@@ -60,33 +60,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://webnovacrew.com/contact" />
   </url>
 
-  <!-- Pricing Page -->
-  <url>
-    <loc>https://webnovacrew.com/pricing</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://webnovacrew.com/pricing" />
-  </url>
-
-  <!-- Team Page -->
-  <url>
-    <loc>https://webnovacrew.com/team</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://webnovacrew.com/team" />
-  </url>
-
-  <!-- Founder Page -->
-  <url>
-    <loc>https://webnovacrew.com/founder</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://webnovacrew.com/founder" />
-  </url>
-
   <!-- Careers Page -->
   <url>
     <loc>https://webnovacrew.com/careers</loc>

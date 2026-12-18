@@ -25,11 +25,11 @@ export default function WebDevelopmentIndiraNagar() {
   ];
 
   const faqs = [
-    { question: "Which is the best web development company in Indira Nagar?", answer: "Web Nova Crew is the leading web development company in Indira Nagar, Lucknow. We specialize in healthcare websites, education platforms, and business apps tailored for Indira Nagar's market. Starting at ₹20,000 with 1-2 week delivery for professional websites." },
-    { question: "How much does app development cost in Indira Nagar?", answer: "App development in Indira Nagar starts at ₹25,000 for basic apps. Education and coaching apps cost ₹50,000-₹2,00,000, healthcare apps cost ₹80,000-₹3,00,000, and business apps range from ₹60,000-₹2,00,000. We offer EMI options for startups." },
-    { question: "Can you build an education app for my Indira Nagar coaching center?", answer: "We specialize in education app development for Indira Nagar coaching centers with live class streaming, test series, student progress tracking, video courses, and payment integration. Starting at ₹50,000 with 4-6 week delivery. Our coaching apps have enrolled 8,000+ students." },
-    { question: "Do you create websites for clinics in Indira Nagar?", answer: "We build professional clinic websites with appointment booking, patient portals, doctor profiles, and telemedicine features. Starting at ₹25,000 with SEO optimization. Our healthcare websites help Indira Nagar clinics get 5,000+ appointments monthly." },
-    { question: "What SEO services do you offer for Indira Nagar businesses?", answer: "We provide local SEO for Indira Nagar businesses including Google Business Profile optimization, local keyword targeting for 'best [service] in Indira Nagar' searches, review management, and citation building. Starting at ₹8,000/month with first-page results in 90 days." },
+    { question: "Which is the best web development company in Indira Nagar?", answer: "Web Nova Crew is the leading web development company in Indira Nagar, Lucknow. We specialize in healthcare websites, education platforms, and business apps tailored for Indira Nagar's market." },
+    { question: "How much does app development cost in Indira Nagar?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Can you build an education app for my Indira Nagar coaching center?", answer: "We specialize in education app development for Indira Nagar coaching centers with live class streaming, test series, student progress tracking, video courses, and payment integration. Our coaching apps have enrolled 8,000+ students." },
+    { question: "Do you create websites for clinics in Indira Nagar?", answer: "We build professional clinic websites with appointment booking, patient portals, doctor profiles, and telemedicine features. Our healthcare websites help Indira Nagar clinics get 5,000+ appointments monthly." },
+    { question: "What SEO services do you offer for Indira Nagar businesses?", answer: "We provide local SEO for Indira Nagar businesses including Google Business Profile optimization, local keyword targeting for 'best [service] in Indira Nagar' searches, review management, and citation building." },
     { question: "How quickly can you deliver a website for my Indira Nagar business?", answer: "Basic business websites take 1-2 weeks, professional websites with booking systems take 2-3 weeks, and e-commerce sites take 3-5 weeks. We follow agile methodology with weekly demos." },
   ];
 
@@ -44,7 +44,7 @@ export default function WebDevelopmentIndiraNagar() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="Best Web Development Company in Indira Nagar, Lucknow | Web Nova Crew"
-        description="Top web & app development company in Indira Nagar, Lucknow. Education platforms, healthcare apps, business websites. ₹20,000 onwards. Coaching center & clinic specialist."
+        description="Top web & app development company in Indira Nagar, Lucknow. Education platforms, healthcare apps, business websites. Coaching center & clinic specialist."
         keywords="web development company in Indira Nagar, app developer in Indira Nagar Lucknow, digital marketing agency Indira Nagar, IT company Indira Nagar, website developer Indira Nagar Lucknow, coaching app developer Indira Nagar"
       />
       <LocalBusinessSchema />
@@ -81,7 +81,7 @@ export default function WebDevelopmentIndiraNagar() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-rose-400 mb-1">50+</div><div className="text-sm text-slate-400">Local Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-pink-400 mb-1">₹20K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-pink-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-rose-400 mb-1">1-2</div><div className="text-sm text-slate-400">Weeks Website</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-pink-400 mb-1">250+</div><div className="text-sm text-slate-400">Projects Delivered</div></div>
             </div>

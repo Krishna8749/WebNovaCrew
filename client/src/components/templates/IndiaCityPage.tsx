@@ -29,7 +29,7 @@ export function IndiaCityPage({ city }: IndiaCityPageProps) {
     { title: `Local ${city.name} Team`, desc: "Understanding of local market and business needs", icon: <MapPin className="w-5 h-5" /> },
     { title: "7+ Years Experience", desc: "250+ apps delivered across India", icon: <Award className="w-5 h-5" /> },
     { title: "Fast Delivery", desc: "Launch your app in 7-45 days", icon: <Rocket className="w-5 h-5" /> },
-    { title: "Affordable Pricing", desc: "₹25,000 - ₹5,00,000 transparent pricing", icon: <Star className="w-5 h-5" /> },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" /> },
     { title: "100% In-House Team", desc: "No freelancers, dedicated developers", icon: <Users className="w-5 h-5" /> },
     { title: "Post-Launch Support", desc: "Maintenance and updates included", icon: <Shield className="w-5 h-5" /> },
   ];
@@ -37,7 +37,7 @@ export function IndiaCityPage({ city }: IndiaCityPageProps) {
   const faqs = [
     {
       question: `How much does app development cost in ${city.name}?`,
-      answer: `App development costs in ${city.name} range from ₹25,000 to ₹5,00,000 depending on features and complexity. Simple apps start at ₹25,000, business apps cost ₹80,000-₹2,00,000, and complex enterprise apps cost ₹2,50,000-₹5,00,000.`
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: `How long does it take to develop an app in ${city.name}?`,
@@ -61,7 +61,7 @@ export function IndiaCityPage({ city }: IndiaCityPageProps) {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title={`App Development Company in ${city.name} | Mobile App Developers ${city.name}`}
-        description={`Leading app development company in ${city.name}, ${city.state}. We build Android, iOS, Flutter apps for ${city.name} businesses. ${city.industries.slice(0, 3).join(', ')}. ₹25,000 onwards.`}
+        description={`Leading app development company in ${city.name}, ${city.state}. We build Android, iOS, Flutter apps for ${city.name} businesses. ${city.industries.slice(0, 3).join(', ')}.`}
         keywords={city.keywords.join(', ')}
       />
       <LocalBusinessSchema />
@@ -128,8 +128,8 @@ export function IndiaCityPage({ city }: IndiaCityPageProps) {
                 <div className="text-sm text-slate-400">Apps Delivered</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-cyan-400 mb-1">₹25K</div>
-                <div className="text-sm text-slate-400">Starting Price</div>
+                <div className="text-3xl font-bold text-cyan-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-400 mb-1">7-45</div>
@@ -320,8 +320,8 @@ export function IndiaCityPage({ city }: IndiaCityPageProps) {
               </Link>
             </Button>
             <Button size="lg" variant="outline" className="border-slate-600 hover:bg-slate-800 text-white">
-              <Link href="/pricing">
-                View Pricing
+              <Link href="/contact">
+                Get a Quote
               </Link>
             </Button>
           </div>

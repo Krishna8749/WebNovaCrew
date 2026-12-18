@@ -74,7 +74,7 @@ export default function WebDevelopmentGomtiNagar() {
 
   const whyChooseUs = [
     { title: "Gomti Nagar Market Expertise", desc: "We've worked with 80+ businesses in Gomti Nagar across Vibhuti Khand, Viraj Khand, and IT Park. We understand the local market dynamics — from fintech startups seeking funding to real estate developers needing lead generation. Our local knowledge means faster project delivery and better results.", icon: <MapPin className="w-5 h-5" />, stats: "80+ Local Clients" },
-    { title: "Premium Quality, Affordable Pricing", desc: "Gomti Nagar agencies charge premium rates. We deliver the same Silicon Valley quality at 40% lower costs through efficient processes and experienced team. For startups, this means more runway. For businesses, better ROI on their digital investment.", icon: <Star className="w-5 h-5" />, stats: "40% Cost Savings" },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" />, stats: "40% Cost Savings" },
     { title: "Fast Delivery", desc: "We understand Gomti Nagar's fast-paced business environment. MVPs in 2-4 weeks, business websites in 1-2 weeks, and complex applications in 6-10 weeks. Our agile process with weekly demos ensures you see progress and can provide feedback throughout.", icon: <Rocket className="w-5 h-5" />, stats: "2-4 Week MVPs" },
     { title: "100% In-House Team", desc: "No freelancers, no outsourcing. Our dedicated team of 25+ developers, designers, and digital marketers work exclusively on your project. This means consistent quality, direct communication, and accountability for every deliverable.", icon: <Users className="w-5 h-5" />, stats: "25+ Team Members" },
     { title: "Post-Launch Support", desc: "We don't disappear after launch. Our support packages include bug fixes, security updates, performance optimization, and feature enhancements. We're available on WhatsApp for quick communication and provide monthly analytics reports.", icon: <Shield className="w-5 h-5" />, stats: "24/7 Support" },
@@ -105,23 +105,18 @@ export default function WebDevelopmentGomtiNagar() {
     }
   ];
 
-  const pricing = [
-    { tier: "Startup MVP", price: "₹25,000 - ₹1,00,000", ideal: "Pre-seed & seed startups in Gomti Nagar IT Park", features: ["Single platform (Web/Mobile)", "Up to 10 screens", "Core features only", "Basic UI/UX design", "User authentication", "Analytics integration", "2-4 weeks delivery", "30 days support", "Source code ownership"], popular: false },
-    { tier: "Business App", price: "₹1,00,000 - ₹3,00,000", ideal: "Growing businesses in Vibhuti Khand & Viraj Khand", features: ["Web + Mobile apps", "Up to 25 screens", "Full feature set", "Premium UI/UX design", "Payment integration", "Admin dashboard", "Push notifications", "6-8 weeks delivery", "90 days support"], popular: true },
-    { tier: "Enterprise Solution", price: "₹3,00,000 - ₹8,00,000+", ideal: "Established companies & healthcare chains", features: ["Web + Android + iOS", "Unlimited screens", "AI/ML integration", "Custom backend", "Third-party integrations", "Enterprise security", "SSO & RBAC", "10-14 weeks delivery", "1 year support"], popular: false },
-  ];
 
   const faqs = [
     { question: "Which is the best web development company in Gomti Nagar?", answer: "Web Nova Crew is the leading web development company in Gomti Nagar, Lucknow. We've delivered 250+ projects with expertise in React, Next.js, and custom web applications for Gomti Nagar's IT and business community. Our clients include fintech startups in IT Park, real estate firms in Vibhuti Khand, and healthcare chains in Viraj Khand." },
-    { question: "How much does app development cost in Gomti Nagar?", answer: "App development cost in Gomti Nagar ranges from ₹25,000 for simple apps to ₹8,00,000 for enterprise solutions. Startup MVPs cost ₹25,000-₹1,00,000, business apps cost ₹1,00,000-₹3,00,000, and complex enterprise apps cost ₹3,00,000-₹8,00,000. We offer transparent pricing with no hidden charges and EMI options for startups." },
-    { question: "Do you develop apps for startups in Gomti Nagar IT Park?", answer: "Yes! We specialize in MVP development for Gomti Nagar IT Park startups. Our startup packages start at ₹25,000 with rapid delivery in 2-4 weeks. We understand what VCs look for during technical due diligence and build investor-ready products with clean code and scalable architecture." },
-    { question: "Can you build an e-commerce website for my Gomti Nagar business?", answer: "We build e-commerce websites and apps for Gomti Nagar businesses with Razorpay, Paytm, UPI payment integration, inventory management, delivery tracking, and WhatsApp commerce. Starting at ₹40,000 with 2-week delivery for basic stores." },
+    { question: "How much does app development cost in Gomti Nagar?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Do you develop apps for startups in Gomti Nagar IT Park?", answer: "Yes! We specialize in MVP development for Gomti Nagar IT Park startups. We understand what VCs look for during technical due diligence and build investor-ready products with clean code and scalable architecture." },
+    { question: "Can you build an e-commerce website for my Gomti Nagar business?", answer: "We build e-commerce websites and apps for Gomti Nagar businesses with Razorpay, Paytm, UPI payment integration, inventory management, delivery tracking, and WhatsApp commerce." },
     { question: "What digital marketing services do you offer in Gomti Nagar?", answer: "We provide complete digital marketing in Gomti Nagar including local SEO to rank #1 for 'best [service] in Gomti Nagar', Google Ads for immediate leads, social media marketing, content marketing, and Google Business Profile optimization. Our clients see 3x more enquiries within 90 days." },
     { question: "How long does web development take in Gomti Nagar?", answer: "Web development timeline in Gomti Nagar: basic business websites take 1-2 weeks, e-commerce sites take 3-5 weeks, and complex web applications take 6-12 weeks. We follow agile methodology with weekly demos so you see progress throughout." },
-    { question: "Do you offer SEO services for Gomti Nagar businesses?", answer: "Yes! We specialize in local SEO for Gomti Nagar businesses. Our SEO packages include keyword research, on-page optimization, Google Business Profile setup, content strategy, and link building. Most clients rank on Google's first page within 90 days. Starting at ₹10,000/month." },
+    { question: "Do you offer SEO services for Gomti Nagar businesses?", answer: "Yes! We specialize in local SEO for Gomti Nagar businesses. Our SEO packages include keyword research, on-page optimization, Google Business Profile setup, content strategy, and link building. Most clients rank on Google's first page within 90 days." },
     { question: "Can you meet in person in Gomti Nagar for project discussions?", answer: "Absolutely! We can meet at your office in Vibhuti Khand, Viraj Khand, IT Park, or any convenient location in Gomti Nagar. We also do working sessions at co-working spaces. For ongoing projects, we combine in-person meetings with video calls." },
     { question: "What technologies do you use for Gomti Nagar projects?", answer: "We use modern, scalable technologies: React and Next.js for web, Flutter and React Native for mobile, Node.js and Python for backend, AWS and GCP for cloud, PostgreSQL and MongoDB for databases, and TensorFlow and GPT-4 for AI features." },
-    { question: "Do you provide post-launch support for Gomti Nagar clients?", answer: "Yes! We provide comprehensive post-launch support including bug fixes, security updates, performance optimization, feature enhancements, and monthly analytics reports. We're available on WhatsApp for quick communication. Support packages start at ₹5,000/month." },
+    { question: "Do you provide post-launch support for Gomti Nagar clients?", answer: "Yes! We provide comprehensive post-launch support including bug fixes, security updates, performance optimization, feature enhancements, and monthly analytics reports. We're available on WhatsApp for quick communication." },
   ];
 
   const nearbyAreas = [
@@ -136,7 +131,7 @@ export default function WebDevelopmentGomtiNagar() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="Best Web Development Company in Gomti Nagar, Lucknow | Web Nova Crew"
-        description="Top web & app development company in Gomti Nagar, Lucknow. We build React, Next.js websites, Flutter apps, e-commerce platforms for businesses in Vibhuti Khand, Viraj Khand, IT Park. ₹25,000 onwards. 250+ projects delivered."
+        description="Top web & app development company in Gomti Nagar, Lucknow. We build React, Next.js websites, Flutter apps, e-commerce platforms for businesses in Vibhuti Khand, Viraj Khand, IT Park. 250+ projects delivered."
         keywords="web development company in Gomti Nagar, app developer in Gomti Nagar, digital marketing agency Gomti Nagar, IT company in Gomti Nagar Lucknow, software development Gomti Nagar, best website developer Gomti Nagar"
       />
       <LocalBusinessSchema />
@@ -205,8 +200,8 @@ export default function WebDevelopmentGomtiNagar() {
                 <div className="text-sm text-slate-400">Gomti Nagar Clients</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-blue-500/20">
-                <div className="text-3xl font-bold text-cyan-400 mb-1">₹25K</div>
-                <div className="text-sm text-slate-400">Starting Price</div>
+                <div className="text-3xl font-bold text-cyan-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-blue-500/20">
                 <div className="text-3xl font-bold text-blue-400 mb-1">2-4</div>
@@ -426,51 +421,6 @@ export default function WebDevelopmentGomtiNagar() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-              Gomti Nagar Development Pricing
-            </h2>
-            <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-              Transparent pricing. 40% lower than typical Gomti Nagar agencies.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-blue-500 ring-2 ring-blue-500/20' : 'border-slate-700 hover:border-blue-500/50'}`}
-              >
-                {plan.popular && (
-                  <div className="text-center mb-4">
-                    <span className="bg-blue-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span>
-                  </div>
-                )}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-blue-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">
-                  {plan.features.map((feature, i) => (
-                    <li key={i} className="flex items-start gap-3 text-slate-300">
-                      <CheckCircle2 className="w-5 h-5 text-blue-400 mt-0.5 flex-shrink-0" />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700' : 'bg-slate-700 hover:bg-slate-600'}`}>
-                  <Link href="/contact">Get Started</Link>
-                </Button>
               </motion.div>
             ))}
           </div>

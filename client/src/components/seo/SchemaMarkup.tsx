@@ -42,7 +42,6 @@ export function LocalBusinessSchema({ page }: LocalBusinessSchemaProps) {
           "closes": "18:00"
         }
       ],
-      "priceRange": "$$",
       "currenciesAccepted": "INR, USD",
       "paymentAccepted": "Cash, Credit Card, Bank Transfer, UPI",
       "areaServed": [

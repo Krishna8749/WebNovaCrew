@@ -37,7 +37,7 @@ export default function AppDevelopmentLucknow() {
     },
     { 
       title: "Startup MVP Development", 
-      desc: "Rapid MVP development for Lucknow's emerging startup ecosystem. As our headquarters, we offer the fastest turnaround and most competitive pricing for MVPs. We help founders validate ideas quickly with lean, functional prototypes that can be tested with real users.",
+      desc: "Rapid MVP development for Lucknow's emerging startup ecosystem. We help founders validate ideas quickly with lean, functional prototypes that can be tested with real users.",
       icon: <Rocket className="w-6 h-6" />,
       features: ["2-Week MVPs", "Lean Development", "User Testing", "Pivot Ready", "Scalable Architecture", "Investor-Ready"]
     },
@@ -93,7 +93,7 @@ export default function AppDevelopmentLucknow() {
   const whyChooseUs = [
     { 
       title: "Our Headquarters", 
-      desc: "Lucknow is our headquarters! This means you get the fastest response times, in-person meetings whenever you need them, and the most competitive pricing. Our core team is based here, ensuring direct communication and quick turnaround on all projects.",
+      desc: "Lucknow is our headquarters! Our core team is based here, ensuring direct communication and quick turnaround on all projects.",
       icon: <Award className="w-5 h-5" />,
       stats: "150+ Apps Built"
     },
@@ -104,8 +104,8 @@ export default function AppDevelopmentLucknow() {
       stats: "15+ Govt Projects"
     },
     { 
-      title: "Most Affordable in North India", 
-      desc: "Being headquartered in Lucknow allows us to offer the most competitive pricing in North India while maintaining premium quality. Our efficient processes and local team mean you get excellent value without compromising on quality.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "50% Cost Savings"
     },
@@ -129,30 +129,6 @@ export default function AppDevelopmentLucknow() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup App", 
-      price: "₹25,000 - ₹75,000", 
-      ideal: "Early-stage startups & MVPs",
-      features: ["Single platform (Android OR iOS)", "Up to 12 screens", "Basic UI/UX design", "User authentication", "Push notifications", "Basic analytics", "2-4 weeks delivery", "30 days support", "Source code ownership"],
-      popular: false
-    },
-    { 
-      tier: "Business App", 
-      price: "₹75,000 - ₹2,00,000", 
-      ideal: "Growing businesses & SMEs",
-      features: ["Android + iOS apps", "Up to 25 screens", "Premium UI/UX design", "Payment integration", "Admin dashboard", "API development", "Advanced analytics", "5-8 weeks delivery", "90 days support"],
-      popular: true
-    },
-    { 
-      tier: "Enterprise App", 
-      price: "₹2,00,000 - ₹5,00,000+", 
-      ideal: "Large corporations & government",
-      features: ["Android + iOS + Web", "Unlimited screens", "Custom UI/UX", "AI/ML integration", "Enterprise backend", "Third-party integrations", "Enterprise security", "8-14 weeks delivery", "1 year support"],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -183,11 +159,11 @@ export default function AppDevelopmentLucknow() {
   const faqs = [
     {
       question: "How much does app development cost in Lucknow?",
-      answer: "App development in Lucknow costs ₹25,000 to ₹5,00,000+ depending on complexity. Startup apps with basic features cost ₹25,000-₹75,000 and take 2-4 weeks. Business apps with full features for both platforms cost ₹75,000-₹2,00,000. Enterprise apps with AI, complex backends, and integrations cost ₹2,00,000-₹5,00,000+. As our headquarters, Lucknow offers the best rates in North India."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Is Web Nova Crew based in Lucknow?",
-      answer: "Yes! Lucknow is our headquarters. Our core team is based here, which means you get the fastest response times, in-person meetings whenever you need them, and the most competitive pricing. We can meet at our office in Gomti Nagar or at your location anywhere in Lucknow."
+      answer: "Yes! Lucknow is our headquarters. We can meet at our office in Gomti Nagar or at your location anywhere in Lucknow."
     },
     {
       question: "Do you work on government projects?",
@@ -239,7 +215,7 @@ export default function AppDevelopmentLucknow() {
     },
     {
       question: "What makes you different from other Lucknow app development companies?",
-      answer: "Three key differentiators: 1) Headquarters Advantage: Fastest response, in-person meetings, and best pricing as our core team is here. 2) Government Experience: Extensive experience with UP government projects and compliance. 3) Full-Stack Expertise: End-to-end development from design to deployment with ongoing support."
+      answer: "Two key differentiators: 1) Government Experience: Extensive experience with UP government projects and compliance. 2) Full-Stack Expertise: End-to-end development from design to deployment with ongoing support."
     },
   ];
 
@@ -264,7 +240,7 @@ export default function AppDevelopmentLucknow() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Lucknow | Mobile App Developers UP | Web Nova Crew" description="Top app development company in Lucknow - Our HQ. Android, iOS, Flutter apps for businesses, government in Gomti Nagar, Hazratganj. ₹25,000 onwards." keywords="app development Lucknow, mobile app developers Lucknow, Gomti Nagar app development, UP app developers" />
+      <SEO title="App Development Company in Lucknow | Mobile App Developers UP | Web Nova Crew" description="Top app development company in Lucknow - Our HQ. Android, iOS, Flutter apps for businesses, government in Gomti Nagar, Hazratganj." keywords="app development Lucknow, mobile app developers Lucknow, Gomti Nagar app development, UP app developers" />
       <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Lucknow", url: "https://webnovacrew.com/locations/app-development-lucknow" }]} />
       <ServiceSchema serviceName="App Development in Lucknow" serviceDescription="Professional mobile app development - Our headquarters in Lucknow." serviceUrl="https://webnovacrew.com/locations/app-development-lucknow" />
       <Navbar />
@@ -283,7 +259,7 @@ export default function AppDevelopmentLucknow() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400">150+</div><div className="text-sm text-slate-400">Apps Built</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-green-400">₹25K</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-green-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400">2-8</div><div className="text-sm text-slate-400">Weeks</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-green-400">50%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -296,7 +272,7 @@ export default function AppDevelopmentLucknow() {
         <div className="container mx-auto max-w-7xl px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">App Development Services in Lucknow</h2>
-            <p className="text-xl text-slate-400 max-w-3xl mx-auto">Full-stack mobile development from our headquarters. Fastest delivery and best pricing in North India.</p>
+            <p className="text-xl text-slate-400 max-w-3xl mx-auto">Full-stack mobile development from our headquarters.</p>
           </div>
           <div className="grid md:grid-cols-2 gap-8">
             {services.map((service, index) => (
@@ -324,7 +300,7 @@ export default function AppDevelopmentLucknow() {
             <div className="bg-gradient-to-br from-emerald-950/30 to-slate-900/50 border border-emerald-500/20 rounded-xl p-8">
               <h3 className="text-2xl font-bold text-white mb-4">City of Nawabs & Growing IT Hub</h3>
               <p className="text-slate-300 mb-4 leading-relaxed">Lucknow is the capital of India's most populous state and a rapidly growing IT hub. With IT City, Gomti Nagar's tech corridor, and increasing government digitization, Lucknow offers tremendous opportunities for app development.</p>
-              <p className="text-slate-300 leading-relaxed">Being headquartered here allows us to offer the fastest response times and most competitive pricing while serving clients across India.</p>
+              <p className="text-slate-300 leading-relaxed">Being headquartered here allows us to offer the fastest response times while serving clients across India.</p>
             </div>
             <div className="bg-gradient-to-br from-green-950/30 to-slate-900/50 border border-green-500/20 rounded-xl p-8">
               <h3 className="text-2xl font-bold text-white mb-4">Government & Enterprise Focus</h3>
@@ -439,26 +415,6 @@ export default function AppDevelopmentLucknow() {
                 </div>
                 <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Lucknow App Development Pricing</h2><p className="text-xl text-slate-400 max-w-3xl mx-auto">Best rates in North India from our headquarters.</p></div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-emerald-500 ring-2 ring-emerald-500/20' : 'border-slate-700 hover:border-emerald-500/50'}`}>
-                {plan.popular && (<div className="text-center mb-4"><span className="bg-emerald-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span></div>)}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-emerald-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">{plan.features.map((feature, i) => (<li key={i} className="flex items-start gap-3 text-slate-300"><CheckCircle2 className="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" /><span>{feature}</span></li>))}</ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-emerald-600 to-green-600' : 'bg-slate-700 hover:bg-slate-600'}`}><Link href="/contact">Get Started</Link></Button>
               </motion.div>
             ))}
           </div>

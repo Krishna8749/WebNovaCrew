@@ -13,9 +13,9 @@ export default function WebDevelopmentFaizabadRoad() {
   const services = [
     { title: "Real Estate Development Websites", desc: "Property platforms for Faizabad Road's growing real estate developments. Virtual tours, floor plans, booking systems, and lead management for builders and developers along this expansion corridor. We help capture buyers looking for properties on Faizabad Road.", icon: <Home className="w-6 h-6" />, features: ["Virtual Tours", "Floor Plans", "Booking System", "Lead CRM", "Mobile Responsive", "SEO Optimized"] },
     { title: "Industrial & Business Solutions", desc: "B2B websites and apps for Faizabad Road's industrial units, warehouses, and businesses. Inventory management, dealer portals, and logistics tracking. We help industrial businesses digitize their operations along this commercial corridor.", icon: <Truck className="w-6 h-6" />, features: ["B2B Portals", "Inventory Mgmt", "Dealer Systems", "Logistics Tracking", "Mobile Apps", "Analytics"] },
-    { title: "Startup & New Business Websites", desc: "Modern websites for new businesses and startups setting up along Faizabad Road. Fast delivery, affordable pricing, and scalable solutions for entrepreneurs. Starting at just ₹15,000.", icon: <Trend className="w-6 h-6" />, features: ["₹15K Starting", "Fast Delivery", "Scalable Design", "Mobile Responsive", "SEO Ready", "Analytics Setup"] },
+    { title: "Startup & New Business Websites", desc: "Modern websites for new businesses and startups setting up along Faizabad Road.", icon: <Trend className="w-6 h-6" />, features: ["Fast Delivery", "Scalable Design", "Mobile Responsive", "SEO Ready", "Analytics Setup"] },
     { title: "Retail & Showroom Platforms", desc: "E-commerce and showroom websites for Faizabad Road's retail businesses. Product catalogs, WhatsApp integration, and local SEO to capture the growing customer base along this corridor.", icon: <ShoppingCart className="w-6 h-6" />, features: ["Product Catalogs", "WhatsApp Orders", "Payment Gateway", "Mobile Responsive", "Local SEO", "Inventory Mgmt"] },
-    { title: "Growth Corridor SEO", desc: "Specialized SEO for Faizabad Road businesses targeting the expanding residential and commercial market. We optimize for 'Faizabad Road Lucknow', 'properties on Faizabad Road', and corridor-specific searches. Starting at ₹8,000/month.", icon: <Target className="w-6 h-6" />, features: ["Corridor SEO", "Google Maps #1", "GMB Optimization", "Content Marketing", "Local Targeting", "₹8K/Month Start"] },
+    { title: "Growth Corridor SEO", desc: "Specialized SEO for Faizabad Road businesses targeting the expanding residential and commercial market. We optimize for 'Faizabad Road Lucknow', 'properties on Faizabad Road', and corridor-specific searches.", icon: <Target className="w-6 h-6" />, features: ["Corridor SEO", "Google Maps #1", "GMB Optimization", "Content Marketing", "Local Targeting"] },
     { title: "Education & Training Solutions", desc: "Learning platforms for Faizabad Road's schools, colleges, and training centers. Online classes, student management, and fee collection. We help educational institutions serve the growing population along this corridor.", icon: <GraduationCap className="w-6 h-6" />, features: ["Online Classes", "Student Portal", "Fee Collection", "Progress Tracking", "Mobile App", "Payment Integration"] },
   ];
 
@@ -25,11 +25,11 @@ export default function WebDevelopmentFaizabadRoad() {
   ];
 
   const faqs = [
-    { question: "Which is the best web development company on Faizabad Road?", answer: "Web Nova Crew is the leading web development company for Faizabad Road, Lucknow. We specialize in real estate platforms, industrial B2B solutions, and new business websites. Starting at ₹15,000 with 1-2 week delivery." },
-    { question: "Can you build a real estate website for my Faizabad Road project?", answer: "We build real estate websites with virtual tours and booking systems for Faizabad Road developments. Starting at ₹50,000. Our platforms generate 400+ leads and help sell 70%+ of units." },
-    { question: "How much does a B2B portal cost for Faizabad Road businesses?", answer: "B2B portals for Faizabad Road industrial businesses start at ₹80,000 with dealer management and inventory tracking. Premium solutions cost ₹1,50,000-₹3,00,000." },
-    { question: "Do you offer SEO for Faizabad Road businesses?", answer: "We provide specialized SEO for Faizabad Road targeting 'Faizabad Road Lucknow', 'properties on Faizabad Road' searches. Packages start at ₹8,000/month." },
-    { question: "Can you create a website for my new Faizabad Road business?", answer: "We create modern websites for new businesses on Faizabad Road starting at ₹15,000. Includes Google My Business optimization and local SEO for the corridor." },
+    { question: "Which is the best web development company on Faizabad Road?", answer: "Web Nova Crew is the leading web development company for Faizabad Road, Lucknow. We specialize in real estate platforms, industrial B2B solutions, and new business websites." },
+    { question: "Can you build a real estate website for my Faizabad Road project?", answer: "We build real estate websites with virtual tours and booking systems for Faizabad Road developments. Our platforms generate 400+ leads and help sell 70%+ of units." },
+    { question: "How much does a B2B portal cost for Faizabad Road businesses?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Do you offer SEO for Faizabad Road businesses?", answer: "We provide specialized SEO for Faizabad Road targeting 'Faizabad Road Lucknow', 'properties on Faizabad Road' searches." },
+    { question: "Can you create a website for my new Faizabad Road business?", answer: "Includes Google My Business optimization and local SEO for the corridor." },
     { question: "How quickly can you deliver a Faizabad Road project?", answer: "Business websites in 1-2 weeks, real estate sites in 3-4 weeks, B2B portals in 6-8 weeks. Express delivery available for urgent requirements." },
   ];
 
@@ -42,7 +42,7 @@ export default function WebDevelopmentFaizabadRoad() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="Web Development Company on Faizabad Road, Lucknow | Web Nova Crew" description="Top web development company on Faizabad Road, Lucknow. Real estate websites, B2B portals, business solutions. ₹15,000 onwards. Growth corridor specialist." keywords="web development company Faizabad Road, app developer Faizabad Road Lucknow, digital marketing agency Faizabad Road, real estate website Faizabad Road, B2B portal developer Faizabad Road" />
+      <SEO title="Web Development Company on Faizabad Road, Lucknow | Web Nova Crew" description="Top web development company on Faizabad Road, Lucknow. Real estate websites, B2B portals, business solutions. Growth corridor specialist." keywords="web development company Faizabad Road, app developer Faizabad Road Lucknow, digital marketing agency Faizabad Road, real estate website Faizabad Road, B2B portal developer Faizabad Road" />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Faizabad Road", url: "https://webnovacrew.com/locations/web-development-faizabad-road" }]} />
       <ServiceSchema serviceName="Web Development on Faizabad Road" serviceDescription="Professional web and app development services on Faizabad Road, Lucknow. Real estate platforms, industrial B2B portals, business websites, and growth corridor SEO." serviceUrl="https://webnovacrew.com/locations/web-development-faizabad-road" />
@@ -69,7 +69,7 @@ export default function WebDevelopmentFaizabadRoad() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-rose-400 mb-1">30+</div><div className="text-sm text-slate-400">Road Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-pink-400 mb-1">₹15K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-pink-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-rose-400 mb-1">1-2</div><div className="text-sm text-slate-400">Weeks Website</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-rose-500/20"><div className="text-3xl font-bold text-pink-400 mb-1">400+</div><div className="text-sm text-slate-400">Leads Generated</div></div>
             </div>

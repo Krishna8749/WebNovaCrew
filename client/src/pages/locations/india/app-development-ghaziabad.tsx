@@ -59,15 +59,10 @@ export default function AppDevelopmentGhaziabad() {
     { title: "On-Site Support", desc: "Regular visits to Ghaziabad and NCR. Easy coordination with Delhi-NCR clients.", icon: <Users className="w-5 h-5" />, stats: "Weekly NCR Visits" },
   ];
 
-  const pricing = [
-    { tier: "Starter", price: "₹35,000 - ₹1,00,000", ideal: "Small businesses", features: ["Single platform", "Up to 10 screens", "Basic UI/UX", "Push notifications", "3-4 weeks", "30 days support"], popular: false },
-    { tier: "Business", price: "₹1,00,000 - ₹2,50,000", ideal: "Growing businesses", features: ["Android + iOS", "Up to 25 screens", "Premium UI/UX", "Payment gateway", "Admin panel", "6-8 weeks", "90 days support"], popular: true },
-    { tier: "Enterprise", price: "₹2,50,000 - ₹6,00,000", ideal: "Large enterprises", features: ["Android + iOS + Web", "Unlimited screens", "IoT/ERP integration", "AI features", "Dedicated team", "10-16 weeks", "1 year support"], popular: false },
-  ];
 
   // Extended FAQs (15 questions)
   const faqs = [
-    { question: "How much does app development cost in Ghaziabad?", answer: "App development in Ghaziabad costs ₹35,000 to ₹6,00,000+ depending on complexity. Simple apps start at ₹35,000-₹1,00,000 and take 3-4 weeks. Business apps cost ₹1,00,000-₹2,50,000 with full features. Enterprise apps with IoT, ERP integration cost ₹2,50,000-₹6,00,000+. We're 30% cheaper than Delhi agencies with same quality." },
+    { question: "How much does app development cost in Ghaziabad?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
     { question: "Do you build manufacturing and industrial apps?", answer: "Yes! Ghaziabad is NCR's industrial hub with steel, pipes, and electronics manufacturing. We build Industry 4.0 apps with IoT integration, inventory management, quality control, ERP systems, production tracking, and supply chain solutions." },
     { question: "Can you build real estate apps for Ghaziabad?", answer: "Absolutely! We've built 20+ real estate apps for NCR. Features include property listings with filters, virtual 360° tours, lead management, CRM integration, broker management, and payment tracking for Ghaziabad's booming property market." },
     { question: "How long does app development take in Ghaziabad?", answer: "Timeline depends on complexity. Simple apps take 3-4 weeks, business apps require 6-8 weeks, and enterprise apps take 10-16 weeks. We use agile methodology with 2-week sprints and regular demos." },
@@ -81,7 +76,7 @@ export default function AppDevelopmentGhaziabad() {
     { question: "Can you build logistics and warehouse apps?", answer: "Yes! Ghaziabad is a logistics hub. We build warehouse management apps, delivery tracking, fleet management, inventory systems, and supply chain solutions with barcode/QR scanning and GPS tracking." },
     { question: "Do you sign NDAs for Ghaziabad projects?", answer: "Absolutely. We sign comprehensive NDAs before any project discussion. All our team members are bound by confidentiality agreements. We use secure development practices including private repositories and access controls." },
     { question: "Can you scale apps for large enterprises?", answer: "Yes, we build apps designed to scale. Our architecture uses cloud-native approaches with auto-scaling, load balancing, and CDN distribution. We've built apps that serve thousands of users across multiple locations." },
-    { question: "What makes you different from Delhi app development companies?", answer: "Three key differentiators: 1) NCR Expertise: 40+ apps built for NCR businesses with deep market understanding. 2) Industrial Focus: Specialized in manufacturing and real estate apps. 3) Value Pricing: 30% lower than Delhi agencies with same quality and weekly on-site visits." },
+    { question: "What makes you different from Delhi app development companies?", answer: "Two key differentiators: 1) NCR Expertise: 40+ apps built for NCR businesses with deep market understanding. 2) Industrial Focus: Specialized in manufacturing and real estate apps." },
   ];
 
   // Case Studies
@@ -130,7 +125,7 @@ export default function AppDevelopmentGhaziabad() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Ghaziabad | Mobile App Developers NCR | ₹35,000 Onwards | Web Nova Crew" description="Top app development company in Ghaziabad. Manufacturing, real estate, e-commerce apps for Indirapuram, Vaishali, Kaushambi. 30% cheaper than Delhi. Call +91 98723 64476." keywords="app development Ghaziabad, mobile app developers Ghaziabad, NCR app development, manufacturing app Ghaziabad, real estate app Ghaziabad, Indirapuram app developers" />
+      <SEO title="App Development Company in Ghaziabad | Mobile App Developers NCR | Web Nova Crew" description="Top app development company in Ghaziabad. Manufacturing, real estate, e-commerce apps for Indirapuram, Vaishali, Kaushambi. 30% cheaper than Delhi. Call +91 98723 64476." keywords="app development Ghaziabad, mobile app developers Ghaziabad, NCR app development, manufacturing app Ghaziabad, real estate app Ghaziabad, Indirapuram app developers" />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Ghaziabad", url: "https://webnovacrew.com/locations/app-development-ghaziabad" }]} />
       <ServiceSchema serviceName="App Development in Ghaziabad" serviceDescription="Professional mobile app development in Ghaziabad NCR. Manufacturing, real estate, e-commerce apps with IoT and ERP integration." serviceUrl="https://webnovacrew.com/locations/app-development-ghaziabad" />
@@ -157,7 +152,7 @@ export default function AppDevelopmentGhaziabad() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-indigo-500/20"><div className="text-3xl font-bold text-indigo-400">40+</div><div className="text-sm text-slate-400">NCR Apps</div></div>
-              <div className="text-center bg-white/5 rounded-2xl p-6 border border-indigo-500/20"><div className="text-3xl font-bold text-purple-400">₹35K</div><div className="text-sm text-slate-400">Starting</div></div>
+              <div className="text-center bg-white/5 rounded-2xl p-6 border border-indigo-500/20"><div className="text-3xl font-bold text-purple-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-indigo-500/20"><div className="text-3xl font-bold text-indigo-400">3-4</div><div className="text-sm text-slate-400">Week MVP</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-indigo-500/20"><div className="text-3xl font-bold text-purple-400">30%</div><div className="text-sm text-slate-400">Savings</div></div>
             </div>
@@ -254,16 +249,6 @@ export default function AppDevelopmentGhaziabad() {
                 <div className="flex flex-wrap gap-2">{stack.technologies.map((tech, i) => (<span key={i} className="text-sm bg-slate-700 text-slate-300 px-3 py-1 rounded-full">{tech}</span>))}</div>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Ghaziabad App Development Pricing</h2><p className="text-xl text-slate-400">30% savings compared to Delhi agencies with same quality.</p></div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((p, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className={`bg-slate-800/50 border rounded-xl p-6 relative ${p.popular ? 'border-indigo-500 ring-2 ring-indigo-500/20' : 'border-slate-700'}`}>{p.popular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>)}<h3 className="text-xl font-semibold text-white mb-1">{p.tier}</h3><p className="text-sm text-slate-400 mb-4">{p.ideal}</p><div className="text-3xl font-bold text-indigo-400 mb-6">{p.price}</div><ul className="space-y-3 mb-6">{p.features.map((f, j) => (<li key={j} className="flex items-start gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-indigo-400 mt-0.5" />{f}</li>))}</ul><Button className={`w-full ${p.popular ? 'bg-gradient-to-r from-indigo-600 to-purple-600' : 'bg-slate-700'}`}><Link href="/contact">Get Started</Link></Button></motion.div>))}
           </div>
         </div>
       </section>

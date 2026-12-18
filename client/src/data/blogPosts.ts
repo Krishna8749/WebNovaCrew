@@ -723,7 +723,7 @@ Web Nova Crew has helped 50+ businesses achieve page 1 rankings. Contact us for 
     category: "SEO & Marketing",
     tags: ["SEO", "Google", "Digital Marketing", "Content Strategy", "Rankings"],
     author: {
-      name: "Amit Kumar",
+      name: "Abhijeet",
       role: "SEO Specialist",
     },
     publishedAt: "2025-12-02",
@@ -1022,7 +1022,7 @@ Need help optimizing your website? Contact Web Nova Crew for a free performance 
     category: "Technology",
     tags: ["Performance", "Speed", "Optimization", "Core Web Vitals", "SEO"],
     author: {
-      name: "Amit Kumar",
+      name: "Abhijeet",
       role: "SEO Specialist",
     },
     publishedAt: "2025-11-15",

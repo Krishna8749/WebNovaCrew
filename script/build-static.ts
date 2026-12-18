@@ -9,9 +9,7 @@ const routes = [
   "/services",
   "/portfolio",
   "/contact",
-  "/pricing",
   "/careers",
-  "/team",
   "/blog",
   // Service Pages - SEO Optimized
   "/services/mobile-app-development",

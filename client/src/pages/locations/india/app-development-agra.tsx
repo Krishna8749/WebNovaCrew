@@ -104,8 +104,8 @@ export default function AppDevelopmentAgra() {
       stats: "15+ E-commerce Apps"
     },
     { 
-      title: "Most Affordable in UP", 
-      desc: "Based in Lucknow, just 330 km away. Save 40-50% compared to Delhi agencies with same quality.", 
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", 
       icon: <Star className="w-5 h-5" />,
       stats: "40-50% Savings"
     },
@@ -137,60 +137,11 @@ export default function AppDevelopmentAgra() {
     { step: "5", title: "Launch", desc: "App Store submission and post-launch support.", duration: "Ongoing" },
   ];
 
-  const pricing = [
-    { 
-      tier: "Starter", 
-      price: "₹25,000 - ₹75,000", 
-      ideal: "Small businesses & MVPs",
-      features: [
-        "Single platform (Android OR iOS)",
-        "Up to 10 screens",
-        "Basic UI/UX design",
-        "Hindi + English support",
-        "Push notifications",
-        "3-4 weeks delivery",
-        "30 days free support"
-      ],
-      popular: false
-    },
-    { 
-      tier: "Business", 
-      price: "₹75,000 - ₹2,00,000", 
-      ideal: "Tourism & hospitality",
-      features: [
-        "Android + iOS apps",
-        "Up to 25 screens",
-        "Premium UI/UX design",
-        "Multi-language (5+ languages)",
-        "Payment gateway",
-        "Booking system",
-        "6-8 weeks delivery",
-        "90 days free support"
-      ],
-      popular: true
-    },
-    { 
-      tier: "Enterprise", 
-      price: "₹2,00,000 - ₹5,00,000", 
-      ideal: "Large tourism companies",
-      features: [
-        "Android + iOS + Web",
-        "Unlimited screens",
-        "AR/VR integration",
-        "AI chatbot",
-        "Custom CRM/ERP",
-        "Dedicated team",
-        "10-16 weeks delivery",
-        "1 year free support"
-      ],
-      popular: false
-    },
-  ];
 
   const faqs = [
     { 
       question: "How much does app development cost in Agra?", 
-      answer: "App development in Agra costs ₹25,000 to ₹5,00,000. Simple apps start at ₹25,000-₹75,000, tourism/business apps cost ₹75,000-₹2,00,000, and enterprise apps with AR/AI cost ₹2,00,000-₹5,00,000. We're 40-50% cheaper than Delhi agencies." 
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." 
     },
     { 
       question: "Do you build tourism and travel apps for Agra?", 
@@ -232,7 +183,7 @@ export default function AppDevelopmentAgra() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
-        title="App Development Company in Agra | Tourism App Developers | ₹25,000 Onwards | Web Nova Crew"
+        title="App Development Company in Agra | Tourism App Developers | Web Nova Crew"
         description="Top app development company in Agra. Specialized in tourism, handicraft, hotel apps. AR tours, multi-language support. 40% cheaper than Delhi. Free consultation. Call +91 98723 64476."
         keywords="app development company Agra, mobile app developers Agra, tourism app Agra, Taj Mahal app, AR tour app, handicraft app Agra, hotel app Agra, Flutter developers Agra"
       />
@@ -294,8 +245,8 @@ export default function AppDevelopmentAgra() {
                 <div className="text-sm text-slate-400">Agra Apps Built</div>
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }} className="text-center bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-amber-500/20">
-                <div className="text-3xl md:text-4xl font-bold text-orange-400 mb-1">₹25K</div>
-                <div className="text-sm text-slate-400">Starting Price</div>
+                <div className="text-3xl md:text-4xl font-bold text-orange-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </motion.div>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }} className="text-center bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-amber-500/20">
                 <div className="text-3xl md:text-4xl font-bold text-amber-400 mb-1">10+</div>
@@ -411,31 +362,6 @@ export default function AppDevelopmentAgra() {
                   <p className="text-slate-400 text-sm mb-3">{step.desc}</p>
                   <div className="flex items-center gap-1 text-xs text-amber-400"><Clock className="w-3 h-3" />{step.duration}</div>
                 </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Agra App Development Pricing</h2>
-            <p className="text-xl text-slate-400">Transparent pricing. 40% lower than Delhi rates.</p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * 0.1 }} viewport={{ once: true }}
-                className={`bg-slate-800/50 border rounded-xl p-6 relative ${plan.popular ? 'border-amber-500 ring-2 ring-amber-500/20' : 'border-slate-700'}`}>
-                {plan.popular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-600 to-orange-600 text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>)}
-                <h3 className="text-xl font-semibold text-white mb-1">{plan.tier}</h3>
-                <p className="text-sm text-slate-400 mb-4">{plan.ideal}</p>
-                <div className="text-3xl font-bold text-amber-400 mb-6">{plan.price}</div>
-                <ul className="space-y-3 mb-6">
-                  {plan.features.map((feature, i) => (<li key={i} className="flex items-start gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />{feature}</li>))}
-                </ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-amber-600 to-orange-600' : 'bg-slate-700 hover:bg-slate-600'}`}><Link href="/contact">Get Started</Link></Button>
               </motion.div>
             ))}
           </div>

@@ -45,13 +45,13 @@ export default function WebDevelopmentHazratganj() {
 
   const faqs = [
     { question: "Which is the best web development company in Hazratganj?", answer: "Web Nova Crew is the #1 web development company in Hazratganj, Lucknow. We create premium websites for the Ganj's elite businesses including heritage jewelry brands, luxury fashion boutiques, iconic restaurants, and banking institutions. Our designs match the prestige that Hazratganj represents." },
-    { question: "How much does a website cost for a Hazratganj business?", answer: "Website costs for Hazratganj businesses range from ₹25,000 for basic professional sites to ₹3,00,000 for premium e-commerce platforms with 3D product showcase and AR features. We offer custom designs that match the premium positioning of Hazratganj brands. Most businesses invest ₹50,000-₹1,50,000 for a world-class website." },
-    { question: "Can you build a food delivery app for my Hazratganj restaurant?", answer: "Yes! We build food ordering and delivery apps for Hazratganj restaurants with real-time order tracking, table reservation, loyalty programs, and integration with Swiggy/Zomato. Starting at ₹80,000 with 4-6 week delivery. Our apps help reduce commission paid to food platforms by 40-60%." },
-    { question: "Do you offer SEO services for Hazratganj businesses?", answer: "We provide specialized local SEO for Hazratganj businesses to rank #1 on Google for 'best [service] in Hazratganj' searches. Our SEO packages include Google Business Profile optimization, premium keyword targeting, review management, and content strategy. Starting at ₹10,000/month with results in 90 days." },
-    { question: "Can you create a digital marketing strategy for my Hazratganj showroom?", answer: "We create result-driven digital marketing strategies for Hazratganj showrooms including Instagram marketing for fashion brands, Google Ads for jewelry stores, influencer collaborations, and local SEO to drive both foot traffic and online sales. Starting at ₹12,000/month." },
+    { question: "How much does a website cost for a Hazratganj business?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Can you build a food delivery app for my Hazratganj restaurant?", answer: "Yes! We build food ordering and delivery apps for Hazratganj restaurants with real-time order tracking, table reservation, loyalty programs, and integration with Swiggy/Zomato. Our apps help reduce commission paid to food platforms by 40-60%." },
+    { question: "Do you offer SEO services for Hazratganj businesses?", answer: "We provide specialized local SEO for Hazratganj businesses to rank #1 on Google for 'best [service] in Hazratganj' searches. Our SEO packages include Google Business Profile optimization, premium keyword targeting, review management, and content strategy." },
+    { question: "Can you create a digital marketing strategy for my Hazratganj showroom?", answer: "We create result-driven digital marketing strategies for Hazratganj showrooms including Instagram marketing for fashion brands, Google Ads for jewelry stores, influencer collaborations, and local SEO to drive both foot traffic and online sales." },
     { question: "How do you preserve heritage brand identity in digital design?", answer: "We work closely with heritage brand owners to understand their legacy, values, and visual identity. We incorporate heritage timelines, traditional design elements, brand stories, and generational narratives into the digital experience. The result is a website that honors tradition while embracing modern functionality." },
     { question: "What makes Web Nova Crew different for Hazratganj businesses?", answer: "Three things: 1) We understand the premium positioning that Hazratganj demands — our designs reflect sophistication, not just functionality. 2) We have deep local knowledge of the Ganj's business ecosystem. 3) We offer heritage brand expertise that generic agencies lack. Our clients' websites look and feel as premium as their physical stores." },
-    { question: "Can you build an e-commerce site for my jewelry business?", answer: "We specialize in jewelry e-commerce with 3D product showcase, AR try-on features, custom ordering for bespoke pieces, and international shipping integration. Starting at ₹80,000. Our jewelry websites have generated ₹25L+ monthly revenue for Hazratganj brands." },
+    { question: "Can you build an e-commerce site for my jewelry business?", answer: "We specialize in jewelry e-commerce with 3D product showcase, AR try-on features, custom ordering for bespoke pieces, and international shipping integration. Our jewelry websites have generated ₹25L+ monthly revenue for Hazratganj brands." },
   ];
 
   const nearbyAreas = [
@@ -65,7 +65,7 @@ export default function WebDevelopmentHazratganj() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="Best Web Development Company in Hazratganj, Lucknow | Web Nova Crew"
-        description="Premium web development company in Hazratganj, Lucknow. Luxury websites, e-commerce for jewelry & fashion brands, restaurant apps. ₹25,000 onwards. 60+ Hazratganj clients."
+        description="Premium web development company in Hazratganj, Lucknow. Luxury websites, e-commerce for jewelry & fashion brands, restaurant apps. 60+ Hazratganj clients."
         keywords="web development company in Hazratganj, app developer in Hazratganj Lucknow, digital marketing agency Hazratganj, best IT company Hazratganj, e-commerce developer Hazratganj Lucknow, luxury website developer Hazratganj"
       />
       <LocalBusinessSchema />
@@ -107,7 +107,7 @@ export default function WebDevelopmentHazratganj() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-amber-500/20"><div className="text-3xl font-bold text-amber-400 mb-1">60+</div><div className="text-sm text-slate-400">Ganj Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-amber-500/20"><div className="text-3xl font-bold text-orange-400 mb-1">₹25K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-amber-500/20"><div className="text-3xl font-bold text-orange-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-amber-500/20"><div className="text-3xl font-bold text-amber-400 mb-1">1-2</div><div className="text-sm text-slate-400">Weeks Website</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-amber-500/20"><div className="text-3xl font-bold text-orange-400 mb-1">250+</div><div className="text-sm text-slate-400">Projects Delivered</div></div>
             </div>

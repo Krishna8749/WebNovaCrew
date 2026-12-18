@@ -116,8 +116,8 @@ export default function AppDevelopmentMumbai() {
       stats: "50+ Enterprise Clients"
     },
     { 
-      title: "30-40% Cost Advantage", 
-      desc: "While maintaining the quality expected by Mumbai businesses, we offer significant cost savings compared to agencies based in BKC or Lower Parel. Our efficient processes, experienced team, and optimized workflows mean you get premium quality at competitive prices. We're transparent about pricing with no hidden costs.",
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.",
       icon: <Star className="w-5 h-5" />,
       stats: "Average 35% Savings"
     },
@@ -135,62 +135,6 @@ export default function AppDevelopmentMumbai() {
     },
   ];
 
-  // Detailed Pricing
-  const pricing = [
-    { 
-      tier: "Startup MVP", 
-      price: "₹50,000 - ₹1,50,000", 
-      ideal: "Early-stage startups & MVPs",
-      features: [
-        "Single platform (Android OR iOS)",
-        "Up to 15 screens",
-        "Basic UI/UX design",
-        "User authentication",
-        "Push notifications",
-        "Basic analytics",
-        "4-6 weeks delivery",
-        "30 days post-launch support",
-        "Source code ownership"
-      ],
-      popular: false
-    },
-    { 
-      tier: "Business App", 
-      price: "₹1,50,000 - ₹4,00,000", 
-      ideal: "Growing businesses & funded startups",
-      features: [
-        "Android + iOS apps",
-        "Up to 30 screens",
-        "Premium UI/UX design",
-        "Payment gateway integration",
-        "Admin panel/dashboard",
-        "API development",
-        "Advanced analytics",
-        "8-12 weeks delivery",
-        "90 days post-launch support",
-        "Source code + documentation"
-      ],
-      popular: true
-    },
-    { 
-      tier: "Enterprise Solution", 
-      price: "₹4,00,000 - ₹10,00,000+", 
-      ideal: "Large corporations & complex apps",
-      features: [
-        "Android + iOS + Web apps",
-        "Unlimited screens",
-        "Custom UI/UX with branding",
-        "AI/ML integration",
-        "Complex backend systems",
-        "Third-party integrations",
-        "Enterprise security",
-        "12-20 weeks delivery",
-        "1 year support & maintenance",
-        "Dedicated project manager"
-      ],
-      popular: false
-    },
-  ];
 
   // Case Studies
   const caseStudies = [
@@ -221,7 +165,7 @@ export default function AppDevelopmentMumbai() {
   const faqs = [
     {
       question: "How much does app development cost in Mumbai?",
-      answer: "App development in Mumbai typically costs ₹50,000 to ₹10,00,000+ depending on complexity. Startup MVPs with basic features cost ₹50,000-₹1,50,000 and take 4-6 weeks. Business apps with payment integration, admin panels, and both platforms cost ₹1,50,000-₹4,00,000. Enterprise apps with AI, complex backends, and custom integrations cost ₹4,00,000-₹10,00,000+. We offer 30-40% lower pricing than typical BKC and Lower Parel agencies while maintaining premium quality. Our transparent pricing includes design, development, testing, deployment, and post-launch support."
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges."
     },
     {
       question: "Do you build fintech and banking apps compliant with RBI regulations?",
@@ -304,7 +248,7 @@ export default function AppDevelopmentMumbai() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="App Development Company in Mumbai | Mobile App Developers Mumbai | Web Nova Crew"
-        description="Top app development company in Mumbai. We build Android, iOS, Flutter apps for startups & enterprises in BKC, Nariman Point, Lower Parel, Andheri. Fintech, e-commerce, entertainment apps. ₹50,000 onwards."
+        description="Top app development company in Mumbai. We build Android, iOS, Flutter apps for startups & enterprises in BKC, Nariman Point, Lower Parel, Andheri. Fintech, e-commerce, entertainment apps."
         keywords="app development company Mumbai, mobile app developers Mumbai, Android app Mumbai, iOS app Mumbai, Flutter developers Mumbai, fintech app development Mumbai, e-commerce app Mumbai, BKC app developers"
       />
       <LocalBusinessSchema />
@@ -372,8 +316,8 @@ export default function AppDevelopmentMumbai() {
                 <div className="text-sm text-slate-400">Mumbai Apps</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20">
-                <div className="text-3xl font-bold text-red-400 mb-1">₹50K</div>
-                <div className="text-sm text-slate-400">Starting Price</div>
+                <div className="text-3xl font-bold text-red-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-orange-500/20">
                 <div className="text-3xl font-bold text-orange-400 mb-1">4-12</div>
@@ -677,61 +621,6 @@ export default function AppDevelopmentMumbai() {
                 <p className="text-slate-400 leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing - Detailed */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-              Mumbai App Development Pricing
-            </h2>
-            <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-              Transparent pricing with no hidden costs. We offer 30-40% savings compared to typical BKC and Lower Parel agencies while delivering premium quality.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1 }}
-                className={`bg-slate-800/50 border rounded-xl p-8 transition-all ${plan.popular ? 'border-orange-500 ring-2 ring-orange-500/20' : 'border-slate-700 hover:border-orange-500/50'}`}
-              >
-                {plan.popular && (
-                  <div className="text-center mb-4">
-                    <span className="bg-orange-500 text-white text-sm font-medium px-4 py-1 rounded-full">Most Popular</span>
-                  </div>
-                )}
-                <h3 className="text-2xl font-semibold text-white mb-2">{plan.tier}</h3>
-                <div className="text-3xl font-bold text-orange-400 mb-2">{plan.price}</div>
-                <p className="text-slate-400 text-sm mb-6">{plan.ideal}</p>
-                <ul className="space-y-3 mb-8">
-                  {plan.features.map((feature, i) => (
-                    <li key={i} className="flex items-start gap-3 text-slate-300">
-                      <CheckCircle2 className="w-5 h-5 text-orange-400 mt-0.5 flex-shrink-0" />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-700 hover:to-red-700' : 'bg-slate-700 hover:bg-slate-600'}`}>
-                  <Link href="/contact">Get Started</Link>
-                </Button>
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="mt-12 text-center">
-            <p className="text-slate-400 mb-4">Need a custom quote for your Mumbai project?</p>
-            <Button variant="outline" className="border-orange-500/50 text-orange-400 hover:bg-orange-500/10">
-              <Link href="/contact" className="flex items-center gap-2">
-                <Phone className="w-4 h-4" /> Request Custom Quote
-              </Link>
-            </Button>
           </div>
         </div>
       </section>

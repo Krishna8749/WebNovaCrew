@@ -53,21 +53,16 @@ export default function AppDevelopmentVaranasi() {
   const whyChooseUs = [
     { title: "Spiritual Tourism Experts", desc: "Specialized in ghat darshan apps, puja booking, and pilgrimage journey apps for Varanasi's millions of visitors.", icon: <Flame className="w-5 h-5" />, stats: "15+ Tourism Apps" },
     { title: "Banarasi Silk E-commerce", desc: "Experience building e-commerce for Varanasi's famous silk saree industry with B2B and B2C solutions.", icon: <Database className="w-5 h-5" />, stats: "10+ E-commerce Apps" },
-    { title: "Most Affordable in UP", desc: "Based in Lucknow, just 300 km away. Save 40-50% compared to Delhi agencies.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
+    { title: "Clear Written Quotes", desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", icon: <Star className="w-5 h-5" />, stats: "40-50% Savings" },
     { title: "Multi-language Support", desc: "Apps in Hindi, English, Sanskrit, and other languages for diverse visitors.", icon: <Globe className="w-5 h-5" />, stats: "10+ Languages" },
     { title: "BHU & Education Apps", desc: "Experience with university apps, coaching centers, and educational platforms.", icon: <GraduationCap className="w-5 h-5" />, stats: "Education Ready" },
     { title: "On-Site Support", desc: "Regular visits to Varanasi for client meetings. Just 4 hours from Lucknow.", icon: <Users className="w-5 h-5" />, stats: "Monthly Visits" },
   ];
 
-  const pricing = [
-    { tier: "Starter", price: "₹25,000 - ₹75,000", ideal: "Small businesses", features: ["Single platform", "Up to 10 screens", "Basic UI/UX", "Hindi + English", "3-4 weeks", "30 days support"], popular: false },
-    { tier: "Business", price: "₹75,000 - ₹2,00,000", ideal: "Tourism & silk businesses", features: ["Android + iOS", "Up to 25 screens", "Premium UI/UX", "Multi-language", "Payment gateway", "6-8 weeks", "90 days support"], popular: true },
-    { tier: "Enterprise", price: "₹2,00,000 - ₹5,00,000", ideal: "Large enterprises", features: ["Android + iOS + Web", "Unlimited screens", "Live streaming", "AI chatbot", "Custom CRM", "10-16 weeks", "1 year support"], popular: false },
-  ];
 
   // Extended FAQs (15 questions)
   const faqs = [
-    { question: "How much does app development cost in Varanasi?", answer: "App development in Varanasi costs ₹25,000 to ₹5,00,000+ depending on complexity. Simple apps start at ₹25,000-₹75,000 and take 3-4 weeks. Tourism and silk business apps cost ₹75,000-₹2,00,000 with full features. Enterprise apps with live streaming and AI cost ₹2,00,000-₹5,00,000+. We're 40-50% cheaper than Delhi agencies." },
+    { question: "How much does app development cost in Varanasi?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
     { question: "Do you build spiritual tourism apps for Varanasi?", answer: "Yes! We specialize in spiritual tourism apps including ghat darshan guides with GPS navigation, puja booking with pandit profiles, live Ganga aarti streaming, temple guides with audio tours, pilgrimage journey planners, and virtual darshan features. We've built 15+ such apps." },
     { question: "Can you build apps for Banarasi silk businesses?", answer: "Absolutely! We've built e-commerce and B2B apps for Varanasi's famous Banarasi silk industry. Features include product catalogs with high-resolution zoom, weaver profiles and stories, order management, international shipping integration, and B2B wholesale portals." },
     { question: "Do you support Sanskrit and other languages?", answer: "Yes! Our apps support Hindi, English, Sanskrit, and 10+ other languages including Tamil, Telugu, Bengali, Gujarati, and international languages. This is essential for spiritual apps reaching pilgrims from across India and the world." },
@@ -81,7 +76,7 @@ export default function AppDevelopmentVaranasi() {
     { question: "Can you build apps for Ayurveda and wellness tourism?", answer: "Yes! Varanasi is known for Ayurveda. We build apps for Ayurvedic clinics, yoga centers, wellness retreats, and health tourism with appointment booking, treatment catalogs, and practitioner profiles." },
     { question: "Do you sign NDAs for Varanasi projects?", answer: "Absolutely. We sign comprehensive NDAs before any project discussion. All our team members are bound by confidentiality agreements. We use secure development practices including private repositories." },
     { question: "Can you build apps for handicraft businesses?", answer: "Yes! Varanasi is famous for handicrafts. We build e-commerce apps for wooden toys, brassware, carpets, and other handicrafts with artisan profiles, product catalogs, and shipping integration." },
-    { question: "What makes you different from other Varanasi app development companies?", answer: "Three key differentiators: 1) Spiritual Tourism Expertise: 15+ apps for ghat darshan, puja booking, and pilgrimage. 2) Multi-language: Support for 10+ languages including Sanskrit. 3) Value Pricing: 40-50% lower than Delhi with same quality." },
+    { question: "What makes you different from other Varanasi app development companies?", answer: "Two key differentiators: 1) Spiritual Tourism Expertise: 15+ apps for ghat darshan, puja booking, and pilgrimage. 2) Multi-language: Support for 10+ languages including Sanskrit." },
   ];
 
   // Case Studies
@@ -130,7 +125,7 @@ export default function AppDevelopmentVaranasi() {
 
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
-      <SEO title="App Development Company in Varanasi | Spiritual Tourism Apps | ₹25,000 Onwards | Web Nova Crew" description="Top app development company in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, BHU education apps. Multi-language support. 40% cheaper than Delhi. Call +91 98723 64476." keywords="app development Varanasi, mobile app developers Varanasi, spiritual tourism app, Banarasi silk app, ghat darshan app, puja booking app, BHU app" />
+      <SEO title="App Development Company in Varanasi | Spiritual Tourism Apps | Web Nova Crew" description="Top app development company in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, BHU education apps. Multi-language support. 40% cheaper than Delhi. Call +91 98723 64476." keywords="app development Varanasi, mobile app developers Varanasi, spiritual tourism app, Banarasi silk app, ghat darshan app, puja booking app, BHU app" />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Varanasi", url: "https://webnovacrew.com/locations/app-development-varanasi" }]} />
       <ServiceSchema serviceName="App Development in Varanasi" serviceDescription="Professional mobile app development in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, education apps with multi-language support." serviceUrl="https://webnovacrew.com/locations/app-development-varanasi" />
@@ -157,7 +152,7 @@ export default function AppDevelopmentVaranasi() {
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-orange-500/20"><div className="text-3xl font-bold text-orange-400">30+</div><div className="text-sm text-slate-400">Varanasi Apps</div></div>
-              <div className="text-center bg-white/5 rounded-2xl p-6 border border-orange-500/20"><div className="text-3xl font-bold text-red-400">₹25K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-2xl p-6 border border-orange-500/20"><div className="text-3xl font-bold text-red-400">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-orange-500/20"><div className="text-3xl font-bold text-orange-400">10+</div><div className="text-sm text-slate-400">Languages</div></div>
               <div className="text-center bg-white/5 rounded-2xl p-6 border border-orange-500/20"><div className="text-3xl font-bold text-red-400">Live</div><div className="text-sm text-slate-400">Aarti Streaming</div></div>
             </div>
@@ -254,16 +249,6 @@ export default function AppDevelopmentVaranasi() {
                 <div className="flex flex-wrap gap-2">{stack.technologies.map((tech, i) => (<span key={i} className="text-sm bg-slate-700 text-slate-300 px-3 py-1 rounded-full">{tech}</span>))}</div>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-20 bg-slate-900/50">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16"><h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Varanasi App Development Pricing</h2><p className="text-xl text-slate-400">40-50% savings compared to Delhi agencies with same quality.</p></div>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((p, i) => (<motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} className={`bg-slate-800/50 border rounded-xl p-6 relative ${p.popular ? 'border-orange-500 ring-2 ring-orange-500/20' : 'border-slate-700'}`}>{p.popular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-orange-600 to-red-600 text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>)}<h3 className="text-xl font-semibold text-white mb-1">{p.tier}</h3><p className="text-sm text-slate-400 mb-4">{p.ideal}</p><div className="text-3xl font-bold text-orange-400 mb-6">{p.price}</div><ul className="space-y-3 mb-6">{p.features.map((f, j) => (<li key={j} className="flex items-start gap-2 text-slate-300 text-sm"><CheckCircle2 className="w-4 h-4 text-orange-400 mt-0.5" />{f}</li>))}</ul><Button className={`w-full ${p.popular ? 'bg-gradient-to-r from-orange-600 to-red-600' : 'bg-slate-700'}`}><Link href="/contact">Get Started</Link></Button></motion.div>))}
           </div>
         </div>
       </section>

@@ -102,8 +102,8 @@ export default function AppDevelopmentKanpur() {
       stats: "15+ Industry Apps"
     },
     { 
-      title: "Most Affordable in UP", 
-      desc: "Being based in Lucknow, we offer the most competitive rates in Uttar Pradesh. Save 40-50% compared to Delhi/NCR agencies.", 
+      title: "Clear Written Quotes", 
+      desc: "After a short discovery call you get a written quote for your project, with no hidden charges.", 
       icon: <Star className="w-5 h-5" />,
       stats: "40-50% Savings"
     },
@@ -142,62 +142,12 @@ export default function AppDevelopmentKanpur() {
     { step: "5", title: "Launch & Support", desc: "App Store/Play Store submission. Post-launch monitoring and support.", duration: "Ongoing" },
   ];
 
-  // Detailed pricing
-  const pricing = [
-    { 
-      tier: "Starter", 
-      price: "₹25,000 - ₹75,000", 
-      ideal: "Small businesses & MVPs",
-      features: [
-        "Single platform (Android OR iOS)",
-        "Up to 10 screens",
-        "Basic UI/UX design",
-        "User authentication",
-        "Push notifications",
-        "3-4 weeks delivery",
-        "30 days free support"
-      ],
-      popular: false
-    },
-    { 
-      tier: "Business", 
-      price: "₹75,000 - ₹2,00,000", 
-      ideal: "Growing businesses",
-      features: [
-        "Android + iOS apps",
-        "Up to 25 screens",
-        "Premium UI/UX design",
-        "Payment gateway integration",
-        "Admin panel included",
-        "API development",
-        "6-8 weeks delivery",
-        "90 days free support"
-      ],
-      popular: true
-    },
-    { 
-      tier: "Enterprise", 
-      price: "₹2,00,000 - ₹5,00,000", 
-      ideal: "Large enterprises",
-      features: [
-        "Android + iOS + Web",
-        "Unlimited screens",
-        "Custom UI/UX design",
-        "AI/ML integration",
-        "ERP/CRM integration",
-        "Dedicated team",
-        "10-16 weeks delivery",
-        "1 year free support"
-      ],
-      popular: false
-    },
-  ];
 
   // Comprehensive FAQs
   const faqs = [
     { 
       question: "How much does app development cost in Kanpur?", 
-      answer: "App development in Kanpur costs ₹25,000 to ₹5,00,000 depending on complexity. Simple apps start at ₹25,000-₹75,000, business apps cost ₹75,000-₹2,00,000, and enterprise apps with advanced features cost ₹2,00,000-₹5,00,000. We offer the most competitive rates in UP, saving you 40-50% compared to Delhi agencies." 
+      answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." 
     },
     { 
       question: "Do you build apps for Kanpur's leather and textile industry?", 
@@ -217,7 +167,7 @@ export default function AppDevelopmentKanpur() {
     },
     { 
       question: "Do you provide post-launch support and maintenance?", 
-      answer: "Yes! All our packages include free post-launch support (30-365 days depending on package). After that, we offer affordable maintenance plans starting at ₹5,000/month covering bug fixes, updates, server monitoring, and minor feature additions." 
+      answer: "Yes! All our packages include free post-launch support (30-365 days depending on package)." 
     },
     { 
       question: "What technologies do you use for app development?", 
@@ -240,7 +190,7 @@ export default function AppDevelopmentKanpur() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
-        title="App Development Company in Kanpur | Mobile App Developers UP | ₹25,000 Onwards | Web Nova Crew"
+        title="App Development Company in Kanpur | Mobile App Developers UP | Web Nova Crew"
         description="Top-rated app development company in Kanpur, UP. We build Android, iOS, Flutter apps for leather, textile, e-commerce industries. 40-50% lower than Delhi rates. Free consultation. Call +91 98723 64476."
         keywords="app development company Kanpur, mobile app developers Kanpur, Android app Kanpur, iOS app Kanpur, Flutter developers Kanpur, leather industry app Kanpur, textile app Kanpur, best app developers UP, cheap app development Kanpur"
       />
@@ -321,8 +271,8 @@ export default function AppDevelopmentKanpur() {
                 transition={{ delay: 0.3 }}
                 className="text-center bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/20"
               >
-                <div className="text-3xl md:text-4xl font-bold text-cyan-400 mb-1">₹25K</div>
-                <div className="text-sm text-slate-400">Starting Price</div>
+                <div className="text-3xl md:text-4xl font-bold text-cyan-400 mb-1">24h</div>
+                <div className="text-sm text-slate-400">Reply Time</div>
               </motion.div>
               <motion.div 
                 initial={{ opacity: 0, y: 20 }}
@@ -527,55 +477,6 @@ export default function AppDevelopmentKanpur() {
                 {index < process.length - 1 && (
                   <div className="hidden md:block absolute top-1/2 -right-2 w-4 h-0.5 bg-blue-500/50"></div>
                 )}
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing Section */}
-      <section className="py-20">
-        <div className="container mx-auto max-w-7xl px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
-              Kanpur App Development Pricing
-            </h2>
-            <p className="text-xl text-slate-400 max-w-3xl mx-auto">
-              Transparent pricing with no hidden costs. 40-50% lower than Delhi/NCR rates.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {pricing.map((plan, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1 }}
-                viewport={{ once: true }}
-                className={`bg-slate-800/50 border rounded-xl p-6 relative ${
-                  plan.popular ? 'border-blue-500 ring-2 ring-blue-500/20' : 'border-slate-700'
-                }`}
-              >
-                {plan.popular && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-blue-600 to-cyan-600 text-white text-xs font-bold px-4 py-1 rounded-full">
-                    MOST POPULAR
-                  </div>
-                )}
-                <h3 className="text-xl font-semibold text-white mb-1">{plan.tier}</h3>
-                <p className="text-sm text-slate-400 mb-4">{plan.ideal}</p>
-                <div className="text-3xl font-bold text-blue-400 mb-6">{plan.price}</div>
-                <ul className="space-y-3 mb-6">
-                  {plan.features.map((feature, i) => (
-                    <li key={i} className="flex items-start gap-2 text-slate-300 text-sm">
-                      <CheckCircle2 className="w-4 h-4 text-blue-400 flex-shrink-0 mt-0.5" />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-                <Button className={`w-full ${plan.popular ? 'bg-gradient-to-r from-blue-600 to-cyan-600' : 'bg-slate-700 hover:bg-slate-600'}`}>
-                  <Link href="/contact">Get Started</Link>
-                </Button>
               </motion.div>
             ))}
           </div>

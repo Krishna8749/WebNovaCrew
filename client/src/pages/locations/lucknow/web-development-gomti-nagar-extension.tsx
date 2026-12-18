@@ -25,11 +25,11 @@ export default function WebDevelopmentGomtiNagarExtension() {
   ];
 
   const faqs = [
-    { question: "Which is the best web development company in Gomti Nagar Extension?", answer: "Web Nova Crew is the top web development company near Gomti Nagar Extension, Lucknow. We build modern, responsive websites and apps for the area's growing startup and business community. Starting at ₹15,000 with 1-2 week delivery." },
-    { question: "How much does a website cost in Gomti Nagar Extension?", answer: "Website development in Gomti Nagar Extension starts at ₹15,000 for basic sites, ₹40,000-₹1,00,000 for business websites, and ₹1,50,000+ for e-commerce platforms. All packages include SEO optimization and mobile responsiveness." },
-    { question: "Can you build a real estate app for my Gomti Nagar Extension project?", answer: "We specialize in real estate app development for Gomti Nagar Extension projects with property listings, virtual tours, CRM integration, and lead management. Starting at ₹1,50,000 with 6-8 week delivery." },
+    { question: "Which is the best web development company in Gomti Nagar Extension?", answer: "Web Nova Crew is the top web development company near Gomti Nagar Extension, Lucknow. We build modern, responsive websites and apps for the area's growing startup and business community." },
+    { question: "How much does a website cost in Gomti Nagar Extension?", answer: "The cost depends on the features, platforms and integrations you need. After a short discovery call we send a written quote, with no hidden charges." },
+    { question: "Can you build a real estate app for my Gomti Nagar Extension project?", answer: "We specialize in real estate app development for Gomti Nagar Extension projects with property listings, virtual tours, CRM integration, and lead management." },
     { question: "How long does app development take near Gomti Nagar Extension?", answer: "MVP apps: 2-4 weeks, business apps: 4-6 weeks, enterprise apps: 8-12 weeks depending on complexity. We follow agile methodology with weekly demos." },
-    { question: "Do you offer digital marketing near Gomti Nagar Extension?", answer: "We provide full digital marketing including local SEO, Google Business Profile optimization, social media management, and PPC advertising for Gomti Nagar Extension businesses. Starting at ₹8,000/month." },
+    { question: "Do you offer digital marketing near Gomti Nagar Extension?", answer: "We provide full digital marketing including local SEO, Google Business Profile optimization, social media management, and PPC advertising for Gomti Nagar Extension businesses." },
   ];
 
   const nearbyAreas = [
@@ -43,7 +43,7 @@ export default function WebDevelopmentGomtiNagarExtension() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO 
         title="Web Development Company in Gomti Nagar Extension, Lucknow | Web Nova Crew"
-        description="Top web & app development company near Gomti Nagar Extension, Lucknow. Startup MVPs, real estate platforms, e-commerce sites. ₹15,000 onwards. Fast delivery."
+        description="Top web & app development company near Gomti Nagar Extension, Lucknow. Startup MVPs, real estate platforms, e-commerce sites. Fast delivery."
         keywords="web development company in Gomti Nagar Extension, app developer Gomti Nagar Extension, digital marketing agency Gomti Nagar Extension, IT company near Gomti Nagar Extension, website developer Gomti Nagar Extension Lucknow"
       />
       <LocalBusinessSchema />
@@ -84,7 +84,7 @@ export default function WebDevelopmentGomtiNagarExtension() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto">
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400 mb-1">40+</div><div className="text-sm text-slate-400">Local Clients</div></div>
-              <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-teal-400 mb-1">₹15K</div><div className="text-sm text-slate-400">Starting Price</div></div>
+              <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-teal-400 mb-1">24h</div><div className="text-sm text-slate-400">Reply Time</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-emerald-400 mb-1">2-4</div><div className="text-sm text-slate-400">Weeks MVP</div></div>
               <div className="text-center bg-white/5 rounded-xl p-4 border border-emerald-500/20"><div className="text-3xl font-bold text-teal-400 mb-1">100%</div><div className="text-sm text-slate-400">Satisfaction</div></div>
             </div>

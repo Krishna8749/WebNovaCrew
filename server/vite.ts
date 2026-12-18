@@ -13,6 +13,9 @@ export async function setupVite(server: Server, app: Express) {
     middlewareMode: true,
     hmr: { server, path: "/vite-hmr" },
     allowedHosts: true as const,
+    // Don't watch static files in client/public: on Windows they get locked by other
+    // programs (EBUSY), which crashed the dev server. They are still served normally.
+    watch: { ignored: ["**/client/public/**"] },
   };
 
   const vite = await createViteServer({
@@ -20,9 +23,10 @@ export async function setupVite(server: Server, app: Express) {
     configFile: false,
     customLogger: {
       ...viteLogger,
+      // Log only. Exiting here killed the whole dev server on any transient error,
+      // such as a file imported mid-edit before it exists; Vite recovers on the next save.
       error: (msg, options) => {
         viteLogger.error(msg, options);
-        process.exit(1);
       },
     },
     server: serverOptions,
