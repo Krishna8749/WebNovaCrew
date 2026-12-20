@@ -88,7 +88,7 @@ execSync("npm run build", {
   stdio: "inherit" 
 });
 
-const distDir = path.resolve(process.cwd(), "dist/public");
+const distDir = path.resolve(process.cwd(), "dist");
 const indexHtml = fs.readFileSync(path.join(distDir, "index.html"), "utf-8");
 
 // Step 2: Create HTML files for each route

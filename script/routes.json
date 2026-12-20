@@ -1,0 +1,430 @@
+{
+ "/": {
+  "description": "Web Nova Crew Technologies is a website development company in Lucknow. We also build mobile apps, AI agents and chatbots for businesses in India and Kuwait.",
+  "title": "Website Development Company in Lucknow"
+ },
+ "/about": {
+  "description": "Web Nova Crew is India's leading web and mobile app development agency based in Lucknow, UP. 25+ expert developers, 50+ projects delivered, 100% client satisfaction. Learn about our team, values, and mission.",
+  "title": "About Us - Best Web Development Company in India"
+ },
+ "/blog": {
+  "description": "Read the latest articles on web development, mobile app development, SEO strategies, UI/UX design, and technology trends from Web Nova Crew.",
+  "title": "Blog - Web Development, SEO & Tech Insights"
+ },
+ "/blog/ecommerce-website-cost-india-2024": {
+  "description": "A detailed breakdown of e-commerce website development costs in India, from basic Shopify stores to custom enterprise solutions.",
+  "title": "How Much Does an E-Commerce Website Cost in India in 2024? | Web Nova Crew"
+ },
+ "/blog/flutter-vs-react-native-2024": {
+  "description": "A comprehensive comparison of Flutter and React Native to help you choose the right framework for your next mobile app project.",
+  "title": "Flutter vs React Native: Which is Better for Mobile App Development in 2024? | Web Nova Crew"
+ },
+ "/blog/how-to-choose-web-development-company-india": {
+  "description": "A comprehensive checklist for selecting the best web development partner in India. Avoid common mistakes and find your ideal tech partner.",
+  "title": "How to Choose the Right Web Development Company in India: Complete Guide | Web Nova Crew"
+ },
+ "/blog/seo-strategies-rank-google-2024": {
+  "description": "Learn the latest SEO techniques that actually work in 2024. From technical SEO to content optimization, we cover everything you need to dominate search rankin",
+  "title": "10 Proven SEO Strategies to Rank #1 on Google in 2024 | Web Nova Crew"
+ },
+ "/blog/startup-mvp-development-guide": {
+  "description": "A practical guide to building your Minimum Viable Product quickly and cost-effectively. Learn from our experience launching 20+ startup MVPs.",
+  "title": "MVP Development for Startups: Build, Launch, and Iterate in 8 Weeks | Web Nova Crew"
+ },
+ "/blog/ui-ux-design-trends-2024": {
+  "description": "Stay ahead of the curve with these cutting-edge UI/UX design trends that are shaping digital experiences in 2024.",
+  "title": "Top 10 UI/UX Design Trends Dominating 2024 | Web Nova Crew"
+ },
+ "/blog/website-speed-optimization-guide": {
+  "description": "Learn how to dramatically improve your website's loading speed with our comprehensive optimization techniques used on 50+ client projects.",
+  "title": "Complete Website Speed Optimization Guide: Achieve 90+ PageSpeed Score | Web Nova Crew"
+ },
+ "/blog/why-nextjs-best-framework-2024": {
+  "description": "Discover why Next.js has become the go-to framework for modern web development in 2024, offering superior performance, SEO benefits, server components, and ex",
+  "title": "Why Next.js is the Best Framework for Web Development in 2024: Complete Guide | Web Nova Crew"
+ },
+ "/careers": {
+  "description": "Join Web Nova Crew in Lucknow. We're hiring React developers, Flutter developers, UI/UX designers and more, with a hybrid work model, learning budget and room to grow.",
+  "title": "Careers - Join Web Nova Crew"
+ },
+ "/contact": {
+  "description": "Contact Web Nova Crew for web development, app development, and SEO services. Get a free consultation and custom quote within 24 hours. Call +91 98723 64476 or email info@webnovacrew.com",
+  "title": "Contact Us - Get a Free Quote"
+ },
+ "/locations": {
+  "description": "Web Nova Crew builds apps and websites for businesses across India and Kuwait. Find your city for local pricing, timelines and examples.",
+  "title": "Locations We Serve | App and Web Development | Web Nova Crew"
+ },
+ "/locations/app-development-agra": {
+  "description": "Top app development company in Agra. Specialized in tourism, handicraft, hotel apps. AR tours, multi-language support. 40% cheaper than Delhi. Free consultation. Call +91 98723 64476.",
+  "title": "App Development Company in Agra | Tourism App Developers | Web Nova Crew"
+ },
+ "/locations/app-development-ahmadi": {
+  "description": "Top app development company in Ahmadi, Kuwait. Oil & gas, industrial, contractor apps for KOC, KNPC. HSE tracking, IoT integration. Call +91 98723 64476.",
+  "title": "App Development Company in Ahmadi | Oil & Gas Apps Kuwait | Industrial Apps | Web Nova Crew"
+ },
+ "/locations/app-development-ahmedabad": {
+  "description": "Top app development company in Ahmedabad. Android, iOS, Flutter apps for textile, diamond, pharma industries in SG Highway, Prahlad Nagar.",
+  "title": "App Development Company in Ahmedabad | Mobile App Developers Gujarat | Web Nova Crew"
+ },
+ "/locations/app-development-bangalore": {
+  "description": "Top app development company in Bangalore for startups & enterprises. Android, iOS, Flutter apps in Koramangala, Whitefield, Electronic City. 50+ startups served. Investor-ready MVPs.",
+  "title": "App Development Company in Bangalore | Startup App Developers | Web Nova Crew"
+ },
+ "/locations/app-development-bayan": {
+  "description": "Top app development company in Bayan, Kuwait. Premium real estate, lifestyle apps. Luxury UI/UX. Call +91 98723 64476.",
+  "title": "App Development Company in Bayan | Premium Mobile Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-bhopal": {
+  "description": "Top app development company in Bhopal. Android, iOS, Flutter apps for government, businesses in MP Nagar, Arera Colony.",
+  "title": "App Development Company in Bhopal | Mobile App Developers MP | Web Nova Crew"
+ },
+ "/locations/app-development-chandigarh": {
+  "description": "Top app development company in Chandigarh. Android, iOS, Flutter apps for IT Park, Mohali, Panchkula.",
+  "title": "App Development Company in Chandigarh | Mobile App Developers Tricity | Web Nova Crew"
+ },
+ "/locations/app-development-chennai": {
+  "description": "Top app development company in Chennai. Android, iOS, Flutter apps for IT companies, automobile, manufacturing in OMR, Guindy, Tidel Park.",
+  "title": "App Development Company in Chennai | Mobile App Developers OMR | Web Nova Crew"
+ },
+ "/locations/app-development-dehradun": {
+  "description": "Top app development company in Dehradun. Android, iOS, Flutter apps for tourism, education.",
+  "title": "App Development Company in Dehradun | Mobile App Developers Uttarakhand | Web Nova Crew"
+ },
+ "/locations/app-development-delhi": {
+  "description": "Top app development company in Delhi NCR. We build Android, iOS, Flutter apps for startups & enterprises in Delhi, Gurgaon, Noida. 100+ apps delivered. Call +91 98723 64476.",
+  "title": "App Development Company in Delhi NCR | Mobile App Developers | Web Nova Crew"
+ },
+ "/locations/app-development-fahaheel": {
+  "description": "Top app development company in Fahaheel, Kuwait. Retail, restaurant apps for Al Kout area. KNET integration. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Fahaheel | Mobile App Developers Kuwait | Al Kout Apps | Web Nova Crew"
+ },
+ "/locations/app-development-farwaniya": {
+  "description": "Top app development company in Farwaniya, Kuwait. Retail, healthcare, community apps. Multilingual support. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Farwaniya | Mobile App Developers Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-fintas": {
+  "description": "Top app development company in Fintas, Kuwait. Real estate, marine, leisure apps. KNET integration. Call +91 98723 64476.",
+  "title": "App Development Company in Fintas | Coastal Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-ghaziabad": {
+  "description": "Top app development company in Ghaziabad. Manufacturing, real estate, e-commerce apps for Indirapuram, Vaishali, Kaushambi. 30% cheaper than Delhi. Call +91 98723 64476.",
+  "title": "App Development Company in Ghaziabad | Mobile App Developers NCR | Web Nova Crew"
+ },
+ "/locations/app-development-gurgaon": {
+  "description": "Top app development company in Gurgaon. Android, iOS, Flutter apps for MNCs, fintech in Cyber City, Golf Course Road.",
+  "title": "App Development Company in Gurgaon | Mobile App Developers Gurugram | Web Nova Crew"
+ },
+ "/locations/app-development-hawally": {
+  "description": "Top app development company in Hawally, Kuwait. Retail, restaurant, service apps with KNET integration. Arabic-English bilingual. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Hawally | Mobile App Developers Kuwait | Retail Apps | Web Nova Crew"
+ },
+ "/locations/app-development-hyderabad": {
+  "description": "Top app development company in Hyderabad. Android, iOS, Flutter apps for IT companies, pharma, startups in HITEC City, Gachibowli, Madhapur. Enterprise solutions.",
+  "title": "App Development Company in Hyderabad | Mobile App Developers HITEC City | Web Nova Crew"
+ },
+ "/locations/app-development-indore": {
+  "description": "Top app development company in Indore. Android, iOS, Flutter apps for startups, IT in Vijay Nagar, Palasia.",
+  "title": "App Development Company in Indore | Mobile App Developers MP | Web Nova Crew"
+ },
+ "/locations/app-development-jabriya": {
+  "description": "Top app development company in Jabriya, Kuwait. Education, healthcare apps. KNET integration. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Jabriya | Education Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-jahra": {
+  "description": "Top app development company in Jahra, Kuwait. Agricultural, retail, government apps. Arabic support. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Jahra | Mobile App Developers Kuwait | Agricultural Apps | Web Nova Crew"
+ },
+ "/locations/app-development-jaipur": {
+  "description": "Top app development company in Jaipur. Android, iOS, Flutter apps for tourism, handicrafts, IT in Malviya Nagar, C-Scheme.",
+  "title": "App Development Company in Jaipur | Mobile App Developers Rajasthan | Web Nova Crew"
+ },
+ "/locations/app-development-kanpur": {
+  "description": "Top-rated app development company in Kanpur, UP. We build Android, iOS, Flutter apps for leather, textile, e-commerce industries. 40-50% lower than Delhi rates. Free consultation. Call +91 98723 64476.",
+  "title": "App Development Company in Kanpur | Mobile App Developers UP | Web Nova Crew"
+ },
+ "/locations/app-development-kochi": {
+  "description": "Top app development company in Kochi. Android, iOS, Flutter apps for Infopark, tourism in Kakkanad, Marine Drive.",
+  "title": "App Development Company in Kochi | Mobile App Developers Kerala | Web Nova Crew"
+ },
+ "/locations/app-development-kolkata": {
+  "description": "Top app development company in Kolkata. Android, iOS, Flutter apps for IT companies, FMCG, retail in Salt Lake, Rajarhat, Park Street.",
+  "title": "App Development Company in Kolkata | Mobile App Developers Salt Lake | Web Nova Crew"
+ },
+ "/locations/app-development-kuwait-city": {
+  "description": "Best app development company in Kuwait City. We build Arabic/English Android, iOS, Flutter apps with KNET integration. Serving Kuwait City, Salmiya, Hawalli. Call +91 98723 64476.",
+  "title": "App Development Company in Kuwait City | Mobile App Developers | Web Nova Crew"
+ },
+ "/locations/app-development-lucknow": {
+  "description": "Best app development company in Lucknow. We build Android, iOS, Flutter apps for businesses in Lucknow, UP. 50+ apps delivered. Call +91 98723 64476.",
+  "title": "App Development Company in Lucknow | Mobile App Developers | Web Nova Crew"
+ },
+ "/locations/app-development-mahboula": {
+  "description": "Top app development company in Mahboula, Kuwait. Real estate, community apps. Multilingual. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Mahboula | Mobile App Developers Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-mangaf": {
+  "description": "Top app development company in Mangaf, Kuwait. Real estate, community, retail apps. Multilingual. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Mangaf | Mobile App Developers Kuwait | Real Estate Apps | Web Nova Crew"
+ },
+ "/locations/app-development-mirqab": {
+  "description": "Top app development company in Mirqab, Kuwait. Enterprise, government, corporate apps. KNET integration. Call +91 98723 64476.",
+  "title": "App Development Company in Mirqab | Enterprise Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-mubarak-al-kabeer": {
+  "description": "Top app development company in Mubarak Al-Kabeer, Kuwait. Real estate, community apps. KNET integration. Call +91 98723 64476.",
+  "title": "App Development Company in Mubarak Al-Kabeer | Mobile Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-mumbai": {
+  "description": "Top app development company in Mumbai. We build Android, iOS, Flutter, fintech apps for businesses in Mumbai, Navi Mumbai, Thane. 80+ apps delivered.",
+  "title": "App Development Company in Mumbai | Mobile App Developers | Web Nova Crew"
+ },
+ "/locations/app-development-nagpur": {
+  "description": "Top app development company in Nagpur. Android, iOS, Flutter apps for logistics, businesses in Sitabuldi, Dharampeth.",
+  "title": "App Development Company in Nagpur | Mobile App Developers Vidarbha | Web Nova Crew"
+ },
+ "/locations/app-development-noida": {
+  "description": "Top app development company in Noida. Android, iOS, Flutter apps for IT companies, startups in Sector 62, 63.",
+  "title": "App Development Company in Noida | Mobile App Developers NCR | Web Nova Crew"
+ },
+ "/locations/app-development-patna": {
+  "description": "Top app development company in Patna. Android, iOS, Flutter apps for education, businesses in Boring Road, Kankarbagh.",
+  "title": "App Development Company in Patna | Mobile App Developers Bihar | Web Nova Crew"
+ },
+ "/locations/app-development-pune": {
+  "description": "Top app development company in Pune. Android, iOS, Flutter apps for IT companies, EdTech, startups in Hinjewadi, Kharadi, Baner.",
+  "title": "App Development Company in Pune | Mobile App Developers Hinjewadi | Web Nova Crew"
+ },
+ "/locations/app-development-raipur": {
+  "description": "Top app development company in Raipur. Steel, mining, government apps for Shankar Nagar, Pandri, Naya Raipur. Most affordable in CG. Call +91 98723 64476.",
+  "title": "App Development Company in Raipur | Mobile App Developers Chhattisgarh | Web Nova Crew"
+ },
+ "/locations/app-development-ranchi": {
+  "description": "Top app development company in Ranchi. Android, iOS, Flutter apps for mining, businesses.",
+  "title": "App Development Company in Ranchi | Mobile App Developers Jharkhand | Web Nova Crew"
+ },
+ "/locations/app-development-sabah-al-salem": {
+  "description": "Top app development company in Sabah Al-Salem, Kuwait. Real estate, community apps. KNET integration. Call +91 98723 64476.",
+  "title": "App Development Company in Sabah Al-Salem | Mobile Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-salmiya": {
+  "description": "Top app development company in Salmiya, Kuwait. Retail, restaurant, entertainment apps with KNET. Marina Mall area. 40% cheaper. Call +91 98723 64476.",
+  "title": "App Development Company in Salmiya | Mobile App Developers Kuwait | Shopping Apps | Web Nova Crew"
+ },
+ "/locations/app-development-salwa": {
+  "description": "Top app development company in Salwa, Kuwait. Premium real estate, lifestyle apps. Luxury UI/UX. Call +91 98723 64476.",
+  "title": "App Development Company in Salwa | Premium Mobile Apps Kuwait | Web Nova Crew"
+ },
+ "/locations/app-development-surat": {
+  "description": "Top app development company in Surat. Android, iOS, Flutter apps for diamond, textile industries.",
+  "title": "App Development Company in Surat | Mobile App Developers Gujarat | Web Nova Crew"
+ },
+ "/locations/app-development-vadodara": {
+  "description": "Top app development company in Vadodara. Android, iOS, Flutter apps for manufacturing, businesses in Alkapuri, Fatehgunj.",
+  "title": "App Development Company in Vadodara | Mobile App Developers Baroda | Web Nova Crew"
+ },
+ "/locations/app-development-varanasi": {
+  "description": "Top app development company in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, BHU education apps. Multi-language support. 40% cheaper than Delhi. Call +91 98723 64476.",
+  "title": "App Development Company in Varanasi | Spiritual Tourism Apps | Web Nova Crew"
+ },
+ "/locations/kuwait-ecommerce-app-development": {
+  "description": "Ecommerce app development for Kuwait businesses: shopping apps in Arabic and English with KNET checkout. Get a written quote after a short call.",
+  "title": "Ecommerce App Development Kuwait"
+ },
+ "/locations/kuwait-logistics-app-development": {
+  "description": "Logistics app development for Kuwait: driver app, dispatch panel, live tracking and proof of delivery in Arabic and English. Ask for a quote.",
+  "title": "Logistics App Development Kuwait"
+ },
+ "/locations/kuwait-real-estate-app-development": {
+  "description": "Real estate app development for Kuwait: property apps with map search, agent panel and Arabic and English listings. Ask for a written quote.",
+  "title": "Real Estate App Development Kuwait"
+ },
+ "/locations/kuwait-restaurant-app-development": {
+  "description": "Restaurant app development for Kuwait: food ordering apps with KNET, delivery areas, kitchen alerts and Arabic menus. Ask for a written quote.",
+  "title": "Restaurant App Development Kuwait"
+ },
+ "/locations/web-development-alambagh": {
+  "description": "Top web development company in Alambagh, Lucknow. Hotel booking websites, transport apps, restaurant platforms. Capture transit traffic.",
+  "title": "Web Development Company in Alambagh, Lucknow | Hotels & Transport | Web Nova Crew"
+ },
+ "/locations/web-development-aliganj": {
+  "description": "Affordable web development company in Aliganj, Lucknow. Coaching apps, clinic websites, government portals. Free hosting 1st year. 50+ Aliganj clients.",
+  "title": "Best Web Development Company in Aliganj, Lucknow | Affordable | Web Nova Crew"
+ },
+ "/locations/web-development-aminabad": {
+  "description": "Top web development company in Aminabad, Lucknow. Heritage e-commerce, wholesale platforms, traditional retail websites. Jewelry & textile specialist.",
+  "title": "Web Development Company in Aminabad, Lucknow | Heritage Markets | Web Nova Crew"
+ },
+ "/locations/web-development-ashiyana": {
+  "description": "Top web development company in Ashiyana, Lucknow. Real estate platforms, society management apps, local business websites. Residential area specialist.",
+  "title": "Web Development Company in Ashiyana, Lucknow | Housing & Society | Web Nova Crew"
+ },
+ "/locations/web-development-charbagh": {
+  "description": "Top web development company in Charbagh, Lucknow. Hotel booking platforms, transport apps, restaurant websites. Railway station area specialist.",
+  "title": "Web Development Company in Charbagh, Lucknow | Hotels & Transport | Web Nova Crew"
+ },
+ "/locations/web-development-chowk": {
+  "description": "Top web development company in Chowk, Lucknow. Heritage food apps, cultural tourism platforms, traditional retail websites. Old Lucknow specialist.",
+  "title": "Web Development Company in Chowk, Lucknow | Heritage Food & Culture | Web Nova Crew"
+ },
+ "/locations/web-development-faizabad-road": {
+  "description": "Top web development company on Faizabad Road, Lucknow. Real estate websites, B2B portals, business solutions. Growth corridor specialist.",
+  "title": "Web Development Company on Faizabad Road, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-gomti-nagar": {
+  "description": "Top web & app development company in Gomti Nagar, Lucknow. We build React, Next.js websites, Flutter apps, e-commerce platforms for businesses in Vibhuti Khand, Viraj Khand, IT Park. 250+ projects delivered.",
+  "title": "Best Web Development Company in Gomti Nagar, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-gomti-nagar-extension": {
+  "description": "Top web & app development company near Gomti Nagar Extension, Lucknow. Startup MVPs, real estate platforms, e-commerce sites. Fast delivery.",
+  "title": "Web Development Company in Gomti Nagar Extension, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-hazratganj": {
+  "description": "Premium web development company in Hazratganj, Lucknow. Luxury websites, e-commerce for jewelry & fashion brands, restaurant apps. 60+ Hazratganj clients.",
+  "title": "Best Web Development Company in Hazratganj, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-indira-nagar": {
+  "description": "Top web & app development company in Indira Nagar, Lucknow. Education platforms, healthcare apps, business websites. Coaching center & clinic specialist.",
+  "title": "Best Web Development Company in Indira Nagar, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-jankipuram": {
+  "description": "Top web development company in Jankipuram, Lucknow. Legal websites, healthcare apps, government portals, professional services. High Court area specialist.",
+  "title": "Web Development Company in Jankipuram, Lucknow | Legal & Medical | Web Nova Crew"
+ },
+ "/locations/web-development-lalbagh": {
+  "description": "Top web development company in Lalbagh, Lucknow. Hospital websites, school management platforms, retail solutions. Medical & education specialist.",
+  "title": "Web Development Company in Lalbagh, Lucknow | Healthcare & Education | Web Nova Crew"
+ },
+ "/locations/web-development-mahanagar": {
+  "description": "Premium web development company in Mahanagar, Lucknow. High-end websites, boutique e-commerce, wellness apps. Upscale business specialist.",
+  "title": "Premium Web Development in Mahanagar, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-rajajipuram": {
+  "description": "Budget-friendly web development company in Rajajipuram, Lucknow. Grocery apps, shop websites, delivery solutions. Free hosting 1st year. 40+ Rajajipuram clients.",
+  "title": "Affordable Web Development in Rajajipuram, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-shaheed-path": {
+  "description": "Premium web development company on Shaheed Path, Lucknow. Luxury real estate websites, corporate solutions, tech company platforms. Premium corridor specialist.",
+  "title": "Premium Web Development on Shaheed Path, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-sultanpur-road": {
+  "description": "Top web development company on Sultanpur Road, Lucknow. Warehouse systems, real estate websites, logistics apps. Industrial corridor specialist.",
+  "title": "Web Development Company on Sultanpur Road, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-sushant-golf-city": {
+  "description": "Premium web development company in Sushant Golf City, Lucknow. Golf club platforms, luxury real estate, society management apps. Exclusive community specialist.",
+  "title": "Premium Web Development in Sushant Golf City, Lucknow | Web Nova Crew"
+ },
+ "/locations/web-development-vrindavan-yojna": {
+  "description": "Top web development company in Vrindavan Yojna, Lucknow. Real estate websites, startup solutions, business platforms. Developing area specialist.",
+  "title": "Web Development Company in Vrindavan Yojna, Lucknow | Web Nova Crew"
+ },
+ "/portfolio": {
+  "description": "Android apps built by Web Nova Crew and live on Google Play: Estato, the LazzyBuy shopping, seller and delivery apps, TeraDisk Player and Expensay.",
+  "title": "Portfolio - Apps We've Built and Shipped"
+ },
+ "/portfolio/estato": {
+  "description": "Buy, sell and rent homes in Lucknow.",
+  "title": "Estato | App Portfolio | Web Nova Crew"
+ },
+ "/portfolio/expensay": {
+  "description": "Say an expense. It's saved.",
+  "title": "Expensay | App Portfolio | Web Nova Crew"
+ },
+ "/portfolio/lazzybuy": {
+  "description": "Daily essentials, delivered.",
+  "title": "Lazzybuy | App Portfolio | Web Nova Crew"
+ },
+ "/portfolio/lazzybuy-delivery": {
+  "description": "Go online, deliver, get paid.",
+  "title": "LazzyBuy Delivery Partner | App Portfolio | Web Nova Crew"
+ },
+ "/portfolio/lazzybuy-seller": {
+  "description": "Run a LazzyBuy store from your phone.",
+  "title": "LazzyBuy Seller | App Portfolio | Web Nova Crew"
+ },
+ "/portfolio/teradisk-player": {
+  "description": "Paste a link. Play or save it.",
+  "title": "TeraDisk Player | App Portfolio | Web Nova Crew"
+ },
+ "/privacy-policy": {
+  "description": "How Web Nova Crew collects, uses and protects your information when you visit webnovacrew.com or contact us about a project.",
+  "title": "Privacy Policy | Web Nova Crew"
+ },
+ "/services": {
+  "description": "Web development, mobile app development, e-commerce, SEO, UI/UX design and backend services from Web Nova Crew in Lucknow, for businesses in India and Kuwait.",
+  "title": "Web Development & App Development Services"
+ },
+ "/services/ai-app-development": {
+  "description": "AI app development company in Lucknow. We add voice input, recommendations, image recognition and assistants to mobile and web apps. Get a written quote.",
+  "title": "AI App Development Company in Lucknow"
+ },
+ "/services/ai-chatbot-development": {
+  "description": "AI chatbot development company in India. Website and WhatsApp chatbots, support and lead bots, and AI agents that book and update your CRM. Get a quote.",
+  "title": "AI Chatbot Development Company in India"
+ },
+ "/services/android-app-development": {
+  "description": "Android app development company in India building native Kotlin apps for Google Play. Written quote, source code yours. Talk to us today.",
+  "title": "Android App Development Company in India"
+ },
+ "/services/app-development-india": {
+  "description": "App development company in India, based in Lucknow. We build Android and iOS apps for businesses in any city, with a written quote.",
+  "title": "App Development Company in India"
+ },
+ "/services/app-development-kuwait": {
+  "description": "Mobile app development company for Kuwait businesses: Arabic and English apps, built remotely from Lucknow. Ask for a written quote.",
+  "title": "Mobile App Development Company in Kuwait"
+ },
+ "/services/backend-api-development": {
+  "description": "Backend development company in Lucknow: API development services, database design, cloud deployment and CI/CD. Written quote, you own the code.",
+  "title": "Backend Development Company in India"
+ },
+ "/services/ecommerce-app-development": {
+  "description": "Ecommerce app development company in Lucknow: Shopify, WooCommerce and custom stores, shopping apps and marketplaces. LazzyBuy is live. Get a written quote.",
+  "title": "Ecommerce App Development Company"
+ },
+ "/services/erp-crm-development": {
+  "description": "Custom ERP and CRM software development company in Lucknow: inventory, sales, billing and HR in one system you own. Get a quote.",
+  "title": "Custom ERP & CRM Software Development"
+ },
+ "/services/flutter-app-development": {
+  "description": "Flutter app development company in India building Android and iOS apps from one codebase. You own the code. Get a written quote.",
+  "title": "Flutter App Development Company in India"
+ },
+ "/services/ios-app-development": {
+  "description": "iOS app development company in India building iPhone and iPad apps in Swift, with App Store submission support. Get a written quote.",
+  "title": "iOS App Development Company in India"
+ },
+ "/services/mobile-app-development": {
+  "description": "Mobile app development company for Android and iOS apps, from design to Play Store and App Store launch. Get a written quote.",
+  "title": "Mobile App Development Company | Android, iOS"
+ },
+ "/services/on-demand-app-development": {
+  "description": "On-demand app development company in Lucknow. Customer, provider and admin apps on the same orders, like our LazzyBuy apps.",
+  "title": "On-Demand App Development Company"
+ },
+ "/services/react-native-development": {
+  "description": "React Native app development company in Lucknow building Android and iOS apps in TypeScript. You get a written quote before work starts. Talk to our team.",
+  "title": "React Native App Development Company"
+ },
+ "/services/real-estate-app-development": {
+  "description": "Real estate app development company in Lucknow: property listing apps, rental apps and agent CRM. Our Estato app is live on Google Play. Get a written quote.",
+  "title": "Real Estate App Development Company"
+ },
+ "/services/seo-digital-marketing": {
+  "description": "SEO company in Lucknow for local search, Google Maps and AI answers in ChatGPT and Gemini. Monthly reports on rankings, traffic and leads. Book a call.",
+  "title": "SEO Company in Lucknow | Local & AI Search"
+ },
+ "/services/ui-ux-design": {
+  "description": "UI/UX design services from a Lucknow studio: research, wireframes, Figma prototypes and design systems for websites and apps. The design files are yours.",
+  "title": "UI/UX Design Services in India"
+ },
+ "/services/web-app-development": {
+  "description": "Web application development company in Lucknow: React and Next.js web apps, SaaS, dashboards and PWAs. Written quote, you own the code.",
+  "title": "Web Application Development Company in India"
+ },
+ "/terms-of-service": {
+  "description": "The terms that apply when you use the Web Nova Crew website or hire us for a project, including scope, payment and ownership of work.",
+  "title": "Terms of Service | Web Nova Crew"
+ }
+}
