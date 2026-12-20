@@ -1,4 +1,5 @@
 import { build as esbuild } from "esbuild";
+import { execSync } from "child_process";
 import { build as viteBuild } from "vite";
 import { rm, readFile } from "fs/promises";
 import { prerenderSeo } from "./prerender-seo.mjs";
@@ -39,6 +40,15 @@ async function buildAll() {
 
   console.log("building client...");
   await viteBuild();
+
+  console.log("building SSR bundle for prerendering...");
+  try {
+    execSync("npx vite build --ssr src/ssr-entry.tsx --outDir ../dist-ssr --emptyOutDir", {
+      stdio: "inherit",
+    });
+  } catch (err) {
+    console.error("[ssr] build failed, continuing without server-rendered bodies:", err);
+  }
 
   console.log("writing per-route HTML and sitemap...");
   try {

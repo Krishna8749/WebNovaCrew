@@ -21,3 +21,6 @@ web-nova-crew-ai-company/
 # Runtime share link store (project root only)
 /data/
 .vercel
+
+# server-render bundle used only at build time
+dist-ssr

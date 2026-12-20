@@ -4,6 +4,7 @@
 // whole site as one page.
 import fs from "fs";
 import path from "path";
+import { pathToFileURL } from "url";
 
 const SITE = "https://www.webnovacrew.com";
 
@@ -38,14 +39,34 @@ function buildHead(html, route, meta) {
   return out;
 }
 
+async function loadRenderer() {
+  const entry = path.join(process.cwd(), "dist-ssr", "ssr-entry.js");
+  if (!fs.existsSync(entry)) return null;
+  const mod = await import(pathToFileURL(entry).href);
+  return typeof mod.renderToHtml === "function" ? mod.renderToHtml : null;
+}
+
 export async function prerenderSeo(distDir) {
   const indexPath = path.join(distDir, "index.html");
   const shell = fs.readFileSync(indexPath, "utf-8");
+  const renderToHtml = await loadRenderer();
+  let rendered = 0;
   const routes = JSON.parse(fs.readFileSync(path.join(process.cwd(), "script", "routes.json"), "utf-8"));
 
   let written = 0;
   for (const [route, meta] of Object.entries(routes)) {
-    const html = buildHead(shell, route, meta);
+    let html = buildHead(shell, route, meta);
+    if (renderToHtml) {
+      try {
+        const body = await renderToHtml(route);
+        if (body && body.length > 500) {
+          html = html.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+          rendered++;
+        }
+      } catch (err) {
+        console.error(`[prerender-seo] body render failed for ${route}:`, err);
+      }
+    }
     if (route === "/") {
       fs.writeFileSync(indexPath, html);
       written++;
@@ -72,5 +93,5 @@ export async function prerenderSeo(distDir) {
   ].join("\n");
   fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemap);
 
-  console.log(`[prerender-seo] wrote ${written} route HTML files and sitemap.xml with ${urls.length} URLs`);
+  console.log(`[prerender-seo] wrote ${written} route HTML files (${rendered} with server-rendered body) and sitemap.xml with ${urls.length} URLs`);
 }
