@@ -23,6 +23,9 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [location] = useLocation();
+  // Location pages open on a dark navy hero, where the dark logo is unreadable on
+  // a transparent header, so those routes start with the solid header.
+  const solidHeader = location.startsWith("/locations");
   const [hovered, setHovered] = useState<string | null>(null);
 
   useEffect(() => {
@@ -43,7 +46,9 @@ export function Navbar() {
     <>
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300 ${
-          isScrolled || isMobileMenuOpen ? "border-b border-line bg-white/85 backdrop-blur-md" : "border-b border-transparent"
+          isScrolled || isMobileMenuOpen || solidHeader
+            ? "border-b border-line bg-white/85 backdrop-blur-md"
+            : "border-b border-transparent"
         }`}
       >
         <div className="sect">
