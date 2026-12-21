@@ -104,7 +104,7 @@ export default function Home() {
               title="Selected Website and App Projects"
               center
               aside={
-                <Link href="/portfolio">
+                <Link href="/portfolio" asChild>
                   <a className="group inline-flex items-center gap-2 font-semibold text-ink transition-colors hover:text-brand">
                     View all projects <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </a>
@@ -167,7 +167,7 @@ export default function Home() {
               text={
                 <>
                   Pick a question to see our answer. Can't find yours?{" "}
-                  <Link href="/contact"><a className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">Talk to us</a></Link>.
+                  <Link href="/contact" asChild><a className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">Talk to us</a></Link>.
                 </>
               }
             />

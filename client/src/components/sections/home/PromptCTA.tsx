@@ -108,7 +108,7 @@ export function PromptCTA() {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </span>
             </a>
-            <Link href="/contact">
+            <Link href="/contact" asChild>
               <a className="text-[15px] font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
                 or write a longer brief
               </a>

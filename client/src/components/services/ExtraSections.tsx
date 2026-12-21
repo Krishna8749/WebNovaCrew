@@ -186,7 +186,7 @@ export function WhyUs({ s }: { s: Service }) {
               <p className="mt-2 max-w-xl !text-[15px] leading-relaxed text-ink/60">Tell us what you need. We reply within 24 hours, and you get a written quote after a short call.</p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
-              <Link href="/contact">
+              <Link href="/contact" asChild>
                 <a className="group inline-flex h-12 items-center gap-2 rounded-full bg-brand pl-6 pr-2 font-semibold text-white transition-colors hover:bg-brand-deep">
                   Get a quote
                   <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15">

@@ -77,7 +77,7 @@ export function MobileHero({ s }: { s: Service }) {
         <div className="lg:col-span-6 lg:pl-10">
           <p className="max-w-[34rem] text-[16.5px] leading-relaxed text-ink/60">{s.summary}</p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/contact">
+            <Link href="/contact" asChild>
               <a className="inline-flex h-[52px] items-center gap-2 rounded-full px-7 font-semibold text-white transition-[filter] hover:brightness-110" style={{ backgroundColor: s.accent }}>
                 Start a project <ArrowUpRight className="h-4 w-4" />
               </a>
@@ -106,7 +106,7 @@ export function MobileHero({ s }: { s: Service }) {
         <ul className="grid grid-cols-3 gap-y-6 sm:grid-cols-6 lg:col-span-7 lg:pl-6" aria-label="Apps we shipped">
           {APPS.map((a, i) => (
             <motion.li key={a.slug} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.45 + i * 0.07, ease }}>
-              <Link href={`/portfolio/${a.slug}`}>
+              <Link href={`/portfolio/${a.slug}`} asChild>
                 <a className="app-home flex flex-col items-center gap-2.5 outline-none" title={`${a.name}, ${a.category}`}>
                   <img src={a.icon} alt="" width={76} height={76} className="app-jiggle h-[68px] w-[68px] rounded-[24%] shadow-[0_22px_40px_-24px_rgba(22,24,29,0.55)] ring-1 ring-black/5 lg:h-[76px] lg:w-[76px]" />
                   <span className="w-full max-w-[96px] truncate text-center text-[13.5px] font-semibold text-ink/75">{a.name}</span>

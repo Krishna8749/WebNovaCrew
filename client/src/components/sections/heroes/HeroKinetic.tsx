@@ -282,13 +282,13 @@ export function HeroKinetic() {
                   A senior design and engineering team building websites, mobile apps and AI agents for businesses around the world.
                 </p>
                 <div className="mt-8 flex flex-row justify-center gap-3 lg:justify-start">
-                  <Link href="/contact">
+                  <Link href="/contact" asChild>
                     <a className="group inline-flex h-[52px] items-center justify-center gap-2 rounded-full bg-brand px-5 font-semibold sm:px-7 text-white transition-colors hover:bg-brand-deep">
                       Start a project
                       <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </a>
                   </Link>
-                  <Link href="/portfolio">
+                  <Link href="/portfolio" asChild>
                     <a className="inline-flex h-[52px] items-center justify-center rounded-full border border-line bg-white px-5 font-semibold sm:px-7 text-ink transition-colors hover:border-ink/30">
                       See our work
                     </a>

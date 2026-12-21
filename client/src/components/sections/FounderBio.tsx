@@ -85,7 +85,7 @@ export function FounderBio() {
               </div>
 
               <div className="mt-6 pt-6 border-t border-slate-700">
-                <Link href="/about">
+                <Link href="/about" asChild>
                   <a className="flex items-center justify-center gap-2 text-blue-400 hover:text-blue-300 transition-colors">
                     <span className="font-medium">Read Full Story</span>
                     <ExternalLink className="w-4 h-4" />

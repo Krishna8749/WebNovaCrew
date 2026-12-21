@@ -34,7 +34,7 @@ export function TicketCTA() {
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
-              <Link href="/contact">
+              <Link href="/contact" asChild>
                 <a className="group inline-flex h-12 items-center gap-2 rounded-full bg-brand pl-6 pr-2 font-semibold text-white transition-colors hover:bg-brand-deep">
                   Book a call
                   <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15">

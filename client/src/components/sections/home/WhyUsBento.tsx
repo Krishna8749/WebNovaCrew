@@ -19,7 +19,7 @@ export function WhyUsBento() {
         <div className="lg:col-span-4 lg:pr-12">
           <h2 className="t-h2">Why Businesses in Lucknow Choose Web Nova Crew</h2>
           <p className="t-lead mt-5">Four things that stay the same on every project, whatever its size.</p>
-          <Link href="/about">
+          <Link href="/about" asChild>
             <a className="group mt-6 inline-flex items-center gap-2 font-semibold text-ink transition-colors hover:text-brand">
               More about the studio <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>

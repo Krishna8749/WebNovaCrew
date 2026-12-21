@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/dates";
 import { useEffect, useMemo, useState } from "react";
 import { useParams, Link } from "wouter";
 import { motion, useScroll, useSpring } from "framer-motion";
@@ -12,7 +13,7 @@ import { getPostBySlug, blogPosts, type BlogPost as Post } from "@/data/blogPost
 import { AUTHOR_PHOTOS, authorColor, authorInitials, getAuthor } from "@/data/blogAuthors";
 
 const ease = [0.22, 1, 0.36, 1] as const;
-const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+const fmtDate = (iso: string) => formatDate(iso, "long");
 
 /** Same slug rule for the table of contents and the heading ids. */
 const toId = (text: string) =>
@@ -189,7 +190,7 @@ function AuthorBio({ post }: { post: Post }) {
               <ul className="mt-2 space-y-1.5">
                 {more.map((m) => (
                   <li key={m.id}>
-                    <Link href={`/blog/${m.slug}`}>
+                    <Link href={`/blog/${m.slug}`} asChild>
                       <a className="group inline-flex items-start gap-2 text-[15px] font-semibold text-ink transition-colors hover:text-brand">
                         <ArrowUpRight className="mt-1 h-3.5 w-3.5 shrink-0 text-ink/30 group-hover:text-brand" />
                         {m.title}
@@ -239,7 +240,7 @@ function ReplyCTA({ post }: { post: Post }) {
                   “{post.title}”
                 </p>
                 <div className="mt-4 grid gap-2 sm:grid-cols-2">
-                  <Link href="/contact">
+                  <Link href="/contact" asChild>
                     <a className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-brand px-5 text-[14.5px] font-semibold text-white transition-colors hover:bg-brand-deep">
                       Start a project <ArrowUpRight className="h-4 w-4" />
                     </a>
@@ -273,7 +274,7 @@ export default function BlogPost() {
         <div className="sect pb-24 pt-40 text-center">
           <h1 className="t-h2">Article not found</h1>
           <p className="t-lead mt-4">The article you're looking for doesn't exist.</p>
-          <Link href="/blog"><a className="mt-8 inline-flex h-12 items-center rounded-full bg-brand px-6 font-semibold text-white">Back to the blog</a></Link>
+          <Link href="/blog" asChild><a className="mt-8 inline-flex h-12 items-center rounded-full bg-brand px-6 font-semibold text-white">Back to the blog</a></Link>
         </div>
         <Footer />
       </div>
@@ -302,7 +303,7 @@ export default function BlogPost() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_70%_at_30%_30%,rgba(255,255,255,0.95),transparent_70%)]" aria-hidden="true" />
         <div className="sect relative">
           <div className="wrap pb-14 pt-10 text-center sm:pt-14">
-            <Link href="/blog">
+            <Link href="/blog" asChild>
               <a className="group inline-flex items-center gap-2 text-[14px] font-semibold text-ink/60 transition-colors hover:text-brand">
                 <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" /> All articles
               </a>
@@ -375,7 +376,7 @@ export default function BlogPost() {
             <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
                 <li key={r.id}>
-                  <Link href={`/blog/${r.slug}`}>
+                  <Link href={`/blog/${r.slug}`} asChild>
                     <a className="group flex h-full flex-col rounded-[24px] bg-white p-2.5 ring-1 ring-line transition-[box-shadow] hover:ring-brand/30">
                       <span className="relative block aspect-[16/10] overflow-hidden rounded-[18px]">
                         <img src={r.image} alt={r.title} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]" loading="lazy" />

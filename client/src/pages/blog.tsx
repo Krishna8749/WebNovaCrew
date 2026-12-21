@@ -1,3 +1,4 @@
+import { formatDate } from "@/lib/dates";
 import { useState } from "react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
@@ -10,7 +11,7 @@ import { blogPosts, blogCategories, type BlogPost } from "@/data/blogPosts";
 import { BLOG_AUTHORS, AUTHOR_PHOTOS, authorColor, authorInitials } from "@/data/blogAuthors";
 
 const ease = [0.22, 1, 0.36, 1] as const;
-const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+const fmtDate = (iso: string) => formatDate(iso, "short");
 const slugOf = (category: string) => category.toLowerCase().replace(/ & /g, "-").replace(/ /g, "-");
 const AUTHORS = BLOG_AUTHORS;
 
@@ -101,7 +102,7 @@ function PostCard({ post, index }: { post: BlogPost; index: number }) {
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.5, delay: (index % 3) * 0.08, ease }}
     >
-      <Link href={`/blog/${post.slug}`}>
+      <Link href={`/blog/${post.slug}`} asChild>
         <a className="group flex h-full flex-col rounded-[24px] bg-white p-2.5 ring-1 ring-line transition-[box-shadow] hover:ring-brand/30">
           <span className="relative block aspect-[16/10] overflow-hidden rounded-[18px]">
             <img src={post.image} alt={post.title} className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]" loading="lazy" />

@@ -265,7 +265,7 @@ export default function AppCostCalculator() {
               )}
 
               <div className="mt-7 flex flex-col gap-2">
-                <Link href="/contact">
+                <Link href="/contact" asChild>
                   <a className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-brand px-5 text-[15px] font-semibold text-white transition-colors hover:bg-brand-deep">
                     Get a written estimate <ArrowUpRight className="h-4 w-4" />
                   </a>
@@ -298,7 +298,7 @@ export default function AppCostCalculator() {
             <li>The quote we send after a call replaces this range. It lists the scope, the milestones and what is not included.</li>
           </ul>
           <p className="mt-8 text-[15px] text-ink/70">
-            Prefer to talk it through? <Link href="/contact"><a className="font-semibold text-brand underline-offset-4 hover:underline">Book a discovery call</a></Link>.
+            Prefer to talk it through? <Link href="/contact" asChild><a className="font-semibold text-brand underline-offset-4 hover:underline">Book a discovery call</a></Link>.
           </p>
         </div>
       </section>

@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 /*
@@ -84,7 +85,13 @@ function Notification({ n }: { n: Note }) {
 
 /** `shown` notifications are visible, newest on top. */
 export function NightPhone({ shown }: { shown: number }) {
-  const date = new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  // The lock screen date is decorative. Rendering it during SSR would bake the
+  // build date into the HTML and then mismatch on the client, so it fills in
+  // after mount instead.
+  const [date, setDate] = useState(" ");
+  useEffect(() => {
+    setDate(new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }));
+  }, []);
   const visible = NIGHT_NOTES.slice(0, shown).reverse();
 
   return (

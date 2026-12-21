@@ -65,7 +65,7 @@ export function Footer() {
               <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-0 text-[15px]">
                 {COMPANY.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href}><a className="inline-flex min-h-11 items-center text-ink/80 transition-colors hover:text-brand">{l.name}</a></Link>
+                    <Link href={l.href} asChild><a className="inline-flex min-h-11 items-center text-ink/80 transition-colors hover:text-brand">{l.name}</a></Link>
                   </li>
                 ))}
               </ul>
@@ -76,7 +76,7 @@ export function Footer() {
               <ul className="mt-4 space-y-0 text-[15px]">
                 {SERVICES.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href}><a className="inline-flex min-h-11 items-center text-ink/80 transition-colors hover:text-brand">{l.name}</a></Link>
+                    <Link href={l.href} asChild><a className="inline-flex min-h-11 items-center text-ink/80 transition-colors hover:text-brand">{l.name}</a></Link>
                   </li>
                 ))}
               </ul>
@@ -89,7 +89,7 @@ export function Footer() {
                 <p><a href="tel:+919872364476" className="inline-flex min-h-11 items-center transition-colors hover:text-brand">+91 98723 64476</a></p>
                 <p><a href="mailto:info@webnovacrew.com" className="inline-flex min-h-11 items-center transition-colors hover:text-brand">info@webnovacrew.com</a></p>
               </address>
-              <Link href="/contact">
+              <Link href="/contact" asChild>
                 <a className="group mt-6 inline-flex items-center gap-1.5 text-[15px] font-semibold text-brand">
                   Start a project
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -101,8 +101,8 @@ export function Footer() {
           <div className="mt-16 flex flex-col gap-4 border-t border-line pt-6 text-sm text-ink/50 md:flex-row md:items-center md:justify-between">
             <p>© {new Date().getFullYear()} Web Nova Crew Technologies. All rights reserved.</p>
             <div className="flex gap-6">
-              <Link href="/privacy-policy"><a className="inline-flex min-h-11 items-center hover:text-ink">Privacy policy</a></Link>
-              <Link href="/terms-of-service"><a className="inline-flex min-h-11 items-center hover:text-ink">Terms of service</a></Link>
+              <Link href="/privacy-policy" asChild><a className="inline-flex min-h-11 items-center hover:text-ink">Privacy policy</a></Link>
+              <Link href="/terms-of-service" asChild><a className="inline-flex min-h-11 items-center hover:text-ink">Terms of service</a></Link>
               <a href="/sitemap.xml" className="inline-flex min-h-11 items-center hover:text-ink">Sitemap</a>
             </div>
           </div>

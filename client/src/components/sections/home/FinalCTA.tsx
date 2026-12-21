@@ -22,7 +22,7 @@ export function FinalCTA({
           <p className="t-lead mt-6 max-w-xl">{text}</p>
         </div>
         <div className="lg:col-span-5">
-          <Link href="/contact">
+          <Link href="/contact" asChild>
             <a className="group flex h-[60px] items-center justify-between rounded-full bg-brand pl-7 pr-2 font-semibold text-white transition-colors hover:bg-brand-deep">
               Start a project
               <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15">

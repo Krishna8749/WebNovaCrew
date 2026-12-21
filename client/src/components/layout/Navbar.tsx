@@ -54,7 +54,7 @@ export function Navbar() {
         <div className="sect">
           <div>
             <div className="wrap flex h-[72px] items-center justify-between gap-6">
-              <Link href="/">
+              <Link href="/" asChild>
                 <a className="-ml-2 flex h-14 shrink-0 items-center lg:-ml-5" aria-label="Web Nova Crew home">
                   <Logo variant="header" />
                 </a>
@@ -68,7 +68,7 @@ export function Navbar() {
                   const active = location === link.href;
                   const lit = hovered ? hovered === link.href : active;
                   return (
-                    <Link key={link.name} href={link.href}>
+                    <Link key={link.name} href={link.href} asChild>
                       <a
                         onMouseEnter={() => setHovered(link.href)}
                         className={`relative rounded-full px-3.5 py-2 text-[14.5px] font-medium transition-colors duration-200 ${
@@ -112,7 +112,7 @@ export function Navbar() {
                   </div>
                 </div>
 
-                <Link href="/contact">
+                <Link href="/contact" asChild>
                   <a className="group hidden h-11 items-center gap-1.5 rounded-full bg-brand px-5 text-sm font-semibold text-white transition-colors hover:bg-brand-deep sm:inline-flex">
                     Start a project
                     <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -154,7 +154,7 @@ export function Navbar() {
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: 0.03 + i * 0.04, duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                     >
-                      <Link href={link.href}>
+                      <Link href={link.href} asChild>
                         <a
                           onClick={() => setIsMobileMenuOpen(false)}
                           className="flex items-center justify-between border-b border-line py-4"
@@ -169,7 +169,7 @@ export function Navbar() {
               </nav>
 
               <div className="mt-auto space-y-4 pt-8">
-                <Link href="/contact">
+                <Link href="/contact" asChild>
                   <a
                     onClick={() => setIsMobileMenuOpen(false)}
                     className="flex h-[52px] items-center justify-center gap-2 rounded-full bg-brand text-base font-semibold text-white"

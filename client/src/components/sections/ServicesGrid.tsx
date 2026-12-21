@@ -70,7 +70,7 @@ function ServiceCard({ s, big, i }: { s: (typeof SERVICES)[number]; big: boolean
       transition={{ duration: 0.6, delay: (i % 3) * 0.08, ease }}
       className={big ? "lg:col-span-3" : "lg:col-span-2"}
     >
-      <Link href={s.href}>
+      <Link href={s.href} asChild>
         {/* A contained service panel: what we offer first, the picture underneath */}
         <a className="group flex h-full flex-col rounded-[24px] border border-line bg-surface p-2.5 transition-colors duration-300 hover:border-brand/40">
           {/* Text */}

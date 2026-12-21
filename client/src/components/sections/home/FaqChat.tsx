@@ -93,7 +93,7 @@ export function FaqChat({ faqs }: { faqs: Faq[] }) {
 
           <div className="mt-6 flex items-center justify-between gap-4 border-t border-line pt-4">
             <span className="text-[13px] text-ink/45">Have a different question?</span>
-            <Link href="/contact">
+            <Link href="/contact" asChild>
               <a className="text-[14px] font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
                 Ask us directly
               </a>

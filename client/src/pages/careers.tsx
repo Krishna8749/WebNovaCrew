@@ -64,7 +64,7 @@ function Hero() {
               <a href="#openings" className="group inline-flex h-[52px] items-center gap-2 rounded-full bg-brand px-7 font-semibold text-white transition-colors hover:bg-brand-deep">
                 View open roles <ArrowRight className="h-4 w-4 rotate-90 transition-transform group-hover:translate-y-0.5" />
               </a>
-              <Link href="/about">
+              <Link href="/about" asChild>
                 <a className="inline-flex h-[52px] items-center rounded-full border border-line bg-white px-7 font-semibold text-ink transition-colors hover:border-ink/30">About the studio</a>
               </Link>
             </div>
@@ -90,7 +90,7 @@ function Hero() {
               <ul className="mt-1">
                 {active.slice(0, 3).map((j) => (
                   <li key={j.id}>
-                    <Link href={`/careers/${j.slug}`}>
+                    <Link href={`/careers/${j.slug}`} asChild>
                       <a className="group flex items-center justify-between gap-4 rounded-[16px] px-4 py-3.5 transition-colors hover:bg-surface">
                         <span className="min-w-0">
                           <span className="block truncate font-semibold text-ink transition-colors group-hover:text-brand">{j.title}</span>
@@ -211,7 +211,7 @@ export default function Careers() {
           <ul className="mt-8 border-t border-line">
             {list.map((j) => (
               <li key={j.id} className="border-b border-line">
-                <Link href={`/careers/${j.slug}`}>
+                <Link href={`/careers/${j.slug}`} asChild>
                   <a className="group grid gap-3 py-6 transition-colors md:grid-cols-12 md:items-center md:gap-6 md:px-4 md:hover:bg-surface">
                     <span className="md:col-span-5">
                       <span className="flex items-center gap-3">

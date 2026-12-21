@@ -72,7 +72,7 @@ export default function PortfolioApp() {
         <Navbar />
         <div className="sect pb-24 pt-40 text-center">
           <h1 className="t-h2">Project not found</h1>
-          <Link href="/portfolio"><a className="mt-8 inline-flex h-12 items-center rounded-full bg-brand px-6 font-semibold text-white">Back to portfolio</a></Link>
+          <Link href="/portfolio" asChild><a className="mt-8 inline-flex h-12 items-center rounded-full bg-brand px-6 font-semibold text-white">Back to portfolio</a></Link>
         </div>
         <Footer />
       </div>
@@ -98,7 +98,7 @@ export default function PortfolioApp() {
       <header className="relative overflow-hidden border-b border-line pt-[72px]" style={{ background: `linear-gradient(180deg, #ffffff 0%, ${app.tint} 100%)` }}>
         <div className="sect relative">
           <div className="wrap pb-16 pt-10 sm:pt-14 lg:pb-20">
-            <Link href="/portfolio">
+            <Link href="/portfolio" asChild>
               <a className="group inline-flex items-center gap-2 text-[14px] font-semibold text-ink/60 transition-colors hover:text-brand">
                 <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" /> All work
               </a>
@@ -196,7 +196,7 @@ export default function PortfolioApp() {
                 const current = p.slug === app.slug;
                 return (
                   <li key={p.slug}>
-                    <Link href={`/portfolio/${p.slug}`}>
+                    <Link href={`/portfolio/${p.slug}`} asChild>
                       <a className={`group flex items-center gap-4 rounded-[22px] p-4 ring-1 transition-colors ${current ? "bg-[#e4f3e9] ring-[#1a7a4a]/40" : "bg-white ring-line hover:ring-[#1a7a4a]/35"}`} aria-current={current ? "page" : undefined}>
                         <img src={p.icon} alt="" className="h-14 w-14 shrink-0 rounded-[16px] ring-1 ring-black/5" />
                         <span className="min-w-0">
@@ -217,7 +217,7 @@ export default function PortfolioApp() {
       {/* NEXT PROJECT */}
       <section className={`sect ${onPlatform ? "pb-20" : "py-20"}`}>
         <div className="wrap">
-          <Link href={`/portfolio/${next.slug}`}>
+          <Link href={`/portfolio/${next.slug}`} asChild>
             <a className="group relative flex flex-col items-start gap-6 overflow-hidden rounded-[32px] p-8 ring-1 ring-line transition-[box-shadow] sm:flex-row sm:items-center sm:justify-between sm:p-12" style={{ backgroundColor: next.tint }}>
               <span className="flex items-center gap-5">
                 <img src={next.icon} alt="" className="h-20 w-20 rounded-[22px] ring-1 ring-black/5 transition-transform duration-500 group-hover:-rotate-6 group-hover:scale-105" />

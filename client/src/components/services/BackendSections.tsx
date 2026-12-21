@@ -22,7 +22,7 @@ export function BackendHero({ s }: { s: Service }) {
         <ul className="flex flex-wrap gap-2.5">
           {APPS.map((a) => (
             <li key={a.slug}>
-              <Link href={`/portfolio/${a.slug}`}>
+              <Link href={`/portfolio/${a.slug}`} asChild>
                 <a aria-label={a.name} title={a.name} className="block transition-transform duration-300 hover:-translate-y-1">
                   <img src={a.icon} alt="" width={48} height={48} className="h-12 w-12 rounded-[24%] ring-1 ring-black/5" />
                 </a>

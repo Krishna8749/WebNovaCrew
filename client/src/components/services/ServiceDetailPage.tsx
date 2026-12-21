@@ -63,7 +63,7 @@ function Hero({ s }: { s: Service }) {
     <header className="relative overflow-hidden border-b border-line pt-[72px]" style={{ background: `linear-gradient(180deg, #ffffff 0%, ${s.tint} 100%)` }} onPointerMove={onMove}>
       <div className="sect relative">
         <div className="wrap pb-16 pt-8 sm:pt-10 lg:pb-24">
-          <Link href="/services">
+          <Link href="/services" asChild>
             <a className="group inline-flex items-center gap-2 text-[14px] font-semibold text-ink/55 transition-colors hover:text-ink">
               <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" /> All services
             </a>
@@ -91,7 +91,7 @@ function Hero({ s }: { s: Service }) {
               </ul>
 
               <div className="mt-9 flex flex-wrap items-center gap-3">
-                <Link href="/contact">
+                <Link href="/contact" asChild>
                   <a className="inline-flex h-[52px] items-center gap-2 rounded-full px-7 font-semibold text-white transition-[filter] hover:brightness-110" style={{ backgroundColor: s.accent }}>
                     Start a project <ArrowUpRight className="h-4 w-4" />
                   </a>
@@ -288,7 +288,7 @@ function Included({ s }: { s: Service }) {
           <p className="mt-2 font-display text-[clamp(2.2rem,3.6vw,3rem)] font-semibold leading-[1.02] tracking-[-0.04em]">A written quote</p>
           <p className="mt-5 text-[15px] leading-relaxed text-white/85">After a short discovery call you get the scope, the timeline and the cost in writing, with no hidden charges.</p>
           <span className="flex-1" />
-          <Link href="/contact">
+          <Link href="/contact" asChild>
             <a className="group mt-8 inline-flex h-12 items-center justify-between gap-4 self-start rounded-full bg-white pl-6 pr-1.5 font-semibold text-ink">
               Get a quote
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-signal text-white transition-transform group-hover:rotate-45"><ArrowUpRight className="h-4 w-4" /></span>
@@ -384,12 +384,12 @@ function Proof({ s }: { s: Service }) {
       <div className="wrap">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <h2 className="t-h2">{s.visual === "commerce" ? "Our own commerce platform" : "Apps we've shipped"}</h2>
-          <Link href="/portfolio"><a className="group inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">See the portfolio <ArrowUpRight className="h-4 w-4" /></a></Link>
+          <Link href="/portfolio" asChild><a className="group inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">See the portfolio <ArrowUpRight className="h-4 w-4" /></a></Link>
         </div>
         <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {apps.map((a) => (
             <li key={a.slug}>
-              <Link href={`/portfolio/${a.slug}`}>
+              <Link href={`/portfolio/${a.slug}`} asChild>
                 <a className="group flex items-center gap-4 rounded-[22px] p-4 ring-1 ring-line transition-[box-shadow] hover:ring-ink/20" style={{ backgroundColor: a.tint }}>
                   <img src={a.icon} alt="" className="h-14 w-14 shrink-0 rounded-[16px] ring-1 ring-black/5 transition-transform group-hover:-rotate-3" />
                   <span className="min-w-0">
@@ -417,7 +417,7 @@ function OtherServices({ s }: { s: Service }) {
         <ul className={`mt-10 grid gap-4 sm:grid-cols-2 ${others.length > 5 ? "lg:grid-cols-6" : "lg:grid-cols-5"}`}>
           {others.map((o) => (
             <li key={o.slug}>
-              <Link href={`/services/${o.slug}`}>
+              <Link href={`/services/${o.slug}`} asChild>
                 <a
                   className="group flex h-full flex-col rounded-[22px] bg-white p-2 ring-1 ring-line transition-[box-shadow] duration-300 hover:ring-[var(--c)]"
                   style={{ "--c": o.accent } as React.CSSProperties}

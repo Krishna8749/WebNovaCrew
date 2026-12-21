@@ -1,9 +1,18 @@
-import { createRoot } from "react-dom/client";
+import { hydrateRoot } from "react-dom/client";
+import { Router } from "wouter";
 import App from "./App";
 import "./index.css";
 
 // Pages are prerendered at build time so crawlers and the first paint get real
-// content. The app is then rendered normally over that markup: hydrating it is
-// not safe yet because several components nest an <a> inside a <Link>, which the
-// HTML parser splits, so the DOM can never match the React tree.
-createRoot(document.getElementById("root")!).render(<App />);
+// content. The app hydrates that markup instead of discarding it.
+//
+// ssrPath is passed on the client as well: during hydration React renders with
+// the server snapshot first, and wouter's server snapshot defaults to "/", so
+// without this the nav's active item and the router's first render disagreed
+// with the prerendered HTML on /blog, /portfolio and /contact.
+hydrateRoot(
+  document.getElementById("root")!,
+  <Router ssrPath={window.location.pathname}>
+    <App />
+  </Router>
+);

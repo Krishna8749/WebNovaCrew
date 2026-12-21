@@ -12,11 +12,15 @@ const CHANNELS = [
 
 /** Lucknow time, and whether the studio is open (Mon–Fri, 9am–6pm IST). */
 function useStudioStatus() {
-  const [now, setNow] = useState(() => new Date());
+  // Empty until mount: the server cannot know the visitor's "now", and rendering
+  // the build time here is what used to break hydration.
+  const [now, setNow] = useState<Date | null>(null);
   useEffect(() => {
+    setNow(new Date());
     const t = setInterval(() => setNow(new Date()), 30_000);
     return () => clearInterval(t);
   }, []);
+  if (!now) return { open: null as boolean | null, time: "", weekday: "" };
   const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(now);
   const get = (t: string) => parts.find((p) => p.type === t)?.value ?? "";
   const hour = Number(get("hour"));
@@ -104,15 +108,15 @@ export function ContactHero() {
                 <div>
                   <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-ink/45">Lucknow studio</p>
                   <p className="mt-1 font-display text-[26px] font-semibold leading-none tracking-[-0.03em] text-ink">
-                    {time} <span className="text-[14px] font-medium tracking-normal text-ink/45">IST · {weekday}</span>
+                    {time || "—"} <span className="text-[14px] font-medium tracking-normal text-ink/45">IST{weekday ? ` · ${weekday}` : ""}</span>
                   </p>
                 </div>
-                <span className={`inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[12.5px] font-semibold ${open ? "bg-[#1A9A5B]/10 text-[#1A9A5B]" : "bg-ink/[0.06] text-ink/60"}`}>
+                <span className={`inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[12.5px] font-semibold ${open === true ? "bg-[#1A9A5B]/10 text-[#1A9A5B]" : "bg-ink/[0.06] text-ink/60"}`}>
                   <span className="relative flex h-2 w-2">
-                    {open && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#1A9A5B] opacity-60 motion-reduce:animate-none" />}
-                    <span className={`relative inline-flex h-2 w-2 rounded-full ${open ? "bg-[#1A9A5B]" : "bg-ink/35"}`} />
+                    {open === true && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#1A9A5B] opacity-60 motion-reduce:animate-none" />}
+                    <span className={`relative inline-flex h-2 w-2 rounded-full ${open === true ? "bg-[#1A9A5B]" : "bg-ink/35"}`} />
                   </span>
-                  {open ? "Open now" : "Closed now"}
+                  {open === null ? "Studio hours" : open ? "Open now" : "Closed now"}
                 </span>
               </div>
               <p className="px-5 pb-1 pt-3 text-[13px] text-ink/50">

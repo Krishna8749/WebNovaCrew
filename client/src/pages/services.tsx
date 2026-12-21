@@ -100,7 +100,7 @@ function ServiceFan({ hover, setHover }: { hover: number | null; setHover: (i: n
             animate={{ rotate: FAN[i] + spread, y: hover === i ? -40 : 0, opacity: 1 }}
             transition={{ type: "spring", stiffness: 200, damping: 22, delay: dealt ? 0 : 0.35 + i * 0.08 }}
           >
-            <Link href={`/services/${s.slug}`}>
+            <Link href={`/services/${s.slug}`} asChild>
               <a
                 className="group relative block h-full w-full overflow-hidden rounded-[22px] bg-surface shadow-[0_24px_50px_-24px_rgba(22,24,29,0.45)] outline-none ring-1 ring-black/5 focus-visible:ring-2 focus-visible:ring-brand"
                 onPointerEnter={() => setHover(i)}
@@ -144,7 +144,7 @@ function Hero() {
               <a href="#all-services" className="inline-flex h-[50px] items-center rounded-full bg-brand px-7 font-semibold text-white transition-colors hover:bg-brand-deep">
                 Browse services
               </a>
-              <Link href="/portfolio"><a className="inline-flex h-[50px] items-center rounded-full border border-line bg-white px-7 font-semibold text-ink transition-colors hover:border-ink/30">See our work</a></Link>
+              <Link href="/portfolio" asChild><a className="inline-flex h-[50px] items-center rounded-full border border-line bg-white px-7 font-semibold text-ink transition-colors hover:border-ink/30">See our work</a></Link>
             </div>
           </motion.div>
 
@@ -181,7 +181,7 @@ function AllServices() {
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.6, delay: (i % 2) * 0.08, ease }}
             >
-              <Link href={`/services/${s.slug}`}>
+              <Link href={`/services/${s.slug}`} asChild>
                 <a
                   className="group flex h-full flex-col gap-2 rounded-[24px] bg-white p-2 outline-none ring-1 ring-line transition-[box-shadow] duration-300 hover:ring-[var(--c)] focus-visible:ring-2 focus-visible:ring-[var(--c)] sm:flex-row"
                   style={{ "--c": s.accent, "--t": s.tint } as React.CSSProperties}
@@ -234,7 +234,7 @@ function MoreServices() {
         <ul className="mt-12 grid gap-x-12 border-t border-ink/15 sm:grid-cols-2 lg:grid-cols-3">
           {MORE_SERVICES.map((s) => (
             <li key={s.slug} className="border-b border-line">
-              <Link href={s.path ?? `/services/${s.slug}`}>
+              <Link href={s.path ?? `/services/${s.slug}`} asChild>
                 <a className="group flex items-start justify-between gap-4 py-5">
                   <span>
                     <span className="block font-display text-[18px] font-semibold leading-snug tracking-[-0.01em] text-ink transition-colors duration-300 group-hover:text-brand">{s.name}</span>

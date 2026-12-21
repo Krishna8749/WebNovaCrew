@@ -362,7 +362,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
       <div className="container mx-auto max-w-7xl px-4">
         <ol className="flex items-center gap-2 text-sm flex-wrap">
           <li>
-            <Link href="/">
+            <Link href="/" asChild>
               <a className="flex items-center gap-1 text-slate-600 hover:text-blue-600 transition-colors">
                 <Home className="w-4 h-4" />
                 <span className="sr-only">Home</span>
@@ -377,7 +377,7 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
                   {item.name}
                 </span>
               ) : (
-                <Link href={item.url}>
+                <Link href={item.url} asChild>
                   <a className="text-slate-600 hover:text-blue-600 transition-colors">
                     {item.name}
                   </a>

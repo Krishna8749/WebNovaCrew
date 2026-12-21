@@ -47,7 +47,7 @@ export function IndustriesList() {
       <ul className="border-t border-ink/10">
         {INDUSTRIES.map((ind, i) => (
           <li key={ind.name} onMouseEnter={() => setHover(i)}>
-            <Link href="/contact">
+            <Link href="/contact" asChild>
               <a className="group grid items-center gap-4 border-b border-ink/10 py-6 md:grid-cols-[auto_1fr_1.1fr_auto] md:gap-8 md:py-7">
                 <span className="hidden font-mono text-sm text-ink/35 md:block">{String(i + 1).padStart(2, "0")}</span>
                 <span className="flex items-center gap-4">

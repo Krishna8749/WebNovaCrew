@@ -65,7 +65,7 @@ export function HeroShell({ s, children }: { s: Service; children: React.ReactNo
     <header className="relative overflow-hidden border-b border-line pt-[72px]" style={{ background: `linear-gradient(180deg, #ffffff 0%, ${s.tint} 100%)` }}>
       <div className="sect relative">
         <div className="wrap pb-16 pt-8 sm:pt-10 lg:pb-20">
-          <Link href="/services">
+          <Link href="/services" asChild>
             <a className="group inline-flex items-center gap-2 text-[14px] font-semibold text-ink/55 transition-colors hover:text-ink">
               <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" /> All services
             </a>
@@ -81,7 +81,7 @@ export function HeroShell({ s, children }: { s: Service; children: React.ReactNo
 export function HeroActions({ s, secondary = "What we build", className = "" }: { s: Service; secondary?: string; className?: string }) {
   return (
     <div className={`flex flex-wrap items-center gap-3 ${className}`}>
-      <Link href="/contact">
+      <Link href="/contact" asChild>
         <a className="inline-flex h-[52px] items-center gap-2 rounded-full px-7 font-semibold text-white transition-[filter] hover:brightness-110" style={{ backgroundColor: s.accent }}>
           Start a project <ArrowUpRight className="h-4 w-4" />
         </a>

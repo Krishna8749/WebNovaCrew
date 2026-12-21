@@ -36,7 +36,7 @@ export function WebsitesWeBuild() {
               <li key={t.title} className={`pop p-5 ${i % 3 === 0 ? "" : "pop-coral"}`}>
                 <h3 className="font-display !text-[19px] !font-semibold !leading-snug tracking-[-0.01em] text-ink">
                   {t.href ? (
-                    <Link href={t.href}>
+                    <Link href={t.href} asChild>
                       <a className="group inline-flex items-center gap-1.5 transition-colors hover:text-brand">
                         {t.title} <ArrowUpRight className="h-4 w-4 text-ink/35 transition-colors group-hover:text-brand" />
                       </a>

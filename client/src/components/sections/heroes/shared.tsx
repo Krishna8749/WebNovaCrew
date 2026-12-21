@@ -31,13 +31,13 @@ export function HeroButtons({ dark = false }: { dark?: boolean }) {
     : "border border-line bg-white text-ink hover:border-ink/30";
   return (
     <div className="flex flex-col gap-3 sm:flex-row">
-      <Link href="/contact">
+      <Link href="/contact" asChild>
         <a className={`group inline-flex items-center justify-center gap-2 h-[52px] rounded-full px-7 font-semibold transition-colors ${primary}`}>
           Start a project
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </a>
       </Link>
-      <Link href="/portfolio">
+      <Link href="/portfolio" asChild>
         <a className={`inline-flex items-center justify-center gap-2 h-[52px] rounded-full px-7 font-semibold transition-colors ${secondary}`}>
           See our work
         </a>

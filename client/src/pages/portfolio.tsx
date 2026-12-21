@@ -39,7 +39,7 @@ function HomeScreen() {
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 transition={{ type: "spring", stiffness: 320, damping: 22, delay: 0.35 + i * 0.08 }}
               >
-                <Link href={`/portfolio/${a.slug}`}>
+                <Link href={`/portfolio/${a.slug}`} asChild>
                   <a className="group flex flex-col items-center gap-1.5">
                     <img src={a.icon} alt="" className="h-[60px] w-[60px] rounded-[16px] ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-105" />
                     <span className="w-full truncate text-center text-[11px] font-medium text-ink/80">{a.name.replace("LazzyBuy ", "")}</span>
@@ -120,7 +120,7 @@ function AppCard({ app, index }: { app: ShippedApp; index: number }) {
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.55, delay: (index % 3) * 0.08, ease }}
     >
-      <Link href={`/portfolio/${app.slug}`}>
+      <Link href={`/portfolio/${app.slug}`} asChild>
         <a className="group flex h-full flex-col overflow-hidden rounded-[28px] bg-white ring-1 ring-line transition-[box-shadow] duration-500 hover:ring-[color-mix(in_srgb,var(--a)_35%,transparent)]" style={{ "--a": app.accent } as React.CSSProperties}>
           {/* Stage */}
           <span className="relative flex aspect-[5/4] items-center justify-center overflow-hidden" style={{ backgroundColor: app.tint }}>
@@ -185,7 +185,7 @@ function Platform() {
               const Icon = role.icon;
               return (
                 <li key={app.slug}>
-                  <Link href={`/portfolio/${app.slug}`}>
+                  <Link href={`/portfolio/${app.slug}`} asChild>
                     <a className="group flex h-full flex-col items-center rounded-[28px] bg-white p-8 text-center ring-1 ring-line transition-[box-shadow] hover:ring-[#1a7a4a]/35">
                       <span className="font-mono text-[12px] font-semibold text-[#1a7a4a]">Step {i + 1}</span>
                       <img src={app.icon} alt={`${app.name} app icon`} className="mt-4 h-24 w-24 rounded-[24px] ring-4 ring-[#eef3fe] transition-transform duration-500 group-hover:-translate-y-1" />

@@ -119,7 +119,7 @@ export default function About() {
             text={
               <>
                 Learn more about our company, team, and how we work with clients. Can't find yours?{" "}
-                <Link href="/contact"><a className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">Talk to us</a></Link>.
+                <Link href="/contact" asChild><a className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">Talk to us</a></Link>.
               </>
             }
           />

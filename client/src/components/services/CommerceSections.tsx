@@ -37,7 +37,7 @@ export function CommerceHero({ s }: { s: Service }) {
         <ol className="relative z-10 mx-auto -mt-12 grid max-w-[1040px] gap-3 px-3 sm:-mt-16 sm:grid-cols-3 sm:px-6" style={{ "--c": s.accent } as React.CSSProperties}>
           {LAZZYBUY_PLATFORM.map((a, i) => (
             <motion.li key={a.slug} className="relative" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 + i * 0.12, ease }}>
-              <Link href={`/portfolio/${a.slug}`}>
+              <Link href={`/portfolio/${a.slug}`} asChild>
                 <a className="group block h-full rounded-[22px] bg-white p-5 shadow-[0_30px_60px_-40px_rgba(22,24,29,0.5)] ring-1 ring-line transition-[box-shadow] duration-300 hover:ring-[var(--c)]">
                   <span className="flex items-center gap-2.5 text-[13.5px] font-semibold text-ink/50">
                     <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[var(--c)] text-[12.5px] text-white">{i + 1}</span>

@@ -378,7 +378,7 @@ export function ProcessTimeline() {
           </AnimatePresence>
         </div>
 
-        <Link href="/contact">
+        <Link href="/contact" asChild>
           <a className="group mt-6 inline-flex items-center gap-2 text-[15px] font-semibold text-brand">
             Book a discovery call
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

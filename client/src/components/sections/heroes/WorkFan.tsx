@@ -70,7 +70,7 @@ export function WorkFan({ items }: { items: WorkItem[] }) {
                 }}
                 transition={{ duration: 0.5, ease }}
               >
-                <Link href={it.href}>
+                <Link href={it.href} asChild>
                   <a
                     className={`block h-[118px] w-[88px] overflow-hidden rounded-2xl border shadow-[0_18px_36px_-16px_rgba(22,26,43,0.35)] transition-colors sm:h-[144px] sm:w-[112px] ${
                       isActive ? "border-brand" : "border-white"
@@ -110,7 +110,7 @@ export function WorkFan({ items }: { items: WorkItem[] }) {
       </div>
 
       {/* Right: link */}
-      <Link href="/portfolio">
+      <Link href="/portfolio" asChild>
         <a className="group inline-flex items-center gap-2 font-semibold text-ink">
           See all work
           <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line bg-white transition-colors group-hover:border-brand group-hover:bg-brand group-hover:text-white">

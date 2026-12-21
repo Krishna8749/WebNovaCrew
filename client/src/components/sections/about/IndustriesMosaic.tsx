@@ -27,7 +27,7 @@ export function IndustriesMosaic() {
           title="Industries We Serve"
           center
           aside={
-            <Link href="/#industries">
+            <Link href="/#industries" asChild>
               <a className="group inline-flex items-center gap-2 font-semibold text-ink transition-colors hover:text-brand">
                 See what we build for each <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>

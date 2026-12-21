@@ -36,7 +36,7 @@ function Included({ s }: { s: Service }) {
             <p className="!text-[15px] font-medium text-ink/55">Before we start</p>
             <p className="mt-1.5 font-display !text-[clamp(2.2rem,3.6vw,3rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[var(--c)]">A written quote</p>
             <p className="mt-4 max-w-[22rem] !text-[15px] leading-relaxed text-ink/60">After a short discovery call you get the scope, the timeline and the cost in writing, with no hidden charges.</p>
-            <Link href="/contact">
+            <Link href="/contact" asChild>
               <a className="group mt-7 inline-flex h-12 items-center gap-4 rounded-full bg-[var(--c)] pl-6 pr-1.5 font-semibold text-white">
                 Get a quote
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white text-[var(--c)] transition-transform group-hover:rotate-45"><ArrowUpRight className="h-4 w-4" /></span>
@@ -154,12 +154,12 @@ function Proof() {
       <div className="wrap">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <h2 className="t-h2">Apps we've shipped</h2>
-          <Link href="/portfolio"><a className="group inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">See the portfolio <ArrowUpRight className="h-4 w-4" /></a></Link>
+          <Link href="/portfolio" asChild><a className="group inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">See the portfolio <ArrowUpRight className="h-4 w-4" /></a></Link>
         </div>
         <ol className="mt-10 grid grid-cols-1 gap-x-14 border-t border-ink/15 md:grid-cols-2">
           {APPS.map((a, i) => (
             <motion.li key={a.slug} {...reveal(i % 2)} className="min-w-0 border-b border-line">
-              <Link href={`/portfolio/${a.slug}`}>
+              <Link href={`/portfolio/${a.slug}`} asChild>
                 <a className="m-icon group flex items-center gap-4 py-5 sm:gap-5">
                   <span className="w-6 shrink-0 font-display text-[22px] font-semibold text-ink/30 transition-colors duration-300 group-hover:text-[var(--c)]" aria-hidden="true">{i + 1}</span>
                   <img src={a.icon} alt="" width={72} height={72} className="m-jiggle h-16 w-16 shrink-0 rounded-[24%] ring-1 ring-black/5 sm:h-[72px] sm:w-[72px]" loading="lazy" />
@@ -227,7 +227,7 @@ function Others({ s }: { s: Service }) {
         <ul className="mt-7 font-display text-[clamp(1.8rem,4.4vw,3.8rem)] font-semibold leading-[1.25] tracking-[-0.04em] text-ink">
           {others.map((o, i) => (
             <li key={o.slug} className="inline">
-              <Link href={`/services/${o.slug}`}>
+              <Link href={`/services/${o.slug}`} asChild>
                 <a className="group transition-colors duration-300 hover:text-[var(--c)]">
                   {/* The photo stays on the same line as the first word of its name */}
                   <span className="whitespace-nowrap">

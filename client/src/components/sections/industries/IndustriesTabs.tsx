@@ -169,7 +169,7 @@ export function IndustriesTabs() {
                 </motion.li>
               ))}
             </ul>
-            <Link href="/contact">
+            <Link href="/contact" asChild>
               <a className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-ink transition-colors hover:text-brand">
                 Plan your {ind.name.toLowerCase()} project
                 <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white">

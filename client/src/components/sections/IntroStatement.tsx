@@ -78,7 +78,7 @@ export function IntroStatement() {
             ))}
           </span>
         </p>
-        <Link href="/about">
+        <Link href="/about" asChild>
           <a className="group mt-10 inline-flex items-center gap-2 font-semibold text-ink">
             More about us
             <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink transition-colors group-hover:border-brand group-hover:bg-brand group-hover:text-white">
