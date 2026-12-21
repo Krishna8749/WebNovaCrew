@@ -23,9 +23,11 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [location] = useLocation();
+  // Compare without a trailing slash, so /blog/ lights up "Blog" like /blog does.
+  const path = location.replace(/\/+$/, "") || "/";
   // Location pages open on a dark navy hero, where the dark logo is unreadable on
   // a transparent header, so those routes start with the solid header.
-  const solidHeader = location.startsWith("/locations");
+  const solidHeader = path.startsWith("/locations");
   const [hovered, setHovered] = useState<string | null>(null);
 
   useEffect(() => {
@@ -65,7 +67,7 @@ export function Navbar() {
                 onMouseLeave={() => setHovered(null)}
               >
                 {navLinks.map((link) => {
-                  const active = location === link.href;
+                  const active = path === link.href;
                   const lit = hovered ? hovered === link.href : active;
                   return (
                     <Link key={link.name} href={link.href} asChild>
@@ -146,7 +148,7 @@ export function Navbar() {
             <div className="panel flex flex-1 flex-col px-6 py-6">
               <nav className="flex flex-col">
                 {navLinks.map((link, i) => {
-                  const active = location === link.href;
+                  const active = path === link.href;
                   return (
                     <motion.div
                       key={link.name}
