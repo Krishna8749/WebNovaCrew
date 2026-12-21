@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { ImageSlot } from "@/components/ui/ImageSlot";
+import { variantSet } from "@/lib/images";
 import { INDUSTRIES } from "./data";
 
 const AUTO_MS = 4500;
@@ -84,7 +85,7 @@ export function IndustriesTabs() {
             transition={{ opacity: { duration: 0.5 }, scale: { duration: AUTO_MS / 1000 + 1, ease: "easeOut" } }}
           >
             <div className="transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/show:scale-[1.04]">
-              <ImageSlot src={ind.image} fallback={ind.demo} size="1400 × 900" className="aspect-[4/5] w-full sm:aspect-[16/8]" />
+              <ImageSlot src={ind.image} srcSet={variantSet(ind.image, [480, 800])} sizes="(min-width: 640px) 60vw, 92vw" fallback={ind.demo} size="1400 × 900" className="aspect-[4/5] w-full sm:aspect-[16/8]" />
             </div>
           </motion.div>
         </AnimatePresence>

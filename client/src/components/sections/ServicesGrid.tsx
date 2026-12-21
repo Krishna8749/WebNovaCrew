@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { ImageSlot } from "@/components/ui/ImageSlot";
+import { variantSet } from "@/lib/images";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -93,6 +94,8 @@ function ServiceCard({ s, big, i }: { s: (typeof SERVICES)[number]; big: boolean
           <div className="relative mt-auto overflow-hidden rounded-[18px]">
             <ImageSlot
               src={s.img}
+              srcSet={variantSet(s.img, [480, 800])}
+              sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 92vw"
               fallback={s.demo}
               size={big ? "1200 × 750" : "900 × 680"}
               className={`w-full transition-transform duration-700 group-hover:scale-[1.05] ${big ? "aspect-[16/10]" : "aspect-[4/3]"}`}

@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { ArrowUpRight } from "lucide-react";
 import { ImageSlot } from "@/components/ui/ImageSlot";
+import { variantSet } from "@/lib/images";
 import { Squiggle } from "@/components/services/shared";
 
 /*
@@ -21,7 +22,7 @@ export function WebsitesWeBuild() {
         <div className="relative mr-4 sm:mr-5">
           <span className="absolute inset-0 translate-x-4 translate-y-4 rounded-[30px] bg-signal sm:translate-x-5 sm:translate-y-5" aria-hidden="true" />
           <div className="relative rounded-[30px] border-[1.5px] border-signal bg-white p-2">
-            <ImageSlot src="/images/home/websites-we-build.webp" size="1200 × 960 px" className="aspect-[5/4] w-full rounded-[22px]" />
+            <ImageSlot src="/images/home/websites-we-build.webp" srcSet={variantSet("/images/home/websites-we-build.webp", [480, 800])} sizes="(min-width: 1024px) 50vw, 92vw" size="1200 × 960 px" className="aspect-[5/4] w-full rounded-[22px]" />
           </div>
         </div>
 

@@ -12,12 +12,22 @@ export function ImageSlot({
   className = "",
   compact = false,
   fallback,
+  srcSet,
+  sizes,
+  width,
+  height,
+  loading = "lazy",
 }: {
   src: string;
   size: string;
   className?: string;
   compact?: boolean;
   fallback?: string;
+  srcSet?: string;
+  sizes?: string;
+  width?: number;
+  height?: number;
+  loading?: "lazy" | "eager";
 }) {
   // 0 = try src, 1 = try fallback, 2 = show placeholder
   const [attempt, setAttempt] = useState(0);
@@ -45,6 +55,11 @@ export function ImageSlot({
     <img
       key={attempt}
       src={attempt === 0 ? src : fallback}
+      srcSet={attempt === 0 ? srcSet : undefined}
+      sizes={attempt === 0 ? sizes : undefined}
+      width={width}
+      height={height}
+      loading={loading}
       alt=""
       decoding="async"
       onError={() => setAttempt((a) => a + 1)}
