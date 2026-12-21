@@ -253,14 +253,14 @@ export default function AppDevelopmentBangalore() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Bangalore", url: "https://webnovacrew.com/locations/app-development-bangalore" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Bangalore", url: "https://www.webnovacrew.com/locations/app-development-bangalore" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Bangalore"
         serviceDescription="Professional mobile app development for Bangalore startups and enterprises. Android, iOS, Flutter, React Native apps with AI integration."
-        serviceUrl="https://webnovacrew.com/locations/app-development-bangalore"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-bangalore"
       />
       
       <Navbar />

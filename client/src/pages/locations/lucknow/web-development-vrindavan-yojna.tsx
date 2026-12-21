@@ -44,8 +44,8 @@ export default function WebDevelopmentVrindavanYojna() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Vrindavan Yojna, Lucknow | Web Nova Crew" description="Top web development company in Vrindavan Yojna, Lucknow. Real estate websites, startup solutions, business platforms. Developing area specialist." keywords="web development company in Vrindavan Yojna, app developer in Vrindavan Yojna Lucknow, digital marketing agency Vrindavan Yojna, real estate website developer Vrindavan Yojna, startup app developer Vrindavan Yojna" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Vrindavan Yojna", url: "https://webnovacrew.com/locations/web-development-vrindavan-yojna" }]} />
-      <ServiceSchema serviceName="Web Development in Vrindavan Yojna" serviceDescription="Professional web and app development services in Vrindavan Yojna, Lucknow. Real estate platforms, startup solutions, business websites, and education apps." serviceUrl="https://webnovacrew.com/locations/web-development-vrindavan-yojna" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Vrindavan Yojna", url: "https://www.webnovacrew.com/locations/web-development-vrindavan-yojna" }]} />
+      <ServiceSchema serviceName="Web Development in Vrindavan Yojna" serviceDescription="Professional web and app development services in Vrindavan Yojna, Lucknow. Real estate platforms, startup solutions, business websites, and education apps." serviceUrl="https://www.webnovacrew.com/locations/web-development-vrindavan-yojna" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

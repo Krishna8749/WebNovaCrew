@@ -87,9 +87,9 @@ export default function PortfolioApp() {
     <div className="min-h-screen bg-paper font-sans text-ink">
       <SEO title={`${app.name} - ${app.category} App`} description={app.desc} keywords={`${app.name}, ${app.category} app, android app, app development lucknow`} />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Portfolio", url: "https://webnovacrew.com/portfolio" },
-        { name: app.name, url: `https://webnovacrew.com/portfolio/${app.slug}` },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Portfolio", url: "https://www.webnovacrew.com/portfolio" },
+        { name: app.name, url: `https://www.webnovacrew.com/portfolio/${app.slug}` },
       ]} />
 
       <Navbar />
@@ -201,8 +201,8 @@ export default function PortfolioApp() {
                         <img src={p.icon} alt="" className="h-14 w-14 shrink-0 rounded-[16px] ring-1 ring-black/5" />
                         <span className="min-w-0">
                           <span className="block font-mono text-[11px] font-semibold text-[#1a7a4a]">Step {i + 1}{current ? " · You're here" : ""}</span>
-                          <span className="block truncate font-semibold text-ink">{p.name}</span>
-                          <span className="block truncate text-[13px] text-ink/50">{p.tagline}</span>
+                          <span className="block font-semibold leading-snug text-ink">{p.name}</span>
+                          <span className="mt-0.5 block text-[13px] leading-snug text-ink/60">{p.tagline}</span>
                         </span>
                       </a>
                     </Link>

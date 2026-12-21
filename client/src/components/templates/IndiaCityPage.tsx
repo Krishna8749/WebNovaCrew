@@ -66,14 +66,14 @@ export function IndiaCityPage({ city }: IndiaCityPageProps) {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: `${city.name}`, url: `https://webnovacrew.com/locations/app-development-${city.slug}` }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: `${city.name}`, url: `https://www.webnovacrew.com/locations/app-development-${city.slug}` }
       ]} />
       <ServiceSchema 
         serviceName={`App Development in ${city.name}`}
         serviceDescription={`Professional mobile app development services in ${city.name}, ${city.state}. Custom Android, iOS, and cross-platform apps for local businesses.`}
-        serviceUrl={`https://webnovacrew.com/locations/app-development-${city.slug}`}
+        serviceUrl={`https://www.webnovacrew.com/locations/app-development-${city.slug}`}
       />
       
       <Navbar />

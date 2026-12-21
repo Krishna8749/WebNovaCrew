@@ -251,14 +251,14 @@ export default function AppDevelopmentPune() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Pune", url: "https://webnovacrew.com/locations/app-development-pune" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Pune", url: "https://www.webnovacrew.com/locations/app-development-pune" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Pune"
         serviceDescription="Professional mobile app development for Pune businesses. Android, iOS, Flutter apps for IT, EdTech, startup sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-pune"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-pune"
       />
       
       <Navbar />

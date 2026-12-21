@@ -144,8 +144,8 @@ export default function Blog() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Blog", url: "https://webnovacrew.com/blog" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Blog", url: "https://www.webnovacrew.com/blog" },
       ]} />
 
       <Navbar />

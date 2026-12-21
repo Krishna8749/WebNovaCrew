@@ -64,7 +64,7 @@ export default function Home() {
         keywords="website development company in Lucknow, web design company Lucknow, app development company Lucknow, AI agent development, AI chatbot development, SEO company Lucknow, website development Kuwait"
       />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }]} />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }]} />
       <FAQSchema faqs={faqs} />
 
       <Navbar />

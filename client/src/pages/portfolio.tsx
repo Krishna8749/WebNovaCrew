@@ -218,8 +218,8 @@ export default function Portfolio() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Portfolio", url: "https://webnovacrew.com/portfolio" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Portfolio", url: "https://www.webnovacrew.com/portfolio" },
       ]} />
 
       <Navbar />

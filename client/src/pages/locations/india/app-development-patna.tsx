@@ -241,8 +241,8 @@ export default function AppDevelopmentPatna() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Patna | Mobile App Developers Bihar | Web Nova Crew" description="Top app development company in Patna. Android, iOS, Flutter apps for education, businesses in Boring Road, Kankarbagh." keywords="app development Patna, mobile app developers Patna, Bihar app development, education app Patna" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Patna", url: "https://webnovacrew.com/locations/app-development-patna" }]} />
-      <ServiceSchema serviceName="App Development in Patna" serviceDescription="Professional mobile app development for Patna businesses." serviceUrl="https://webnovacrew.com/locations/app-development-patna" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Patna", url: "https://www.webnovacrew.com/locations/app-development-patna" }]} />
+      <ServiceSchema serviceName="App Development in Patna" serviceDescription="Professional mobile app development for Patna businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-patna" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

@@ -69,8 +69,8 @@ export default function AppDevelopmentMirqab() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Mirqab | Enterprise Apps Kuwait | Web Nova Crew" description="Top app development company in Mirqab, Kuwait. Enterprise, government, corporate apps. KNET integration. Call +91 98723 64476." keywords="app development Mirqab, enterprise app Kuwait, government app Kuwait, corporate app Kuwait" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Mirqab", url: "https://webnovacrew.com/locations/app-development-mirqab" }]} />
-      <ServiceSchema serviceName="App Development in Mirqab" serviceDescription="Professional enterprise app development in Mirqab, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-mirqab" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Mirqab", url: "https://www.webnovacrew.com/locations/app-development-mirqab" }]} />
+      <ServiceSchema serviceName="App Development in Mirqab" serviceDescription="Professional enterprise app development in Mirqab, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-mirqab" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

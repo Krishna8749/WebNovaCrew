@@ -1,4 +1,6 @@
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import { useLocation } from "wouter";
 
 /** India mobile 9872364476 → wa.me E.164 */
 const WHATSAPP_HREF = "https://wa.me/919872364476";
@@ -17,16 +19,33 @@ function WhatsAppIcon({ className }: { className?: string }) {
 }
 
 export function WhatsAppFloat() {
+  // It is fixed, so on a phone it used to sit on top of the hero copy. Keep it
+  // off the first screen and let it arrive once the visitor starts reading.
+  const [location] = useLocation();
+  const [isVisible, setIsVisible] = useState(false);
+  // Do not float a chat button over a form the visitor is filling in.
+  const onFormPage = location.startsWith("/contact") || location.startsWith("/tools/");
+
+  useEffect(() => {
+    const onScroll = () => setIsVisible(!onFormPage && window.scrollY > 320);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [onFormPage]);
+
   return (
     <motion.a
       href={WHATSAPP_HREF}
       target="_blank"
       rel="noopener noreferrer"
-      initial={{ scale: 0 }}
-      animate={{ scale: 1 }}
+      initial={{ scale: 0, opacity: 0 }}
+      animate={isVisible ? { scale: 1, opacity: 1 } : { scale: 0, opacity: 0 }}
       whileHover={{ scale: 1.08 }}
       whileTap={{ scale: 0.95 }}
-      className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_12px_28px_-10px_rgba(37,211,102,0.7)] ring-2 ring-white transition-colors hover:bg-[#1ebe5a]"
+      style={{ pointerEvents: isVisible ? "auto" : "none" }}
+      aria-hidden={!isVisible}
+      tabIndex={isVisible ? 0 : -1}
+      className="fixed bottom-4 right-3 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_12px_28px_-10px_rgba(37,211,102,0.7)] ring-2 ring-white transition-colors hover:bg-[#1ebe5a] sm:bottom-6 sm:right-6 sm:h-14 sm:w-14"
       aria-label="Chat on WhatsApp"
     >
       <WhatsAppIcon className="h-7 w-7" />

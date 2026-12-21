@@ -45,14 +45,14 @@ export default function AppDevelopmentDelhi() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "App Development Delhi", url: "https://webnovacrew.com/locations/app-development-delhi" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "App Development Delhi", url: "https://www.webnovacrew.com/locations/app-development-delhi" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Delhi NCR"
         serviceDescription="Professional app development services in Delhi NCR. Android, iOS, Flutter apps for startups and enterprises."
-        serviceUrl="https://webnovacrew.com/locations/app-development-delhi"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-delhi"
       />
       
       <Navbar />

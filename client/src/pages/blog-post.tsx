@@ -146,7 +146,7 @@ function Toc({ items }: { items: { text: string; id: string }[] }) {
 
 function Share({ post }: { post: Post }) {
   const [copied, setCopied] = useState(false);
-  const url = `https://webnovacrew.com/blog/${post.slug}`;
+  const url = `https://www.webnovacrew.com/blog/${post.slug}`;
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(url);
@@ -287,9 +287,9 @@ export default function BlogPost() {
     <div className="min-h-screen bg-paper font-sans text-ink">
       <SEO title={post.title} description={post.excerpt} keywords={post.tags.join(", ")} />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Blog", url: "https://webnovacrew.com/blog" },
-        { name: post.title, url: `https://webnovacrew.com/blog/${post.slug}` },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Blog", url: "https://www.webnovacrew.com/blog" },
+        { name: post.title, url: `https://www.webnovacrew.com/blog/${post.slug}` },
       ]} />
 
       {/* Reading progress */}

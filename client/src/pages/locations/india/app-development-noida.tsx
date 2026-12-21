@@ -241,8 +241,8 @@ export default function AppDevelopmentNoida() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Noida | Mobile App Developers NCR | Web Nova Crew" description="Top app development company in Noida. Android, iOS, Flutter apps for IT companies, startups in Sector 62, 63." keywords="app development Noida, mobile app developers Noida, Sector 62 app development, NCR app developers" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Noida", url: "https://webnovacrew.com/locations/app-development-noida" }]} />
-      <ServiceSchema serviceName="App Development in Noida" serviceDescription="Professional mobile app development for Noida businesses." serviceUrl="https://webnovacrew.com/locations/app-development-noida" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Noida", url: "https://www.webnovacrew.com/locations/app-development-noida" }]} />
+      <ServiceSchema serviceName="App Development in Noida" serviceDescription="Professional mobile app development for Noida businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-noida" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

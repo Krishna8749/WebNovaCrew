@@ -241,8 +241,8 @@ export default function AppDevelopmentKochi() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Kochi | Mobile App Developers Kerala | Web Nova Crew" description="Top app development company in Kochi. Android, iOS, Flutter apps for Infopark, tourism in Kakkanad, Marine Drive." keywords="app development Kochi, mobile app developers Kerala, Infopark app development, tourism app Kochi" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kochi", url: "https://webnovacrew.com/locations/app-development-kochi" }]} />
-      <ServiceSchema serviceName="App Development in Kochi" serviceDescription="Professional mobile app development for Kochi businesses." serviceUrl="https://webnovacrew.com/locations/app-development-kochi" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kochi", url: "https://www.webnovacrew.com/locations/app-development-kochi" }]} />
+      <ServiceSchema serviceName="App Development in Kochi" serviceDescription="Professional mobile app development for Kochi businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-kochi" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

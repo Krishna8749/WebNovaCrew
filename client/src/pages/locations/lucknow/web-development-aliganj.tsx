@@ -48,8 +48,8 @@ export default function WebDevelopmentAliganj() {
         keywords="web development company in Aliganj, app developer in Aliganj Lucknow, digital marketing agency Aliganj, affordable website developer Aliganj, IT company Aliganj Lucknow, coaching app developer Aliganj"
       />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Aliganj", url: "https://webnovacrew.com/locations/web-development-aliganj" }]} />
-      <ServiceSchema serviceName="Web Development in Aliganj" serviceDescription="Affordable web and app development services in Aliganj, Lucknow. Education apps, clinic websites, government portals, and budget-friendly digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-aliganj" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Aliganj", url: "https://www.webnovacrew.com/locations/web-development-aliganj" }]} />
+      <ServiceSchema serviceName="Web Development in Aliganj" serviceDescription="Affordable web and app development services in Aliganj, Lucknow. Education apps, clinic websites, government portals, and budget-friendly digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-aliganj" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

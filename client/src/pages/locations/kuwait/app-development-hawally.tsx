@@ -122,8 +122,8 @@ export default function AppDevelopmentHawally() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Hawally | Mobile App Developers Kuwait | Retail Apps | Web Nova Crew" description="Top app development company in Hawally, Kuwait. Retail, restaurant, service apps with KNET integration. Arabic-English bilingual. 40% cheaper. Call +91 98723 64476." keywords="app development Hawally, mobile app developers Hawally Kuwait, retail app Hawally, restaurant app Kuwait, KNET integration, Arabic app development" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Hawally", url: "https://webnovacrew.com/locations/app-development-hawally" }]} />
-      <ServiceSchema serviceName="App Development in Hawally" serviceDescription="Professional mobile app development in Hawally, Kuwait. Retail, restaurant, and service apps with KNET integration." serviceUrl="https://webnovacrew.com/locations/app-development-hawally" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Hawally", url: "https://www.webnovacrew.com/locations/app-development-hawally" }]} />
+      <ServiceSchema serviceName="App Development in Hawally" serviceDescription="Professional mobile app development in Hawally, Kuwait. Retail, restaurant, and service apps with KNET integration." serviceUrl="https://www.webnovacrew.com/locations/app-development-hawally" />
       
       <Navbar />
 

@@ -44,8 +44,8 @@ export default function WebDevelopmentMahanagar() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Premium Web Development in Mahanagar, Lucknow | Web Nova Crew" description="Premium web development company in Mahanagar, Lucknow. High-end websites, boutique e-commerce, wellness apps. Upscale business specialist." keywords="web development company in Mahanagar, app developer in Mahanagar Lucknow, digital marketing agency Mahanagar, premium website developer Mahanagar, boutique website Mahanagar" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Mahanagar", url: "https://webnovacrew.com/locations/web-development-mahanagar" }]} />
-      <ServiceSchema serviceName="Web Development in Mahanagar" serviceDescription="Premium web and app development services in Mahanagar, Lucknow. High-end websites, boutique e-commerce platforms, wellness booking apps, and sophisticated digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-mahanagar" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Mahanagar", url: "https://www.webnovacrew.com/locations/web-development-mahanagar" }]} />
+      <ServiceSchema serviceName="Web Development in Mahanagar" serviceDescription="Premium web and app development services in Mahanagar, Lucknow. High-end websites, boutique e-commerce platforms, wellness booking apps, and sophisticated digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-mahanagar" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

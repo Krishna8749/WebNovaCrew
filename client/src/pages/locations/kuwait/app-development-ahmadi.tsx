@@ -118,8 +118,8 @@ export default function AppDevelopmentAhmadi() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Ahmadi | Oil & Gas Apps Kuwait | Industrial Apps | Web Nova Crew" description="Top app development company in Ahmadi, Kuwait. Oil & gas, industrial, contractor apps for KOC, KNPC. HSE tracking, IoT integration. Call +91 98723 64476." keywords="app development Ahmadi, oil gas app Kuwait, industrial app Ahmadi, KOC app, KNPC app, HSE app Kuwait, contractor management app" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Ahmadi", url: "https://webnovacrew.com/locations/app-development-ahmadi" }]} />
-      <ServiceSchema serviceName="App Development in Ahmadi" serviceDescription="Professional mobile app development in Ahmadi, Kuwait. Oil & gas, industrial, contractor apps." serviceUrl="https://webnovacrew.com/locations/app-development-ahmadi" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Ahmadi", url: "https://www.webnovacrew.com/locations/app-development-ahmadi" }]} />
+      <ServiceSchema serviceName="App Development in Ahmadi" serviceDescription="Professional mobile app development in Ahmadi, Kuwait. Oil & gas, industrial, contractor apps." serviceUrl="https://www.webnovacrew.com/locations/app-development-ahmadi" />
       
       <Navbar />
 

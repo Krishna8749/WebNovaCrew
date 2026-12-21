@@ -54,14 +54,14 @@ export default function AppDevelopmentLucknow() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "App Development Lucknow", url: "https://webnovacrew.com/locations/app-development-lucknow" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "App Development Lucknow", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Lucknow"
         serviceDescription="Professional app development services in Lucknow. Android, iOS, Flutter apps for local businesses with face-to-face support."
-        serviceUrl="https://webnovacrew.com/locations/app-development-lucknow"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-lucknow"
       />
       
       <Navbar />

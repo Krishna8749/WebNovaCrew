@@ -241,8 +241,8 @@ export default function AppDevelopmentGurgaon() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Gurgaon | Mobile App Developers Gurugram | Web Nova Crew" description="Top app development company in Gurgaon. Android, iOS, Flutter apps for MNCs, fintech in Cyber City, Golf Course Road." keywords="app development Gurgaon, mobile app developers Gurugram, Cyber City app development, fintech app Gurgaon" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Gurgaon", url: "https://webnovacrew.com/locations/app-development-gurgaon" }]} />
-      <ServiceSchema serviceName="App Development in Gurgaon" serviceDescription="Professional mobile app development for Gurgaon businesses and MNCs." serviceUrl="https://webnovacrew.com/locations/app-development-gurgaon" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Gurgaon", url: "https://www.webnovacrew.com/locations/app-development-gurgaon" }]} />
+      <ServiceSchema serviceName="App Development in Gurgaon" serviceDescription="Professional mobile app development for Gurgaon businesses and MNCs." serviceUrl="https://www.webnovacrew.com/locations/app-development-gurgaon" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

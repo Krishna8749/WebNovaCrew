@@ -253,14 +253,14 @@ export default function AppDevelopmentMumbai() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Mumbai", url: "https://webnovacrew.com/locations/app-development-mumbai" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Mumbai", url: "https://www.webnovacrew.com/locations/app-development-mumbai" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Mumbai"
         serviceDescription="Professional mobile app development for Mumbai businesses. Android, iOS, Flutter apps for fintech, e-commerce, entertainment, and enterprise sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-mumbai"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-mumbai"
       />
       
       <Navbar />

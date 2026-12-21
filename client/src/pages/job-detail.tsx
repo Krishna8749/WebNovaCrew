@@ -78,9 +78,9 @@ export default function JobDetail() {
         keywords={`${job.title} job, ${job.department} careers, web development jobs india, ${job.location}`}
       />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Careers", url: "https://webnovacrew.com/careers" },
-        { name: job.title, url: `https://webnovacrew.com/careers/${job.slug}` }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Careers", url: "https://www.webnovacrew.com/careers" },
+        { name: job.title, url: `https://www.webnovacrew.com/careers/${job.slug}` }
       ]} />
 
       <Navbar />

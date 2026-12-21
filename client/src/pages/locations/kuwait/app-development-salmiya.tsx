@@ -114,8 +114,8 @@ export default function AppDevelopmentSalmiya() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Salmiya | Mobile App Developers Kuwait | Shopping Apps | Web Nova Crew" description="Top app development company in Salmiya, Kuwait. Retail, restaurant, entertainment apps with KNET. Marina Mall area. 40% cheaper. Call +91 98723 64476." keywords="app development Salmiya, mobile app developers Salmiya Kuwait, retail app Salmiya, restaurant app Kuwait, Marina Mall app" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Salmiya", url: "https://webnovacrew.com/locations/app-development-salmiya" }]} />
-      <ServiceSchema serviceName="App Development in Salmiya" serviceDescription="Professional mobile app development in Salmiya, Kuwait. Retail, restaurant, entertainment apps." serviceUrl="https://webnovacrew.com/locations/app-development-salmiya" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Salmiya", url: "https://www.webnovacrew.com/locations/app-development-salmiya" }]} />
+      <ServiceSchema serviceName="App Development in Salmiya" serviceDescription="Professional mobile app development in Salmiya, Kuwait. Retail, restaurant, entertainment apps." serviceUrl="https://www.webnovacrew.com/locations/app-development-salmiya" />
       
       <Navbar />
 

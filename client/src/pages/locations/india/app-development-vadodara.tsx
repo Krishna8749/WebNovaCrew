@@ -241,8 +241,8 @@ export default function AppDevelopmentVadodara() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Vadodara | Mobile App Developers Baroda | Web Nova Crew" description="Top app development company in Vadodara. Android, iOS, Flutter apps for manufacturing, businesses in Alkapuri, Fatehgunj." keywords="app development Vadodara, mobile app developers Baroda, Gujarat app development, manufacturing app Vadodara" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Vadodara", url: "https://webnovacrew.com/locations/app-development-vadodara" }]} />
-      <ServiceSchema serviceName="App Development in Vadodara" serviceDescription="Professional mobile app development for Vadodara businesses." serviceUrl="https://webnovacrew.com/locations/app-development-vadodara" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Vadodara", url: "https://www.webnovacrew.com/locations/app-development-vadodara" }]} />
+      <ServiceSchema serviceName="App Development in Vadodara" serviceDescription="Professional mobile app development for Vadodara businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-vadodara" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

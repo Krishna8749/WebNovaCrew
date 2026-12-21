@@ -49,11 +49,11 @@ export default function WebDevelopmentIndiraNagar() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" },
-        { name: "Indira Nagar", url: "https://webnovacrew.com/locations/web-development-indira-nagar" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" },
+        { name: "Indira Nagar", url: "https://www.webnovacrew.com/locations/web-development-indira-nagar" }
       ]} />
-      <ServiceSchema serviceName="Web Development in Indira Nagar" serviceDescription="Professional web and app development services in Indira Nagar, Lucknow. Education platforms, healthcare apps, business websites, and digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-indira-nagar" />
+      <ServiceSchema serviceName="Web Development in Indira Nagar" serviceDescription="Professional web and app development services in Indira Nagar, Lucknow. Education platforms, healthcare apps, business websites, and digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-indira-nagar" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

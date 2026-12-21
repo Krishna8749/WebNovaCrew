@@ -70,11 +70,11 @@ export default function WebDevelopmentHazratganj() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" },
-        { name: "Hazratganj", url: "https://webnovacrew.com/locations/web-development-hazratganj" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" },
+        { name: "Hazratganj", url: "https://www.webnovacrew.com/locations/web-development-hazratganj" }
       ]} />
-      <ServiceSchema serviceName="Web Development in Hazratganj" serviceDescription="Premium web and app development services in Hazratganj, Lucknow. Luxury websites, e-commerce for jewelry and fashion, restaurant apps, and digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-hazratganj" />
+      <ServiceSchema serviceName="Web Development in Hazratganj" serviceDescription="Premium web and app development services in Hazratganj, Lucknow. Luxury websites, e-commerce for jewelry and fashion, restaurant apps, and digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-hazratganj" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

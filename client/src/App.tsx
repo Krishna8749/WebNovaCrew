@@ -25,6 +25,7 @@ import NotFound from "@/pages/not-found";
 
 // Lazy load secondary pages
 const Portfolio = lazy(() => import("@/pages/portfolio"));
+const AppCostCalculator = lazy(() => import("@/pages/app-cost-calculator"));
 const Blog = lazy(() => import("@/pages/blog"));
 const BlogPost = lazy(() => import("@/pages/blog-post"));
 const PortfolioApp = lazy(() => import("@/pages/portfolio-app"));
@@ -253,6 +254,7 @@ function Router() {
       <Route path="/locations/kuwait-real-estate-app-development" component={KuwaitRealEstateAppDevelopment} />
       <Route path="/locations/kuwait-logistics-app-development" component={KuwaitLogisticsAppDevelopment} />
 
+      <Route path="/tools/app-cost-calculator" component={AppCostCalculator} />
       <Route component={NotFound} />
     </Switch>
     </Suspense>

@@ -251,14 +251,14 @@ export default function AppDevelopmentAhmedabad() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Ahmedabad", url: "https://webnovacrew.com/locations/app-development-ahmedabad" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Ahmedabad", url: "https://www.webnovacrew.com/locations/app-development-ahmedabad" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Ahmedabad"
         serviceDescription="Professional mobile app development for Ahmedabad businesses. Android, iOS, Flutter apps for textile, diamond, pharma sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-ahmedabad"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-ahmedabad"
       />
       
       <Navbar />

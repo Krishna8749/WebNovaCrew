@@ -252,14 +252,14 @@ export default function AppDevelopmentHyderabad() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Hyderabad", url: "https://webnovacrew.com/locations/app-development-hyderabad" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Hyderabad", url: "https://www.webnovacrew.com/locations/app-development-hyderabad" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Hyderabad"
         serviceDescription="Professional mobile app development for Hyderabad businesses. Android, iOS, Flutter apps for IT, pharma, fintech, and enterprise sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-hyderabad"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-hyderabad"
       />
       
       <Navbar />

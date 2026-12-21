@@ -127,8 +127,8 @@ export default function AppDevelopmentRaipur() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Raipur | Mobile App Developers Chhattisgarh | Web Nova Crew" description="Top app development company in Raipur. Steel, mining, government apps for Shankar Nagar, Pandri, Naya Raipur. Most affordable in CG. Call +91 98723 64476." keywords="app development Raipur, mobile app developers Raipur, Chhattisgarh app development, steel app Raipur, mining app Raipur, government app Raipur" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Raipur", url: "https://webnovacrew.com/locations/app-development-raipur" }]} />
-      <ServiceSchema serviceName="App Development in Raipur" serviceDescription="Professional mobile app development in Raipur, Chhattisgarh. Steel, mining, government apps with IoT integration." serviceUrl="https://webnovacrew.com/locations/app-development-raipur" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Raipur", url: "https://www.webnovacrew.com/locations/app-development-raipur" }]} />
+      <ServiceSchema serviceName="App Development in Raipur" serviceDescription="Professional mobile app development in Raipur, Chhattisgarh. Steel, mining, government apps with IoT integration." serviceUrl="https://www.webnovacrew.com/locations/app-development-raipur" />
       
       <Navbar />
 

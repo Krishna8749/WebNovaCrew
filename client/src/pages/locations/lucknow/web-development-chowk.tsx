@@ -44,8 +44,8 @@ export default function WebDevelopmentChowk() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Chowk, Lucknow | Heritage Food & Culture | Web Nova Crew" description="Top web development company in Chowk, Lucknow. Heritage food apps, cultural tourism platforms, traditional retail websites. Old Lucknow specialist." keywords="web development company in Chowk, app developer in Chowk Lucknow, digital marketing agency Chowk, food app developer Chowk, heritage website Lucknow, old city website developer" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Chowk", url: "https://webnovacrew.com/locations/web-development-chowk" }]} />
-      <ServiceSchema serviceName="Web Development in Chowk" serviceDescription="Professional web and app development services in Chowk, Lucknow. Heritage food apps, cultural tourism platforms, traditional retail websites, and heritage brand marketing." serviceUrl="https://webnovacrew.com/locations/web-development-chowk" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Chowk", url: "https://www.webnovacrew.com/locations/web-development-chowk" }]} />
+      <ServiceSchema serviceName="Web Development in Chowk" serviceDescription="Professional web and app development services in Chowk, Lucknow. Heritage food apps, cultural tourism platforms, traditional retail websites, and heritage brand marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-chowk" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

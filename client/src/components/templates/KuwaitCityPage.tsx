@@ -79,14 +79,14 @@ export function KuwaitCityPage({ city }: KuwaitCityPageProps) {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Kuwait Locations", url: "https://webnovacrew.com/locations/kuwait" },
-        { name: `${city.name}`, url: `https://webnovacrew.com/locations/app-development-${city.slug}` }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Kuwait Locations", url: "https://www.webnovacrew.com/locations/kuwait" },
+        { name: `${city.name}`, url: `https://www.webnovacrew.com/locations/app-development-${city.slug}` }
       ]} />
       <ServiceSchema 
         serviceName={`App Development in ${city.name}, Kuwait`}
         serviceDescription={`Professional mobile app development services in ${city.name}, ${city.governorate}. Arabic + English apps with KNET integration for Kuwait businesses.`}
-        serviceUrl={`https://webnovacrew.com/locations/app-development-${city.slug}`}
+        serviceUrl={`https://www.webnovacrew.com/locations/app-development-${city.slug}`}
       />
       
       <Navbar />

@@ -28,8 +28,8 @@ export default function Contact() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Contact", url: "https://webnovacrew.com/contact" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Contact", url: "https://www.webnovacrew.com/contact" },
       ]} />
       <FAQSchema faqs={faqs} />
 

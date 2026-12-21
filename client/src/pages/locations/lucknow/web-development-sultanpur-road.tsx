@@ -44,8 +44,8 @@ export default function WebDevelopmentSultanpurRoad() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company on Sultanpur Road, Lucknow | Web Nova Crew" description="Top web development company on Sultanpur Road, Lucknow. Warehouse systems, real estate websites, logistics apps. Industrial corridor specialist." keywords="web development company Sultanpur Road, app developer Sultanpur Road Lucknow, digital marketing agency Sultanpur Road, warehouse system developer Sultanpur Road, logistics app Sultanpur Road" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Sultanpur Road", url: "https://webnovacrew.com/locations/web-development-sultanpur-road" }]} />
-      <ServiceSchema serviceName="Web Development on Sultanpur Road" serviceDescription="Professional web and app development services on Sultanpur Road, Lucknow. Warehouse management systems, real estate platforms, logistics apps, and industrial solutions." serviceUrl="https://webnovacrew.com/locations/web-development-sultanpur-road" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Sultanpur Road", url: "https://www.webnovacrew.com/locations/web-development-sultanpur-road" }]} />
+      <ServiceSchema serviceName="Web Development on Sultanpur Road" serviceDescription="Professional web and app development services on Sultanpur Road, Lucknow. Warehouse management systems, real estate platforms, logistics apps, and industrial solutions." serviceUrl="https://www.webnovacrew.com/locations/web-development-sultanpur-road" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

@@ -118,8 +118,8 @@ export default function AppDevelopmentFarwaniya() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Farwaniya | Mobile App Developers Kuwait | Web Nova Crew" description="Top app development company in Farwaniya, Kuwait. Retail, healthcare, community apps. Multilingual support. 40% cheaper. Call +91 98723 64476." keywords="app development Farwaniya, mobile app developers Farwaniya Kuwait, Khaitan app development, healthcare app Kuwait" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Farwaniya", url: "https://webnovacrew.com/locations/app-development-farwaniya" }]} />
-      <ServiceSchema serviceName="App Development in Farwaniya" serviceDescription="Professional mobile app development in Farwaniya, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-farwaniya" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Farwaniya", url: "https://www.webnovacrew.com/locations/app-development-farwaniya" }]} />
+      <ServiceSchema serviceName="App Development in Farwaniya" serviceDescription="Professional mobile app development in Farwaniya, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-farwaniya" />
       
       <Navbar />
 

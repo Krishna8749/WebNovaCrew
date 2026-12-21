@@ -44,8 +44,8 @@ export default function WebDevelopmentCharbagh() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Charbagh, Lucknow | Hotels & Transport | Web Nova Crew" description="Top web development company in Charbagh, Lucknow. Hotel booking platforms, transport apps, restaurant websites. Railway station area specialist." keywords="web development company in Charbagh, app developer in Charbagh Lucknow, digital marketing agency Charbagh, hotel website Charbagh, transport app Charbagh, website developer near Charbagh station" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Charbagh", url: "https://webnovacrew.com/locations/web-development-charbagh" }]} />
-      <ServiceSchema serviceName="Web Development in Charbagh" serviceDescription="Professional web and app development services in Charbagh, Lucknow. Hotel booking platforms, transport apps, restaurant websites, and transit-focused SEO." serviceUrl="https://webnovacrew.com/locations/web-development-charbagh" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Charbagh", url: "https://www.webnovacrew.com/locations/web-development-charbagh" }]} />
+      <ServiceSchema serviceName="Web Development in Charbagh" serviceDescription="Professional web and app development services in Charbagh, Lucknow. Hotel booking platforms, transport apps, restaurant websites, and transit-focused SEO." serviceUrl="https://www.webnovacrew.com/locations/web-development-charbagh" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

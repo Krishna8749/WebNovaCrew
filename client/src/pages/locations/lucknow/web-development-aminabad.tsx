@@ -44,8 +44,8 @@ export default function WebDevelopmentAminabad() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Aminabad, Lucknow | Heritage Markets | Web Nova Crew" description="Top web development company in Aminabad, Lucknow. Heritage e-commerce, wholesale platforms, traditional retail websites. Jewelry & textile specialist." keywords="web development company in Aminabad, app developer in Aminabad Lucknow, digital marketing agency Aminabad, jewelry e-commerce Aminabad, wholesale platform Aminabad, chikan website developer Lucknow" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Aminabad", url: "https://webnovacrew.com/locations/web-development-aminabad" }]} />
-      <ServiceSchema serviceName="Web Development in Aminabad" serviceDescription="Professional web and app development services in Aminabad, Lucknow. Heritage e-commerce, wholesale platforms, traditional retail websites, and digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-aminabad" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Aminabad", url: "https://www.webnovacrew.com/locations/web-development-aminabad" }]} />
+      <ServiceSchema serviceName="Web Development in Aminabad" serviceDescription="Professional web and app development services in Aminabad, Lucknow. Heritage e-commerce, wholesale platforms, traditional retail websites, and digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-aminabad" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

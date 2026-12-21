@@ -251,14 +251,14 @@ export default function AppDevelopmentJaipur() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Jaipur", url: "https://webnovacrew.com/locations/app-development-jaipur" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Jaipur", url: "https://www.webnovacrew.com/locations/app-development-jaipur" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Jaipur"
         serviceDescription="Professional mobile app development for Jaipur businesses. Android, iOS, Flutter apps for tourism, handicrafts, IT sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-jaipur"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-jaipur"
       />
       
       <Navbar />

@@ -112,8 +112,8 @@ export default function AppDevelopmentJahra() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Jahra | Mobile App Developers Kuwait | Agricultural Apps | Web Nova Crew" description="Top app development company in Jahra, Kuwait. Agricultural, retail, government apps. Arabic support. 40% cheaper. Call +91 98723 64476." keywords="app development Jahra, mobile app developers Jahra Kuwait, agricultural app Kuwait, farm app Kuwait" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Jahra", url: "https://webnovacrew.com/locations/app-development-jahra" }]} />
-      <ServiceSchema serviceName="App Development in Jahra" serviceDescription="Professional mobile app development in Jahra, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-jahra" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Jahra", url: "https://www.webnovacrew.com/locations/app-development-jahra" }]} />
+      <ServiceSchema serviceName="App Development in Jahra" serviceDescription="Professional mobile app development in Jahra, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-jahra" />
       
       <Navbar />
 

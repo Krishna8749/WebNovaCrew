@@ -42,8 +42,8 @@ export default function About() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "About Us", url: "https://webnovacrew.com/about" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "About Us", url: "https://www.webnovacrew.com/about" },
       ]} />
       <FAQSchema faqs={aboutFAQs} />
 

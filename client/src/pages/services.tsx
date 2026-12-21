@@ -261,10 +261,10 @@ export default function Services() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Services", url: "https://webnovacrew.com/services" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Services", url: "https://www.webnovacrew.com/services" },
       ]} />
-      <ServiceSchema serviceName="Web & App Development Services" serviceDescription="Web development, mobile app development, e-commerce, SEO, UI/UX design and backend services" serviceUrl="https://webnovacrew.com/services" />
+      <ServiceSchema serviceName="Web & App Development Services" serviceDescription="Web development, mobile app development, e-commerce, SEO, UI/UX design and backend services" serviceUrl="https://www.webnovacrew.com/services" />
       <FAQSchema faqs={SERVICES_FAQS} />
 
       <Navbar />

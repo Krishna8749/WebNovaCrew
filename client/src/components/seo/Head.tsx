@@ -92,8 +92,8 @@ export function SEO({
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "Web Nova Crew",
-      "url": "https://webnovacrew.com",
-      "logo": "https://webnovacrew.com/logo.png",
+      "url": "https://www.webnovacrew.com",
+      "logo": "https://www.webnovacrew.com/logo.png",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+91-98765-43210",

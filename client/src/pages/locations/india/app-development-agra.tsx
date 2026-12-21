@@ -189,15 +189,15 @@ export default function AppDevelopmentAgra() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "India", url: "https://webnovacrew.com/locations" },
-        { name: "Agra", url: "https://webnovacrew.com/locations/app-development-agra" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "India", url: "https://www.webnovacrew.com/locations" },
+        { name: "Agra", url: "https://www.webnovacrew.com/locations/app-development-agra" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Agra"
         serviceDescription="Professional mobile app development in Agra. Tourism apps, AR heritage tours, handicraft e-commerce, hotel booking apps. Multi-language support for international tourists."
-        serviceUrl="https://webnovacrew.com/locations/app-development-agra"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-agra"
       />
       
       <Navbar />

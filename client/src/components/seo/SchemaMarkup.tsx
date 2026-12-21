@@ -12,12 +12,12 @@ export function LocalBusinessSchema({ page }: LocalBusinessSchemaProps) {
     const localBusinessSchema = {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "@id": "https://webnovacrew.com/#organization",
+      "@id": "https://www.webnovacrew.com/#organization",
       "name": "Web Nova Crew",
       "alternateName": "WebNovaCrew",
-      "url": "https://webnovacrew.com",
-      "logo": "https://webnovacrew.com/logo.png",
-      "image": "https://webnovacrew.com/og-image.jpg",
+      "url": "https://www.webnovacrew.com",
+      "logo": "https://www.webnovacrew.com/logo.png",
+      "image": "https://www.webnovacrew.com/og-image.jpg",
       "description": "Web Nova Crew is India's #1 custom web development and mobile app development company. We specialize in React, Next.js, Flutter, SEO, and e-commerce solutions.",
       "telephone": "+91-98723-64476",
       "email": "info@webnovacrew.com",
@@ -140,14 +140,14 @@ export function WebPageSchema({ title, description, url }: WebPageSchemaProps) {
       "isPartOf": {
         "@type": "WebSite",
         "name": "Web Nova Crew",
-        "url": "https://webnovacrew.com"
+        "url": "https://www.webnovacrew.com"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Web Nova Crew",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://webnovacrew.com/logo.png"
+          "url": "https://www.webnovacrew.com/logo.png"
         }
       }
     };
@@ -222,7 +222,7 @@ export function ServiceSchema({ serviceName, serviceDescription, serviceUrl }: S
       "provider": {
         "@type": "Organization",
         "name": "Web Nova Crew",
-        "url": "https://webnovacrew.com"
+        "url": "https://www.webnovacrew.com"
       },
       "description": serviceDescription,
       "url": serviceUrl,
@@ -304,7 +304,7 @@ export function PersonSchema({ name, jobTitle, description, url }: PersonSchemaP
       "worksFor": {
         "@type": "Organization",
         "name": "Web Nova Crew",
-        "url": "https://webnovacrew.com"
+        "url": "https://www.webnovacrew.com"
       },
       "nationality": {
         "@type": "Country",
@@ -424,14 +424,14 @@ export function ArticleSchema({
       "author": {
         "@type": "Person",
         "name": authorName,
-        "url": "https://webnovacrew.com/team"
+        "url": "https://www.webnovacrew.com/team"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Web Nova Crew",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://webnovacrew.com/logo.png"
+          "url": "https://www.webnovacrew.com/logo.png"
         }
       },
       "image": {
@@ -500,14 +500,14 @@ export function BlogPostingSchema({
       "author": {
         "@type": "Person",
         "name": authorName,
-        "url": "https://webnovacrew.com/team"
+        "url": "https://www.webnovacrew.com/team"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Web Nova Crew",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://webnovacrew.com/logo.png"
+          "url": "https://www.webnovacrew.com/logo.png"
         }
       },
       "image": {

@@ -241,8 +241,8 @@ export default function AppDevelopmentBhopal() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Bhopal | Mobile App Developers MP | Web Nova Crew" description="Top app development company in Bhopal. Android, iOS, Flutter apps for government, businesses in MP Nagar, Arera Colony." keywords="app development Bhopal, mobile app developers Bhopal, MP app development, government app Bhopal" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Bhopal", url: "https://webnovacrew.com/locations/app-development-bhopal" }]} />
-      <ServiceSchema serviceName="App Development in Bhopal" serviceDescription="Professional mobile app development for Bhopal businesses." serviceUrl="https://webnovacrew.com/locations/app-development-bhopal" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Bhopal", url: "https://www.webnovacrew.com/locations/app-development-bhopal" }]} />
+      <ServiceSchema serviceName="App Development in Bhopal" serviceDescription="Professional mobile app development for Bhopal businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-bhopal" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

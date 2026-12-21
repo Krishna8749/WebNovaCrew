@@ -251,14 +251,14 @@ export default function AppDevelopmentKolkata() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Kolkata", url: "https://webnovacrew.com/locations/app-development-kolkata" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Kolkata", url: "https://www.webnovacrew.com/locations/app-development-kolkata" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Kolkata"
         serviceDescription="Professional mobile app development for Kolkata businesses. Android, iOS, Flutter apps for IT, FMCG, retail sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-kolkata"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-kolkata"
       />
       
       <Navbar />

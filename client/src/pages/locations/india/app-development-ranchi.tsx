@@ -241,8 +241,8 @@ export default function AppDevelopmentRanchi() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Ranchi | Mobile App Developers Jharkhand | Web Nova Crew" description="Top app development company in Ranchi. Android, iOS, Flutter apps for mining, businesses." keywords="app development Ranchi, mobile app developers Jharkhand, mining app Ranchi" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Ranchi", url: "https://webnovacrew.com/locations/app-development-ranchi" }]} />
-      <ServiceSchema serviceName="App Development in Ranchi" serviceDescription="Professional mobile app development for Ranchi businesses." serviceUrl="https://webnovacrew.com/locations/app-development-ranchi" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Ranchi", url: "https://www.webnovacrew.com/locations/app-development-ranchi" }]} />
+      <ServiceSchema serviceName="App Development in Ranchi" serviceDescription="Professional mobile app development for Ranchi businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-ranchi" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

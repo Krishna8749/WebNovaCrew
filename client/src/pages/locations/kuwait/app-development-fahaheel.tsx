@@ -89,8 +89,8 @@ export default function AppDevelopmentFahaheel() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Fahaheel | Mobile App Developers Kuwait | Al Kout Apps | Web Nova Crew" description="Top app development company in Fahaheel, Kuwait. Retail, restaurant apps for Al Kout area. KNET integration. 40% cheaper. Call +91 98723 64476." keywords="app development Fahaheel, mobile app developers Fahaheel Kuwait, Al Kout app, shopping app Kuwait" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Fahaheel", url: "https://webnovacrew.com/locations/app-development-fahaheel" }]} />
-      <ServiceSchema serviceName="App Development in Fahaheel" serviceDescription="Professional mobile app development in Fahaheel, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-fahaheel" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Fahaheel", url: "https://www.webnovacrew.com/locations/app-development-fahaheel" }]} />
+      <ServiceSchema serviceName="App Development in Fahaheel" serviceDescription="Professional mobile app development in Fahaheel, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-fahaheel" />
       
       <Navbar />
 

@@ -136,14 +136,14 @@ export default function WebDevelopmentGomtiNagar() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" },
-        { name: "Gomti Nagar", url: "https://webnovacrew.com/locations/web-development-gomti-nagar" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" },
+        { name: "Gomti Nagar", url: "https://www.webnovacrew.com/locations/web-development-gomti-nagar" }
       ]} />
       <ServiceSchema 
         serviceName="Web Development in Gomti Nagar"
         serviceDescription="Professional web and app development services in Gomti Nagar, Lucknow. Custom React, Next.js websites, Flutter apps, e-commerce, and digital marketing for local businesses."
-        serviceUrl="https://webnovacrew.com/locations/web-development-gomti-nagar"
+        serviceUrl="https://www.webnovacrew.com/locations/web-development-gomti-nagar"
       />
       <FAQSchema faqs={faqs} />
       

@@ -69,8 +69,8 @@ export default function AppDevelopmentMubarakAlKabeer() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Mubarak Al-Kabeer | Mobile Apps Kuwait | Web Nova Crew" description="Top app development company in Mubarak Al-Kabeer, Kuwait. Real estate, community apps. KNET integration. Call +91 98723 64476." keywords="app development Mubarak Al-Kabeer, mobile app Kuwait, community app Kuwait, Qurain app, Adan app" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Mubarak Al-Kabeer", url: "https://webnovacrew.com/locations/app-development-mubarak-al-kabeer" }]} />
-      <ServiceSchema serviceName="App Development in Mubarak Al-Kabeer" serviceDescription="Professional mobile app development in Mubarak Al-Kabeer, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-mubarak-al-kabeer" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Mubarak Al-Kabeer", url: "https://www.webnovacrew.com/locations/app-development-mubarak-al-kabeer" }]} />
+      <ServiceSchema serviceName="App Development in Mubarak Al-Kabeer" serviceDescription="Professional mobile app development in Mubarak Al-Kabeer, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-mubarak-al-kabeer" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

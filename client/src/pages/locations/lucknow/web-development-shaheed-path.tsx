@@ -44,8 +44,8 @@ export default function WebDevelopmentShaheedPath() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Premium Web Development on Shaheed Path, Lucknow | Web Nova Crew" description="Premium web development company on Shaheed Path, Lucknow. Luxury real estate websites, corporate solutions, tech company platforms. Premium corridor specialist." keywords="web development company Shaheed Path, app developer Shaheed Path Lucknow, digital marketing agency Shaheed Path, luxury real estate website Shaheed Path, corporate website developer Shaheed Path" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Shaheed Path", url: "https://webnovacrew.com/locations/web-development-shaheed-path" }]} />
-      <ServiceSchema serviceName="Web Development on Shaheed Path" serviceDescription="Premium web and app development services on Shaheed Path, Lucknow. Luxury real estate platforms, corporate intranets, tech company websites, and high-end digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-shaheed-path" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Shaheed Path", url: "https://www.webnovacrew.com/locations/web-development-shaheed-path" }]} />
+      <ServiceSchema serviceName="Web Development on Shaheed Path" serviceDescription="Premium web and app development services on Shaheed Path, Lucknow. Luxury real estate platforms, corporate intranets, tech company websites, and high-end digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-shaheed-path" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

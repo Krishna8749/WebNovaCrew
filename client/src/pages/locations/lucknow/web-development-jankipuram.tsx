@@ -44,8 +44,8 @@ export default function WebDevelopmentJankipuram() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Jankipuram, Lucknow | Legal & Medical | Web Nova Crew" description="Top web development company in Jankipuram, Lucknow. Legal websites, healthcare apps, government portals, professional services. High Court area specialist." keywords="web development company in Jankipuram, app developer in Jankipuram Lucknow, digital marketing agency Jankipuram, lawyer website Jankipuram, doctor website Jankipuram, IT company near High Court Lucknow" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Jankipuram", url: "https://webnovacrew.com/locations/web-development-jankipuram" }]} />
-      <ServiceSchema serviceName="Web Development in Jankipuram" serviceDescription="Professional web and app development services in Jankipuram, Lucknow. Legal services platforms, healthcare apps, government portals, and professional websites." serviceUrl="https://webnovacrew.com/locations/web-development-jankipuram" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Jankipuram", url: "https://www.webnovacrew.com/locations/web-development-jankipuram" }]} />
+      <ServiceSchema serviceName="Web Development in Jankipuram" serviceDescription="Professional web and app development services in Jankipuram, Lucknow. Legal services platforms, healthcare apps, government portals, and professional websites." serviceUrl="https://www.webnovacrew.com/locations/web-development-jankipuram" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

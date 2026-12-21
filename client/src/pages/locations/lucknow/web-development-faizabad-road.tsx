@@ -44,8 +44,8 @@ export default function WebDevelopmentFaizabadRoad() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company on Faizabad Road, Lucknow | Web Nova Crew" description="Top web development company on Faizabad Road, Lucknow. Real estate websites, B2B portals, business solutions. Growth corridor specialist." keywords="web development company Faizabad Road, app developer Faizabad Road Lucknow, digital marketing agency Faizabad Road, real estate website Faizabad Road, B2B portal developer Faizabad Road" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Faizabad Road", url: "https://webnovacrew.com/locations/web-development-faizabad-road" }]} />
-      <ServiceSchema serviceName="Web Development on Faizabad Road" serviceDescription="Professional web and app development services on Faizabad Road, Lucknow. Real estate platforms, industrial B2B portals, business websites, and growth corridor SEO." serviceUrl="https://webnovacrew.com/locations/web-development-faizabad-road" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Faizabad Road", url: "https://www.webnovacrew.com/locations/web-development-faizabad-road" }]} />
+      <ServiceSchema serviceName="Web Development on Faizabad Road" serviceDescription="Professional web and app development services on Faizabad Road, Lucknow. Real estate platforms, industrial B2B portals, business websites, and growth corridor SEO." serviceUrl="https://www.webnovacrew.com/locations/web-development-faizabad-road" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

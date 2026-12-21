@@ -44,8 +44,8 @@ export default function WebDevelopmentRajajipuram() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Affordable Web Development in Rajajipuram, Lucknow | Web Nova Crew" description="Budget-friendly web development company in Rajajipuram, Lucknow. Grocery apps, shop websites, delivery solutions. Free hosting 1st year. 40+ Rajajipuram clients." keywords="web development company in Rajajipuram, app developer in Rajajipuram Lucknow, digital marketing agency Rajajipuram, affordable website Rajajipuram, grocery app developer Rajajipuram" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Rajajipuram", url: "https://webnovacrew.com/locations/web-development-rajajipuram" }]} />
-      <ServiceSchema serviceName="Web Development in Rajajipuram" serviceDescription="Affordable web and app development services in Rajajipuram, Lucknow. Grocery delivery apps, shop websites, food ordering platforms, and budget-friendly digital marketing." serviceUrl="https://webnovacrew.com/locations/web-development-rajajipuram" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Rajajipuram", url: "https://www.webnovacrew.com/locations/web-development-rajajipuram" }]} />
+      <ServiceSchema serviceName="Web Development in Rajajipuram" serviceDescription="Affordable web and app development services in Rajajipuram, Lucknow. Grocery delivery apps, shop websites, food ordering platforms, and budget-friendly digital marketing." serviceUrl="https://www.webnovacrew.com/locations/web-development-rajajipuram" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

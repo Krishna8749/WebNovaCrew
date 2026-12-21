@@ -241,8 +241,8 @@ export default function AppDevelopmentChandigarh() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Chandigarh | Mobile App Developers Tricity | Web Nova Crew" description="Top app development company in Chandigarh. Android, iOS, Flutter apps for IT Park, Mohali, Panchkula." keywords="app development Chandigarh, mobile app developers Chandigarh, Mohali app development, tricity app developers" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Chandigarh", url: "https://webnovacrew.com/locations/app-development-chandigarh" }]} />
-      <ServiceSchema serviceName="App Development in Chandigarh" serviceDescription="Professional mobile app development for Chandigarh tricity." serviceUrl="https://webnovacrew.com/locations/app-development-chandigarh" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Chandigarh", url: "https://www.webnovacrew.com/locations/app-development-chandigarh" }]} />
+      <ServiceSchema serviceName="App Development in Chandigarh" serviceDescription="Professional mobile app development for Chandigarh tricity." serviceUrl="https://www.webnovacrew.com/locations/app-development-chandigarh" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

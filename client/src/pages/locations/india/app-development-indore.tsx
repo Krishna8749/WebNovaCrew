@@ -246,8 +246,8 @@ export default function AppDevelopmentIndore() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Indore | Mobile App Developers MP | Web Nova Crew" description="Top app development company in Indore. Android, iOS, Flutter apps for startups, IT in Vijay Nagar, Palasia." keywords="app development company Indore, mobile app developers Indore, MP app development, Flutter developers Indore" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Indore", url: "https://webnovacrew.com/locations/app-development-indore" }]} />
-      <ServiceSchema serviceName="App Development in Indore" serviceDescription="Professional mobile app development for Indore businesses." serviceUrl="https://webnovacrew.com/locations/app-development-indore" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Indore", url: "https://www.webnovacrew.com/locations/app-development-indore" }]} />
+      <ServiceSchema serviceName="App Development in Indore" serviceDescription="Professional mobile app development for Indore businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-indore" />
       
       <Navbar />
 

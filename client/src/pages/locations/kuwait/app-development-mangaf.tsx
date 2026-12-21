@@ -83,8 +83,8 @@ export default function AppDevelopmentMangaf() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Mangaf | Mobile App Developers Kuwait | Real Estate Apps | Web Nova Crew" description="Top app development company in Mangaf, Kuwait. Real estate, community, retail apps. Multilingual. 40% cheaper. Call +91 98723 64476." keywords="app development Mangaf, mobile app developers Mangaf Kuwait, real estate app Kuwait" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Mangaf", url: "https://webnovacrew.com/locations/app-development-mangaf" }]} />
-      <ServiceSchema serviceName="App Development in Mangaf" serviceDescription="Professional mobile app development in Mangaf, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-mangaf" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Mangaf", url: "https://www.webnovacrew.com/locations/app-development-mangaf" }]} />
+      <ServiceSchema serviceName="App Development in Mangaf" serviceDescription="Professional mobile app development in Mangaf, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-mangaf" />
       
       <Navbar />
 

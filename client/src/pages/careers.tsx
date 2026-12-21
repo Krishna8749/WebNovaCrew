@@ -129,8 +129,8 @@ export default function Careers() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Careers", url: "https://webnovacrew.com/careers" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Careers", url: "https://www.webnovacrew.com/careers" },
       ]} />
 
       <Navbar />

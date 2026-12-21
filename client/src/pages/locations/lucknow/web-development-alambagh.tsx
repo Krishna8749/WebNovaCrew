@@ -44,8 +44,8 @@ export default function WebDevelopmentAlambagh() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Alambagh, Lucknow | Hotels & Transport | Web Nova Crew" description="Top web development company in Alambagh, Lucknow. Hotel booking websites, transport apps, restaurant platforms. Capture transit traffic." keywords="web development company in Alambagh, app developer in Alambagh Lucknow, digital marketing agency Alambagh, hotel website Alambagh, transport app Alambagh, website developer near Alambagh" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Alambagh", url: "https://webnovacrew.com/locations/web-development-alambagh" }]} />
-      <ServiceSchema serviceName="Web Development in Alambagh" serviceDescription="Professional web and app development services in Alambagh, Lucknow. Hotel booking platforms, transport apps, restaurant websites, and local SEO for transit traffic." serviceUrl="https://webnovacrew.com/locations/web-development-alambagh" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Alambagh", url: "https://www.webnovacrew.com/locations/web-development-alambagh" }]} />
+      <ServiceSchema serviceName="Web Development in Alambagh" serviceDescription="Professional web and app development services in Alambagh, Lucknow. Hotel booking platforms, transport apps, restaurant websites, and local SEO for transit traffic." serviceUrl="https://www.webnovacrew.com/locations/web-development-alambagh" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

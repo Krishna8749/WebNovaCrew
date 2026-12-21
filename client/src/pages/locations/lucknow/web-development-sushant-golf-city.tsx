@@ -44,8 +44,8 @@ export default function WebDevelopmentSushantGolfCity() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Premium Web Development in Sushant Golf City, Lucknow | Web Nova Crew" description="Premium web development company in Sushant Golf City, Lucknow. Golf club platforms, luxury real estate, society management apps. Exclusive community specialist." keywords="web development company Sushant Golf City, app developer Sushant Golf City Lucknow, digital marketing agency Sushant Golf City, golf club website Sushant Golf City, luxury real estate developer Sushant Golf City" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Sushant Golf City", url: "https://webnovacrew.com/locations/web-development-sushant-golf-city" }]} />
-      <ServiceSchema serviceName="Web Development in Sushant Golf City" serviceDescription="Premium web and app development services in Sushant Golf City, Lucknow. Golf club management systems, luxury real estate platforms, society management apps, and exclusive community solutions." serviceUrl="https://webnovacrew.com/locations/web-development-sushant-golf-city" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Sushant Golf City", url: "https://www.webnovacrew.com/locations/web-development-sushant-golf-city" }]} />
+      <ServiceSchema serviceName="Web Development in Sushant Golf City" serviceDescription="Premium web and app development services in Sushant Golf City, Lucknow. Golf club management systems, luxury real estate platforms, society management apps, and exclusive community solutions." serviceUrl="https://www.webnovacrew.com/locations/web-development-sushant-golf-city" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

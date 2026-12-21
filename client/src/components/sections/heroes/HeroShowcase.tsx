@@ -18,7 +18,7 @@ function Browser() {
             <span key={i} className="h-2.5 w-2.5 rounded-full bg-[#e1e5ec]" />
           ))}
         </span>
-        <span className="ml-auto flex w-[200px] items-center gap-1.5 rounded-md bg-white px-2.5 py-1 text-[11px] text-ink/55 ring-1 ring-[#edf0f5]">
+        <span className="ml-auto flex w-[200px] items-center gap-1.5 rounded-md bg-white px-2.5 py-1 text-[11px] text-ink/70 ring-1 ring-[#edf0f5]">
           <svg width="9" height="10" viewBox="0 0 9 10" fill="currentColor" aria-hidden="true">
             <path d="M2 4V3a2.5 2.5 0 0 1 5 0v1h.5a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1H2Zm1 0h3V3a1.5 1.5 0 0 0-3 0v1Z" />
           </svg>
@@ -28,7 +28,7 @@ function Browser() {
       <div className="relative h-[294px] px-5 pt-4">
         <div className="flex items-center justify-between">
           <span className="font-display text-[14px] font-bold text-ink">Skyline Homes</span>
-          <span className="flex items-center gap-3 text-[11px] text-ink/55">
+          <span className="flex items-center gap-3 text-[11px] text-ink/70">
             <span>Buy</span>
             <span>Rent</span>
             <span className="rounded-full bg-brand px-2.5 py-1 font-semibold text-white">Sell</span>
@@ -40,7 +40,7 @@ function Browser() {
           </div>
           <div>
             <p className="font-display text-[20px] font-semibold leading-[1.1] tracking-tight text-ink">Find a home you’ll love coming back to.</p>
-            <p className="mt-2 text-[11px] leading-snug text-ink/55">2,400 verified listings, with virtual tours and same-day site visits.</p>
+            <p className="mt-2 text-[11px] leading-snug text-ink/70">2,400 verified listings, with virtual tours and same-day site visits.</p>
             <span className="mt-3 inline-flex rounded-full bg-brand px-3.5 py-1.5 text-[11px] font-semibold text-white">Browse homes</span>
           </div>
         </div>
@@ -48,7 +48,7 @@ function Browser() {
         {/* AI agent chat widget */}
         <div className="absolute bottom-9 right-3 flex items-end gap-2">
           <span className="max-w-[150px] rounded-2xl rounded-br-md border border-[#e8ebf2] bg-white px-3 py-2 text-[11px] leading-snug text-ink/80 shadow-[0_10px_24px_-14px_rgba(22,24,29,0.4)]">
-            <span className="mb-0.5 flex items-center gap-1 text-[9.5px] font-semibold text-ink/50">
+            <span className="mb-0.5 flex items-center gap-1 text-[9.5px] font-semibold text-ink/65">
               <span className="h-1.5 w-1.5 rounded-full bg-[#25a35a]" /> Aria, AI agent
             </span>
             Hi! Want to tour the 3 BHK on Saturday?
@@ -80,11 +80,11 @@ function SearchResult() {
             <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#ff6b4a] text-[9px] font-bold text-white">L</span>
             <span className="min-w-0 leading-tight">
               <span className="block text-[11.5px] font-medium text-ink/80">LuxeKart</span>
-              <span className="block truncate text-[10px] text-ink/45">luxekart.com › bags</span>
+              <span className="block truncate text-[10px] text-ink/65">luxekart.com › bags</span>
             </span>
           </div>
           <p className="mt-1.5 text-[13.5px] font-medium leading-snug text-[#1a0dab]">Handmade Leather Bags | LuxeKart</p>
-          <p className="mt-0.5 text-[11px] leading-snug text-ink/55">Full-grain leather, made to order. Delivered in 3 to 5 days.</p>
+          <p className="mt-0.5 text-[11px] leading-snug text-ink/70">Full-grain leather, made to order. Delivered in 3 to 5 days.</p>
         </div>
         <span className="mt-0.5 inline-flex shrink-0 items-center gap-0.5 rounded-full bg-[#e9f7ef] px-2 py-1 text-[10.5px] font-semibold text-[#137a47]">
           <svg width="9" height="9" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true">

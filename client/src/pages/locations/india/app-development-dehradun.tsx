@@ -241,8 +241,8 @@ export default function AppDevelopmentDehradun() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Dehradun | Mobile App Developers Uttarakhand | Web Nova Crew" description="Top app development company in Dehradun. Android, iOS, Flutter apps for tourism, education." keywords="app development Dehradun, mobile app developers Uttarakhand, tourism app Dehradun" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Dehradun", url: "https://webnovacrew.com/locations/app-development-dehradun" }]} />
-      <ServiceSchema serviceName="App Development in Dehradun" serviceDescription="Professional mobile app development for Dehradun businesses." serviceUrl="https://webnovacrew.com/locations/app-development-dehradun" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Dehradun", url: "https://www.webnovacrew.com/locations/app-development-dehradun" }]} />
+      <ServiceSchema serviceName="App Development in Dehradun" serviceDescription="Professional mobile app development for Dehradun businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-dehradun" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

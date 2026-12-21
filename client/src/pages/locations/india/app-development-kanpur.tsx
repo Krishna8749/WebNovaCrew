@@ -196,15 +196,15 @@ export default function AppDevelopmentKanpur() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "India", url: "https://webnovacrew.com/locations" },
-        { name: "Kanpur", url: "https://webnovacrew.com/locations/app-development-kanpur" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "India", url: "https://www.webnovacrew.com/locations" },
+        { name: "Kanpur", url: "https://www.webnovacrew.com/locations/app-development-kanpur" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Kanpur"
         serviceDescription="Professional mobile app development services in Kanpur, Uttar Pradesh. Custom Android, iOS, and cross-platform apps for leather, textile, and other industries. Affordable rates with quality delivery."
-        serviceUrl="https://webnovacrew.com/locations/app-development-kanpur"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-kanpur"
       />
       
       <Navbar />

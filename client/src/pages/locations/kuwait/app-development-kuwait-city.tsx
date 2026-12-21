@@ -131,8 +131,8 @@ export default function AppDevelopmentKuwaitCity() {
         keywords="app development Kuwait City, mobile app developers Kuwait, KNET integration, Arabic app development, iOS app Kuwait, Android app Kuwait, Flutter developers Kuwait, Kuwait app company"
       />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Kuwait City", url: "https://webnovacrew.com/locations/app-development-kuwait-city" }]} />
-      <ServiceSchema serviceName="App Development in Kuwait City" serviceDescription="Professional mobile app development in Kuwait City. Arabic RTL apps with KNET payment integration for businesses, government, and enterprises." serviceUrl="https://webnovacrew.com/locations/app-development-kuwait-city" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait City", url: "https://www.webnovacrew.com/locations/app-development-kuwait-city" }]} />
+      <ServiceSchema serviceName="App Development in Kuwait City" serviceDescription="Professional mobile app development in Kuwait City. Arabic RTL apps with KNET payment integration for businesses, government, and enterprises." serviceUrl="https://www.webnovacrew.com/locations/app-development-kuwait-city" />
       
       <Navbar />
 

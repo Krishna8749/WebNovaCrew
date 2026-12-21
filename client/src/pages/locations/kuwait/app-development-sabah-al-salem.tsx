@@ -69,8 +69,8 @@ export default function AppDevelopmentSabahAlSalem() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Sabah Al-Salem | Mobile Apps Kuwait | Web Nova Crew" description="Top app development company in Sabah Al-Salem, Kuwait. Real estate, community apps. KNET integration. Call +91 98723 64476." keywords="app development Sabah Al-Salem, mobile app Mubarak Al-Kabeer, community app Kuwait" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Sabah Al-Salem", url: "https://webnovacrew.com/locations/app-development-sabah-al-salem" }]} />
-      <ServiceSchema serviceName="App Development in Sabah Al-Salem" serviceDescription="Professional mobile app development in Sabah Al-Salem, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-sabah-al-salem" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Sabah Al-Salem", url: "https://www.webnovacrew.com/locations/app-development-sabah-al-salem" }]} />
+      <ServiceSchema serviceName="App Development in Sabah Al-Salem" serviceDescription="Professional mobile app development in Sabah Al-Salem, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-sabah-al-salem" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

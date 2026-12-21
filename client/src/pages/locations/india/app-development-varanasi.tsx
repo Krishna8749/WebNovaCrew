@@ -127,8 +127,8 @@ export default function AppDevelopmentVaranasi() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Varanasi | Spiritual Tourism Apps | Web Nova Crew" description="Top app development company in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, BHU education apps. Multi-language support. 40% cheaper than Delhi. Call +91 98723 64476." keywords="app development Varanasi, mobile app developers Varanasi, spiritual tourism app, Banarasi silk app, ghat darshan app, puja booking app, BHU app" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Varanasi", url: "https://webnovacrew.com/locations/app-development-varanasi" }]} />
-      <ServiceSchema serviceName="App Development in Varanasi" serviceDescription="Professional mobile app development in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, education apps with multi-language support." serviceUrl="https://webnovacrew.com/locations/app-development-varanasi" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Varanasi", url: "https://www.webnovacrew.com/locations/app-development-varanasi" }]} />
+      <ServiceSchema serviceName="App Development in Varanasi" serviceDescription="Professional mobile app development in Varanasi. Spiritual tourism apps, Banarasi silk e-commerce, education apps with multi-language support." serviceUrl="https://www.webnovacrew.com/locations/app-development-varanasi" />
       
       <Navbar />
 

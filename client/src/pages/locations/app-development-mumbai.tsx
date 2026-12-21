@@ -26,11 +26,11 @@ export default function AppDevelopmentMumbai() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "App Development Mumbai", url: "https://webnovacrew.com/locations/app-development-mumbai" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "App Development Mumbai", url: "https://www.webnovacrew.com/locations/app-development-mumbai" }
       ]} />
-      <ServiceSchema serviceName="App Development in Mumbai" serviceDescription="Professional app development services in Mumbai. Android, iOS, Flutter, fintech apps for businesses." serviceUrl="https://webnovacrew.com/locations/app-development-mumbai" />
+      <ServiceSchema serviceName="App Development in Mumbai" serviceDescription="Professional app development services in Mumbai. Android, iOS, Flutter, fintech apps for businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-mumbai" />
       
       <Navbar />
 

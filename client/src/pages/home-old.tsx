@@ -129,7 +129,7 @@ export default function Home() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" }
+        { name: "Home", url: "https://www.webnovacrew.com" }
       ]} />
       
       <Navbar />

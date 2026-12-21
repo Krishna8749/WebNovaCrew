@@ -426,5 +426,33 @@
  "/terms-of-service": {
   "description": "The terms that apply when you use the Web Nova Crew website or hire us for a project, including scope, payment and ownership of work.",
   "title": "Terms of Service | Web Nova Crew"
+ },
+ "/careers/senior-react-developer": {
+  "title": "Senior React Developer Job in Lucknow | Web Nova Crew Careers",
+  "description": "Web Nova Crew Technologies is hiring a Senior React Developer in Lucknow. See the role, responsibilities, skills and how to apply."
+ },
+ "/careers/flutter-developer": {
+  "title": "Flutter Developer Job in Lucknow | Web Nova Crew Careers",
+  "description": "Web Nova Crew Technologies is hiring a Flutter Developer in Lucknow. See the role, responsibilities, skills and how to apply."
+ },
+ "/careers/ui-ux-designer": {
+  "title": "UI/UX Designer Job in Lucknow | Web Nova Crew Careers",
+  "description": "Web Nova Crew Technologies is hiring a UI/UX Designer in Lucknow. See the role, responsibilities, skills and how to apply."
+ },
+ "/careers/node-js-backend-developer": {
+  "title": "Node.js Backend Developer Job in Lucknow | Web Nova Crew Careers",
+  "description": "Web Nova Crew Technologies is hiring a Node.js Backend Developer in Lucknow. See the role, responsibilities, skills and how to apply."
+ },
+ "/careers/seo-specialist": {
+  "title": "SEO Specialist Job in Lucknow | Web Nova Crew Careers",
+  "description": "Web Nova Crew Technologies is hiring a SEO Specialist in Lucknow. See the role, responsibilities, skills and how to apply."
+ },
+ "/careers/devops-engineer": {
+  "title": "DevOps Engineer Job in Lucknow | Web Nova Crew Careers",
+  "description": "Web Nova Crew Technologies is hiring a DevOps Engineer in Lucknow. See the role, responsibilities, skills and how to apply."
+ },
+ "/tools/app-cost-calculator": {
+  "title": "App Development Cost and Timeline Calculator | Web Nova Crew",
+  "description": "Answer seven questions and get an indicative budget range and timeline for a website or mobile app, with the assumptions written out."
  }
 }

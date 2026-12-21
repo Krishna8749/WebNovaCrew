@@ -241,8 +241,8 @@ export default function AppDevelopmentLucknow() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Lucknow | Mobile App Developers UP | Web Nova Crew" description="Top app development company in Lucknow - Our HQ. Android, iOS, Flutter apps for businesses, government in Gomti Nagar, Hazratganj." keywords="app development Lucknow, mobile app developers Lucknow, Gomti Nagar app development, UP app developers" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Lucknow", url: "https://webnovacrew.com/locations/app-development-lucknow" }]} />
-      <ServiceSchema serviceName="App Development in Lucknow" serviceDescription="Professional mobile app development - Our headquarters in Lucknow." serviceUrl="https://webnovacrew.com/locations/app-development-lucknow" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Lucknow", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }]} />
+      <ServiceSchema serviceName="App Development in Lucknow" serviceDescription="Professional mobile app development - Our headquarters in Lucknow." serviceUrl="https://www.webnovacrew.com/locations/app-development-lucknow" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

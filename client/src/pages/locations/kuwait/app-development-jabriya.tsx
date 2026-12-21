@@ -69,8 +69,8 @@ export default function AppDevelopmentJabriya() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Jabriya | Education Apps Kuwait | Web Nova Crew" description="Top app development company in Jabriya, Kuwait. Education, healthcare apps. KNET integration. 40% cheaper. Call +91 98723 64476." keywords="app development Jabriya, education app Kuwait, school app Kuwait, LMS Kuwait" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Jabriya", url: "https://webnovacrew.com/locations/app-development-jabriya" }]} />
-      <ServiceSchema serviceName="App Development in Jabriya" serviceDescription="Professional mobile app development in Jabriya, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-jabriya" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Jabriya", url: "https://www.webnovacrew.com/locations/app-development-jabriya" }]} />
+      <ServiceSchema serviceName="App Development in Jabriya" serviceDescription="Professional mobile app development in Jabriya, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-jabriya" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

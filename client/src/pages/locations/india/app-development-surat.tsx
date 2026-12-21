@@ -241,8 +241,8 @@ export default function AppDevelopmentSurat() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Surat | Mobile App Developers Gujarat | Web Nova Crew" description="Top app development company in Surat. Android, iOS, Flutter apps for diamond, textile industries." keywords="app development Surat, mobile app developers Surat, diamond app Surat, textile app Gujarat" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Surat", url: "https://webnovacrew.com/locations/app-development-surat" }]} />
-      <ServiceSchema serviceName="App Development in Surat" serviceDescription="Professional mobile app development for Surat businesses." serviceUrl="https://webnovacrew.com/locations/app-development-surat" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Surat", url: "https://www.webnovacrew.com/locations/app-development-surat" }]} />
+      <ServiceSchema serviceName="App Development in Surat" serviceDescription="Professional mobile app development for Surat businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-surat" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

@@ -48,11 +48,11 @@ export default function WebDevelopmentGomtiNagarExtension() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" },
-        { name: "Gomti Nagar Extension", url: "https://webnovacrew.com/locations/web-development-gomti-nagar-extension" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" },
+        { name: "Gomti Nagar Extension", url: "https://www.webnovacrew.com/locations/web-development-gomti-nagar-extension" }
       ]} />
-      <ServiceSchema serviceName="Web Development in Gomti Nagar Extension" serviceDescription="Professional web and app development services near Gomti Nagar Extension, Lucknow. Startup MVPs, real estate platforms, and e-commerce solutions." serviceUrl="https://webnovacrew.com/locations/web-development-gomti-nagar-extension" />
+      <ServiceSchema serviceName="Web Development in Gomti Nagar Extension" serviceDescription="Professional web and app development services near Gomti Nagar Extension, Lucknow. Startup MVPs, real estate platforms, and e-commerce solutions." serviceUrl="https://www.webnovacrew.com/locations/web-development-gomti-nagar-extension" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

@@ -384,7 +384,7 @@ export default function ServicePage() {
     provider: {
       '@type': 'Organization',
       name: 'Web Nova Crew',
-      url: 'https://webnovacrew.com'
+      url: 'https://www.webnovacrew.com'
     },
     areaServed: ['India', 'Kuwait', 'UAE'],
     description: 'Professional web development services'

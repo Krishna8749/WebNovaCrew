@@ -34,11 +34,11 @@ export default function AppDevelopmentKuwaitCity() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "App Development Kuwait City", url: "https://webnovacrew.com/locations/app-development-kuwait-city" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "App Development Kuwait City", url: "https://www.webnovacrew.com/locations/app-development-kuwait-city" }
       ]} />
-      <ServiceSchema serviceName="App Development in Kuwait City" serviceDescription="Professional app development services in Kuwait City. Arabic/English apps with KNET integration." serviceUrl="https://webnovacrew.com/locations/app-development-kuwait-city" />
+      <ServiceSchema serviceName="App Development in Kuwait City" serviceDescription="Professional app development services in Kuwait City. Arabic/English apps with KNET integration." serviceUrl="https://www.webnovacrew.com/locations/app-development-kuwait-city" />
       
       <Navbar />
 

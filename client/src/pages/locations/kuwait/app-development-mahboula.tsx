@@ -69,8 +69,8 @@ export default function AppDevelopmentMahboula() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Mahboula | Mobile App Developers Kuwait | Web Nova Crew" description="Top app development company in Mahboula, Kuwait. Real estate, community apps. Multilingual. 40% cheaper. Call +91 98723 64476." keywords="app development Mahboula, mobile app developers Mahboula Kuwait" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Mahboula", url: "https://webnovacrew.com/locations/app-development-mahboula" }]} />
-      <ServiceSchema serviceName="App Development in Mahboula" serviceDescription="Professional mobile app development in Mahboula, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-mahboula" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Mahboula", url: "https://www.webnovacrew.com/locations/app-development-mahboula" }]} />
+      <ServiceSchema serviceName="App Development in Mahboula" serviceDescription="Professional mobile app development in Mahboula, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-mahboula" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

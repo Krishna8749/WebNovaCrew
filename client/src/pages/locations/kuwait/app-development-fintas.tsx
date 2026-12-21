@@ -69,8 +69,8 @@ export default function AppDevelopmentFintas() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Fintas | Coastal Apps Kuwait | Web Nova Crew" description="Top app development company in Fintas, Kuwait. Real estate, marine, leisure apps. KNET integration. Call +91 98723 64476." keywords="app development Fintas, coastal app Kuwait, marine app Kuwait, real estate app Fintas" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Fintas", url: "https://webnovacrew.com/locations/app-development-fintas" }]} />
-      <ServiceSchema serviceName="App Development in Fintas" serviceDescription="Professional mobile app development in Fintas, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-fintas" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Fintas", url: "https://www.webnovacrew.com/locations/app-development-fintas" }]} />
+      <ServiceSchema serviceName="App Development in Fintas" serviceDescription="Professional mobile app development in Fintas, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-fintas" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

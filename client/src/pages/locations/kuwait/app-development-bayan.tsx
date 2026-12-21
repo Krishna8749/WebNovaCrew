@@ -69,8 +69,8 @@ export default function AppDevelopmentBayan() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Bayan | Premium Mobile Apps Kuwait | Web Nova Crew" description="Top app development company in Bayan, Kuwait. Premium real estate, lifestyle apps. Luxury UI/UX. Call +91 98723 64476." keywords="app development Bayan, premium app Kuwait, luxury app development Kuwait" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Kuwait", url: "https://webnovacrew.com/locations" }, { name: "Bayan", url: "https://webnovacrew.com/locations/app-development-bayan" }]} />
-      <ServiceSchema serviceName="App Development in Bayan" serviceDescription="Premium mobile app development in Bayan, Kuwait." serviceUrl="https://webnovacrew.com/locations/app-development-bayan" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Kuwait", url: "https://www.webnovacrew.com/locations" }, { name: "Bayan", url: "https://www.webnovacrew.com/locations/app-development-bayan" }]} />
+      <ServiceSchema serviceName="App Development in Bayan" serviceDescription="Premium mobile app development in Bayan, Kuwait." serviceUrl="https://www.webnovacrew.com/locations/app-development-bayan" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

@@ -127,8 +127,8 @@ export default function AppDevelopmentGhaziabad() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Ghaziabad | Mobile App Developers NCR | Web Nova Crew" description="Top app development company in Ghaziabad. Manufacturing, real estate, e-commerce apps for Indirapuram, Vaishali, Kaushambi. 30% cheaper than Delhi. Call +91 98723 64476." keywords="app development Ghaziabad, mobile app developers Ghaziabad, NCR app development, manufacturing app Ghaziabad, real estate app Ghaziabad, Indirapuram app developers" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Ghaziabad", url: "https://webnovacrew.com/locations/app-development-ghaziabad" }]} />
-      <ServiceSchema serviceName="App Development in Ghaziabad" serviceDescription="Professional mobile app development in Ghaziabad NCR. Manufacturing, real estate, e-commerce apps with IoT and ERP integration." serviceUrl="https://webnovacrew.com/locations/app-development-ghaziabad" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Ghaziabad", url: "https://www.webnovacrew.com/locations/app-development-ghaziabad" }]} />
+      <ServiceSchema serviceName="App Development in Ghaziabad" serviceDescription="Professional mobile app development in Ghaziabad NCR. Manufacturing, real estate, e-commerce apps with IoT and ERP integration." serviceUrl="https://www.webnovacrew.com/locations/app-development-ghaziabad" />
       
       <Navbar />
 

@@ -241,8 +241,8 @@ export default function AppDevelopmentNagpur() {
   return (
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="App Development Company in Nagpur | Mobile App Developers Vidarbha | Web Nova Crew" description="Top app development company in Nagpur. Android, iOS, Flutter apps for logistics, businesses in Sitabuldi, Dharampeth." keywords="app development Nagpur, mobile app developers Nagpur, Vidarbha app development, logistics app Nagpur" />
-      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Locations", url: "https://webnovacrew.com/locations" }, { name: "Nagpur", url: "https://webnovacrew.com/locations/app-development-nagpur" }]} />
-      <ServiceSchema serviceName="App Development in Nagpur" serviceDescription="Professional mobile app development for Nagpur businesses." serviceUrl="https://webnovacrew.com/locations/app-development-nagpur" />
+      <LocalBusinessSchema /><BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Locations", url: "https://www.webnovacrew.com/locations" }, { name: "Nagpur", url: "https://www.webnovacrew.com/locations/app-development-nagpur" }]} />
+      <ServiceSchema serviceName="App Development in Nagpur" serviceDescription="Professional mobile app development for Nagpur businesses." serviceUrl="https://www.webnovacrew.com/locations/app-development-nagpur" />
       <Navbar />
 
       <section className="relative pt-32 pb-20 overflow-hidden">

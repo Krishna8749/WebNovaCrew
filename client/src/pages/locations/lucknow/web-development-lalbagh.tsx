@@ -44,8 +44,8 @@ export default function WebDevelopmentLalbagh() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Lalbagh, Lucknow | Healthcare & Education | Web Nova Crew" description="Top web development company in Lalbagh, Lucknow. Hospital websites, school management platforms, retail solutions. Medical & education specialist." keywords="web development company in Lalbagh, app developer in Lalbagh Lucknow, digital marketing agency Lalbagh, hospital website Lalbagh, school app developer Lalbagh, medical website Lucknow" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Lalbagh", url: "https://webnovacrew.com/locations/web-development-lalbagh" }]} />
-      <ServiceSchema serviceName="Web Development in Lalbagh" serviceDescription="Professional web and app development services in Lalbagh, Lucknow. Hospital management systems, school platforms, retail websites, and healthcare-focused SEO." serviceUrl="https://webnovacrew.com/locations/web-development-lalbagh" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Lalbagh", url: "https://www.webnovacrew.com/locations/web-development-lalbagh" }]} />
+      <ServiceSchema serviceName="Web Development in Lalbagh" serviceDescription="Professional web and app development services in Lalbagh, Lucknow. Hospital management systems, school platforms, retail websites, and healthcare-focused SEO." serviceUrl="https://www.webnovacrew.com/locations/web-development-lalbagh" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

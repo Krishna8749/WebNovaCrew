@@ -44,8 +44,8 @@ export default function WebDevelopmentAshiyana() {
     <div className="min-h-screen bg-slate-950 font-sans">
       <SEO title="Web Development Company in Ashiyana, Lucknow | Housing & Society | Web Nova Crew" description="Top web development company in Ashiyana, Lucknow. Real estate platforms, society management apps, local business websites. Residential area specialist." keywords="web development company in Ashiyana, app developer in Ashiyana Lucknow, digital marketing agency Ashiyana, society management app Ashiyana, real estate website Ashiyana, housing website Lucknow" />
       <LocalBusinessSchema />
-      <BreadcrumbSchema items={[{ name: "Home", url: "https://webnovacrew.com" }, { name: "Lucknow Areas", url: "https://webnovacrew.com/locations/app-development-lucknow" }, { name: "Ashiyana", url: "https://webnovacrew.com/locations/web-development-ashiyana" }]} />
-      <ServiceSchema serviceName="Web Development in Ashiyana" serviceDescription="Professional web and app development services in Ashiyana, Lucknow. Real estate platforms, society management apps, local business websites, and healthcare solutions." serviceUrl="https://webnovacrew.com/locations/web-development-ashiyana" />
+      <BreadcrumbSchema items={[{ name: "Home", url: "https://www.webnovacrew.com" }, { name: "Lucknow Areas", url: "https://www.webnovacrew.com/locations/app-development-lucknow" }, { name: "Ashiyana", url: "https://www.webnovacrew.com/locations/web-development-ashiyana" }]} />
+      <ServiceSchema serviceName="Web Development in Ashiyana" serviceDescription="Professional web and app development services in Ashiyana, Lucknow. Real estate platforms, society management apps, local business websites, and healthcare solutions." serviceUrl="https://www.webnovacrew.com/locations/web-development-ashiyana" />
       <FAQSchema faqs={faqs} />
       <Navbar />
 

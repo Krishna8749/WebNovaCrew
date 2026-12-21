@@ -251,14 +251,14 @@ export default function AppDevelopmentChennai() {
       />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
-        { name: "Locations", url: "https://webnovacrew.com/locations" },
-        { name: "Chennai", url: "https://webnovacrew.com/locations/app-development-chennai" }
+        { name: "Home", url: "https://www.webnovacrew.com" },
+        { name: "Locations", url: "https://www.webnovacrew.com/locations" },
+        { name: "Chennai", url: "https://www.webnovacrew.com/locations/app-development-chennai" }
       ]} />
       <ServiceSchema 
         serviceName="App Development in Chennai"
         serviceDescription="Professional mobile app development for Chennai businesses. Android, iOS, Flutter apps for IT, automobile, manufacturing sectors."
-        serviceUrl="https://webnovacrew.com/locations/app-development-chennai"
+        serviceUrl="https://www.webnovacrew.com/locations/app-development-chennai"
       />
       
       <Navbar />

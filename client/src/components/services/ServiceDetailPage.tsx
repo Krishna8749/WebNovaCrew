@@ -463,14 +463,14 @@ export function ServiceDetailPage({ slug }: { slug: string }) {
   // Service pages differ in layout and style, never in colour: every page uses the brand blue.
   const s: Service = { ...found, accent: "#2F5BEA", tint: "#eef3fe" };
   const V = VARIANT[s.visual];
-  const url = `https://webnovacrew.com${s.path ?? `/services/${s.slug}`}`;
-  const parent = s.path?.startsWith("/locations") ? { name: "Locations", url: "https://webnovacrew.com/locations" } : { name: "Services", url: "https://webnovacrew.com/services" };
+  const url = `https://www.webnovacrew.com${s.path ?? `/services/${s.slug}`}`;
+  const parent = s.path?.startsWith("/locations") ? { name: "Locations", url: "https://www.webnovacrew.com/locations" } : { name: "Services", url: "https://www.webnovacrew.com/services" };
   return (
     <div className="min-h-screen bg-paper font-sans text-ink">
       <SEO title={s.seo.title} description={s.seo.description} keywords={s.seo.keywords} />
       <LocalBusinessSchema />
       <BreadcrumbSchema items={[
-        { name: "Home", url: "https://webnovacrew.com" },
+        { name: "Home", url: "https://www.webnovacrew.com" },
         parent,
         { name: s.name, url },
       ]} />
