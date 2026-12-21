@@ -48,7 +48,9 @@ function Cursor({ role, from, to }: { role: Role; from: Point; to: Point }) {
   const r = ROLES[role];
   return (
     <motion.div
-      className="pointer-events-none absolute left-0 top-0 z-20"
+      // Hidden on phones: the name tag sits over the headline there and clipped the
+      // word "work" at 390px. The headline still animates, only the cursor tag is gone.
+      className="pointer-events-none absolute left-0 top-0 z-20 hidden md:block"
       initial={{ x: from.x, y: from.y, opacity: 0 }}
       animate={{ x: to.x, y: to.y, opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.3 } }}

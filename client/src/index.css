@@ -1,6 +1,19 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/*
+ * Metric-matched stand-in for Bricolage Grotesque. The webfont swaps in after
+ * first paint, and because it is narrower than the system fallback the headline
+ * used to reflow when it arrived (CLS 0.105). Measured: Bricolage renders this
+ * headline at 93.6% of Arial's width, so the fallback is scaled to match and the
+ * swap no longer moves the text.
+ */
+@font-face {
+  font-family: "Bricolage Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Roboto"), local("Liberation Sans");
+  size-adjust: 93.6%;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -32,7 +45,7 @@
   --color-chart-3: hsl(var(--chart-3));
   --color-chart-4: hsl(var(--chart-4));
   --color-chart-5: hsl(var(--chart-5));
-  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Bricolage Fallback', system-ui, sans-serif;
   --font-mono: 'Space Mono', ui-monospace, monospace;
   --font-hand: 'Kalam', 'Segoe Print', cursive;
 
@@ -92,7 +105,7 @@
   --chart-4: 43 74% 66%;
   --chart-5: 27 87% 67%;
 
-  --font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'Bricolage Grotesque', 'Bricolage Fallback', system-ui, sans-serif;
 }
 
 .dark {
