@@ -16,12 +16,14 @@ const PageLoader = () => (
   </div>
 );
 
-// Eager load critical pages (Home, About, Services, Contact)
+// Home is the landing page, so it stays in the initial bundle. Everything else
+// is split: shipping About, Services and Contact on the home page was ~250KB of
+// code the visitor could not run yet.
 import Home from "@/pages/home";
-import About from "@/pages/about";
-import Services from "@/pages/services";
-import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
+const About = lazy(() => import("@/pages/about"));
+const Services = lazy(() => import("@/pages/services"));
+const Contact = lazy(() => import("@/pages/contact"));
 
 // Lazy load secondary pages
 const Portfolio = lazy(() => import("@/pages/portfolio"));
